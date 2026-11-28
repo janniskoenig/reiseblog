@@ -75,9 +75,18 @@ EINLEITUNG = ('Mein erster Alpencross, zusammen mit meinem Freund Kai: in acht E
               'Trails und eine schöne Abwechslung bei Unterkünften und Regionen – am Ende wäre ich gerne noch '
               'weitergefahren.')
 TEXTE = {
-    1: ['Mit dem Zug ging es nach Füssen. Weil wir erst spät ankamen und am Nachmittag losfuhren, haben wir '
-        'die erste Etappe auf zwei Tage aufgeteilt. Gleich am ersten Tag gab es ein Highlight: Baden im Plansee '
-        'und die Fahrt auf dem Uferweg.'],
+    # Tag 1 nach Jannis' Antworten (28.11.2026, Interview)
+    1: ['Mit dem Zug ging es nach Füssen – und es hat geklappt, die erste Entspannung, denn bei der Bahn weiß man '
+        'ja nie. Weil wir erst spät ankamen und am Nachmittag losfuhren, haben wir die erste Etappe auf zwei Tage aufgeteilt.',
+        'Schnell ging es aus Füssen raus und den ersten Anstieg hinauf zum Schloss Neuschwanstein, für mich das erste Mal. '
+        'Es war sehr voll: Für den bekannten Blick von der Brücke hätte man anstehen müssen. Das hat uns zu lange gedauert, '
+        'also sind wir weitergefahren.',
+        'Dann kam der erste Trail, mit leicht glitschigen Wurzeln. Mit dem Gepäck habe ich mich noch unsicher gefühlt und '
+        'gehofft, dass es an den nächsten Tagen besser runterrollt.',
+        'Am Plansee gab es die verdiente Abkühlung: schönes Baden, sogar Taucher waren unterwegs. Der Uferweg danach war '
+        'idyllischer Flow ohne Schwierigkeiten, aber spaßig.',
+        'Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal. Der erste Tag war geschafft, eine gute Einstimmung. '
+        'Zur Belohnung gab es ein Weizen.'],
     2: ['Ein Highlight des Tages war der Blindseetrail.'],
     4: ['Von der Heidelberger Hütte ging es über den Fimbapass und dann auf dem Fimbapass Trail bergab, '
         'eines der Highlights der Tour.',
@@ -102,6 +111,7 @@ FAZIT = 'Eine tolle Tour und Erfahrung mit schönen Trails. Ich wäre gerne noch
 
 # Offene Fragen (erscheinen unten in Zahlen & Fakten unter „Noch zu ergänzen“)
 OFFEN = [
+    'Tag 1: Wie hieß der erste Trail nach Neuschwanstein (du hattest „Schützentrail?“ geschrieben)?',
     'Tag 8: Ging es über den Passo Bregn de l’Ors? Der höchste Punkt liegt laut GPS bei ca. 1.860 m.',
     'Kais Bremse: auf den letzten Kilometern welcher Etappe?',
     'Texte: Stichpunkte zu Tag 6 und 7 und gern mehr zu jedem Tag (Landschaft, Wetter, Essen, Unterkünfte)',
@@ -117,11 +127,11 @@ OFFEN = [
 BILD = f'/bilder/{SLUG}/'
 TITELBILD = ('geteilt-1703fca4', 'Angekommen im Gardasee')
 FOTOS = {
-    1: [('geteilt-646806dd', 'Start am Bahnhof Füssen', None),
-        ('img-4141', 'Schloss Neuschwanstein mit der Marienbrücke', None),
-        ('img-4147', 'Erste Pause am Plansee', 0),
-        ('img-4155', 'Rast am Plansee', None),
-        ('img-4177', 'Auf dem Uferweg am Plansee', None)],
+    1: [('geteilt-646806dd', 'Start am Bahnhof Füssen', 0),
+        ('img-4141', 'Schloss Neuschwanstein mit der Marienbrücke', 1),
+        ('img-4147', 'Erste Pause am Plansee', 2),
+        ('img-4155', 'Rast am Plansee', 3),
+        ('img-4177', 'Auf dem Uferweg am Plansee', 4)],
     2: [('img-4208', 'Morgennebel auf dem Weg Richtung Ehrwald', None),
         ('img-4216', 'Die Zugspitze von der Alm aus', None),
         ('img-4217', 'Einstieg in den Blindseetrail', 0),
