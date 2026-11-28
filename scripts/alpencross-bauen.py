@@ -56,7 +56,7 @@ RUECKFAHRT = (10, '10.08.', 'Torbole', 'Bahnhof Rovereto', 22.2, 271, 146, 2.57)
 # Übernachtungen: Name wie in Jannis' Stichpunkten; Lage = Etappenende im Track
 UNTERKUENFTE = [
     dict(tag=1, name='Pension Posthansel', ort='Heiterwang'),
-    dict(tag=2, name='Klostergut Kronburg', ort='bei Landeck'),
+    dict(tag=2, name='Klostergut Kronburg', ort='bei Landeck', hinweis='Sehr gutes Abendessen und Frühstücksbuffet, komfortables Zimmer'),
     dict(tag=3, name='Bodenalpe', ort=''),
     dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal'),
     dict(tag=5, name='La Baita', ort='Grosio'),
@@ -77,7 +77,7 @@ EINLEITUNG = ('Mein erster Alpencross, zusammen mit meinem Freund Kai: in acht E
 TEXTE = {
     # Tag 1 nach Jannis' Antworten (28.11.2026, Interview)
     1: ['Mit dem Zug ging es nach Füssen – und es hat geklappt, die erste Entspannung, denn bei der Bahn weiß man '
-        'ja nie. Weil wir erst spät ankamen und am Nachmittag losfuhren, haben wir die erste Etappe auf zwei Tage aufgeteilt.',
+        'ja nie. Losgefahren sind wir erst um kurz vor drei am Nachmittag, deshalb haben wir die erste Etappe auf zwei Tage aufgeteilt.',
         'Schnell ging es aus Füssen raus und den ersten Anstieg hinauf zum Schloss Neuschwanstein, für mich das erste Mal. '
         'Es war sehr voll: Für den bekannten Blick von der Brücke hätte man anstehen müssen. Das hat uns zu lange gedauert, '
         'also sind wir weitergefahren.',
@@ -87,7 +87,16 @@ TEXTE = {
         'idyllischer Flow ohne Schwierigkeiten, aber spaßig.',
         'Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal. Der erste Tag war geschafft, eine gute Einstimmung. '
         'Zur Belohnung gab es ein Weizen.'],
-    2: ['Ein Highlight des Tages war der Blindseetrail.'],
+    # Tag 2 nach Jannis' Antworten (28.11.2026, Interview)
+    2: ['Am Morgen lag leichter Nebel. Die Strecke war leicht hügelig und angenehm zum Einrollen, Richtung Fernpass dann '
+        'naturnah. Das Ziel des Tages war der Blindseetrail.',
+        'Der Trail hatte einen tollen Ausblick, landschaftlich der Wahnsinn mit dem Blick auf den See. Einzelne Stellen haben '
+        'wir geschoben, aber es hat Spaß gemacht, und wir haben immer wieder Pausen zum Gucken eingelegt.',
+        'Bis ganz zum See sind wir nicht gefahren. Der Inntal-Radweg danach war eher Transfer durch ein industriell geprägtes '
+        'Tal, auf dem wir Strecke gemacht haben.',
+        'Am Ende kam noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir zehn Minuten vor einem Gewitter da – '
+        'erleichtert und zufrieden mit dem Timing. Am Kloster gab es ein sehr gutes Abendessen und ein Frühstücksbuffet, '
+        'das Zimmer war komfortabel.'],
     4: ['Von der Heidelberger Hütte ging es über den Fimbapass und dann auf dem Fimbapass Trail bergab, '
         'eines der Highlights der Tour.',
         'Ein weiteres Highlight war die Fahrt entlang eines Flusses durch die UNESCO-Biosfera Engiadina Val Müstair, '
@@ -132,12 +141,12 @@ FOTOS = {
         ('img-4147', 'Erste Pause am Plansee', 2),
         ('img-4155', 'Rast am Plansee', 3),
         ('img-4177', 'Auf dem Uferweg am Plansee', 4)],
-    2: [('img-4208', 'Morgennebel auf dem Weg Richtung Ehrwald', None),
+    2: [('img-4208', 'Morgennebel auf dem Weg Richtung Ehrwald', 0),
         ('img-4216', 'Die Zugspitze von der Alm aus', None),
-        ('img-4217', 'Einstieg in den Blindseetrail', 0),
+        ('img-4217', 'Einstieg in den Blindseetrail', 1),
         ('img-4221', 'Auf dem Blindseetrail', None),
-        ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', None),
-        ('img-4262', 'Feierabend nach der Etappe', None)],
+        ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', 2),
+        ('img-4262', 'Feierabend nach der Etappe', 3)],
     3: [('img-4264', 'Morgen am Klostergut Kronburg', None),
         ('img-4268', 'Pause oberhalb des Paznauntals', None),
         ('img-4270', 'An der Trisanna im Paznaun', None),
@@ -625,7 +634,7 @@ def fakten():
         name = luecke('Name?') if u.get('offen') else esc(u['name'])
         ort = esc(u['ort']) if u['ort'] else '–'
         s += (f"<tr><td>{u.get('naechte', 'Tag ' + str(u['tag']))}</td><td>{name}</td><td>{ort}</td>"
-              f"<td>ca. {tsd(ende_hoehe(u['tag']))} m</td><td>–</td></tr>\n")
+              f"<td>ca. {tsd(ende_hoehe(u['tag']))} m</td><td>{esc(u.get('hinweis', '–'))}</td></tr>\n")
     s += ('</tbody></table></div>\n'
           + luecke('Hinweise je Unterkunft: Lage, Zimmer, Essen, Radkeller, was gut oder weniger gut war.')
           + '</section>\n')
