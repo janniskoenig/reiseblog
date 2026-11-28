@@ -57,7 +57,7 @@ RUECKFAHRT = (10, '10.08.', 'Torbole', 'Bahnhof Rovereto', 22.2, 271, 146, 2.57)
 UNTERKUENFTE = [
     dict(tag=1, name='Pension Posthansel', ort='Heiterwang'),
     dict(tag=2, name='Klostergut Kronburg', ort='bei Landeck', hinweis='Sehr gutes Abendessen und Frühstücksbuffet, komfortables Zimmer'),
-    dict(tag=3, name='Bodenalpe', ort=''),
+    dict(tag=3, name='Bodenalpe', ort='', hinweis='Komfortabel, Wäsche waschen und trocknen möglich'),
     dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal'),
     dict(tag=5, name='La Baita', ort='Grosio'),
     dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo'),
@@ -97,6 +97,12 @@ TEXTE = {
         'Am Ende kam noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir zehn Minuten vor einem Gewitter da – '
         'erleichtert und zufrieden mit dem Timing. Am Kloster gab es ein sehr gutes Abendessen und ein Frühstücksbuffet, '
         'das Zimmer war komfortabel.'],
+    # Tag 3 nach Jannis' Antworten (28.11.2026, Interview)
+    3: ['Der dritte Tag war eher ein Transfertag ohne Trail-Highlight.',
+        'Ischgl war im Sommer wie leergefegt, eine komische Atmosphäre. Von dort ging es auf einer Asphaltstraße hoch.',
+        'Oben gab es Seen, leider kaum Pause, weil sich Regen andeutete. Die letzten 15 Minuten sind wir gesprintet und '
+        'trotzdem triefnass an der Bodenalpe angekommen. Dort hieß es trocknen, Wäsche waschen und Komfort genießen – am '
+        'nächsten Tag ging es frisch und trocken weiter.'],
     4: ['Von der Heidelberger Hütte ging es über den Fimbapass und dann auf dem Fimbapass Trail bergab, '
         'eines der Highlights der Tour.',
         'Ein weiteres Highlight war die Fahrt entlang eines Flusses durch die UNESCO-Biosfera Engiadina Val Müstair, '
@@ -123,7 +129,7 @@ OFFEN = [
     'Tag 1: Wie hieß der erste Trail nach Neuschwanstein (du hattest „Schützentrail?“ geschrieben)?',
     'Tag 8: Ging es über den Passo Bregn de l’Ors? Der höchste Punkt liegt laut GPS bei ca. 1.860 m.',
     'Kais Bremse: auf den letzten Kilometern welcher Etappe?',
-    'Texte: Stichpunkte zu Tag 6 und 7 und gern mehr zu jedem Tag (Landschaft, Wetter, Essen, Unterkünfte)',
+    'Texte: Tag 4 bis 8 im Interview ergänzen',
 ]
 
 # --------------------------------------------------------------------------- Fotos
@@ -147,10 +153,10 @@ FOTOS = {
         ('img-4221', 'Auf dem Blindseetrail', None),
         ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', 2),
         ('img-4262', 'Feierabend nach der Etappe', 3)],
-    3: [('img-4264', 'Morgen am Klostergut Kronburg', None),
+    3: [('img-4264', 'Morgen am Klostergut Kronburg', 0),
         ('img-4268', 'Pause oberhalb des Paznauntals', None),
         ('img-4270', 'An der Trisanna im Paznaun', None),
-        ('img-4272', 'Die Trisanna bei Ischgl', None)],
+        ('img-4272', 'Die Trisanna bei Ischgl', (1, 2))],
     4: [('img-4279', 'Morgens im Fimbatal', 0),
         ('img-4286', 'Schiebepassage kurz vor dem Fimbapass', None),
         ('geteilt-285c211b', 'Am Fimbapass', None),
@@ -469,7 +475,9 @@ LEGENDE = """  <div class="legend">
 def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
     """Sticky-Story eines Tages: ein Abschnitt je Foto, Texte stehen neben dem in FOTOS genannten Foto."""
     fotos, texte = FOTOS[tag], TEXTE.get(tag, [])
-    genutzt = sorted(a for _, _, a in fotos if a is not None)
+    def liste(a):  # Absatz: None, Index oder Tupel von Indizes
+        return [] if a is None else list(a) if isinstance(a, tuple) else [a]
+    genutzt = sorted(i for _, _, a in fotos for i in liste(a))
     assert genutzt == list(range(len(texte))), f'Tag {tag}: Absätze {genutzt}, Texte {len(texte)}'
     arten = [art(n) for n, _, _ in fotos]
     units = [f't{tag}-{i}' for i in range(len(fotos))]
@@ -485,8 +493,8 @@ def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
         inhalt = ''
         if i == 0:
             inhalt += f'<h3>{esc(titel)}</h3>{zahlen_html}'
-        if absatz is not None:
-            inhalt += '<p>' + esc(texte[absatz]) + '</p>'
+        for i in liste(absatz):
+            inhalt += '<p>' + esc(texte[i]) + '</p>'
         if i == 0:
             inhalt += platzhalter_html
         attr = (f' id="tag{tag}"' if i == 0 else '') + f' data-unit="{units[i]}" data-caption="{bu_}"'
