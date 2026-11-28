@@ -120,77 +120,72 @@ TITELBILD = ('geteilt-1703fca4', 'Angekommen im Gardasee')
 FOTOS = {
     1: [('geteilt-646806dd', 'Start am Bahnhof Füssen', None),
         ('img-4141', 'Schloss Neuschwanstein mit der Marienbrücke', None),
-        ('img-4143', 'Auf dem Weg Richtung Plansee', None),
         ('img-4147', 'Erste Pause am Plansee', 0),
-        ('img-4152', 'Am Ufer des Plansees', None),
         ('img-4155', 'Rast am Plansee', None),
-        ('img-4161', 'Am Plansee', None),
-        ('img-4169', 'Auf dem Uferweg hoch über dem Plansee', None),
-        ('img-4170', 'Auf dem Uferweg am Plansee', None),
-        ('img-4171', 'Uferweg über dem türkisen Plansee', None),
         ('img-4177', 'Auf dem Uferweg am Plansee', None)],
     2: [('img-4208', 'Morgennebel auf dem Weg Richtung Ehrwald', None),
-        ('img-4212', 'Auffahrt bei Biberwier', None),
-        ('img-4215', 'Blick auf das Zugspitzmassiv', None),
         ('img-4216', 'Die Zugspitze von der Alm aus', None),
         ('img-4217', 'Einstieg in den Blindseetrail', 0),
         ('img-4221', 'Auf dem Blindseetrail', None),
         ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', None),
-        ('img-4225', 'Abfahrt auf dem Blindseetrail', None),
-        ('img-4231', 'Rastbank am Blindseetrail', None)],
+        ('img-4262', 'Feierabend nach der Etappe', None)],
     3: [('img-4264', 'Morgen am Klostergut Kronburg', None),
         ('img-4268', 'Pause oberhalb des Paznauntals', None),
         ('img-4270', 'An der Trisanna im Paznaun', None),
         ('img-4272', 'Die Trisanna bei Ischgl', None)],
     4: [('img-4279', 'Morgens im Fimbatal', 0),
         ('img-4286', 'Schiebepassage kurz vor dem Fimbapass', None),
-        ('img-4289', 'Auf dem Fimbapass Trail', None),
+        ('geteilt-285c211b', 'Am Fimbapass', None),
+        ('img-4292', 'Abfahrt vom Fimbapass', None),
         ('img-4293', 'Scuol mit der Kirche über dem Inn', None),
         ('img-4298', 'Im Val S-charl', 1)],
     5: [('img-4321', 'Bach auf dem Weg zum Döss Radond', None),
         ('img-4336', 'Im Val Mora', None),
         ('img-4347', 'Die Serpentinen der Scale di Fraele', None),
-        ('img-4357', 'Im Val Grosina', None),
         ('img-4358', 'Almsiedlung im Val Grosina', None),
-        ('img-4359', 'Weg durchs Val Grosina', None),
         ('img-4368', 'Willkommen an der Hütte La Baita', 0),
-        ('img-4377', 'Abendspaziergang an der Hütte La Baita', None),
         ('img-4378', 'Abendspaziergang an der Hütte La Baita', None),
         ('img-4390', 'Die Hütte La Baita am Abend', None)],
     6: [('geteilt-beef35bc', 'Am Passo di Gavia', None),
         ('img-4399', 'See unterhalb des Passo di Gavia', None),
-        ('img-4403', 'Trail hinunter Richtung Pezzo', None),
-        ('img-4404', 'Trail hinunter Richtung Pezzo', None),
         ('img-4406', 'Alm auf dem Weg nach Pezzo', None),
-        ('geteilt-3f14a706', 'Trail hinunter Richtung Pezzo', None),
         ('img-4410', 'Mittagspause in Pezzo', None),
         ('geteilt-07575dc2', 'Aperitif am Abend in Pezzo', None)],
     7: [('img-4425', 'Rückblick ins Tal oberhalb von Pezzo', None),
-        ('img-4426', 'Auf dem Weg zur Forcellina di Montozzo', None),
         ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', None),
         ('img-4431', 'Steinmänner am Montozzo', None),
-        ('img-4432', 'Abfahrt mit Blick auf den Stausee', None),
-        ('img-4435', 'Trail hinunter zum Stausee', None),
-        ('img-4438', 'Trail im Lärchenwald', None),
         ('img-4442', 'Erster Blick auf die Brenta', None),
         ('img-4443', 'Hinweis auf Braunbären', None),
         ('img-4453', 'Das Rifugio Vallesinella', None),
         ('img-4466', 'Abend am Rifugio Vallesinella', None),
-        ('img-4467', 'Ein Brenta Bräu am Rifugio Vallesinella', None),
-        ('geteilt-1f369e19', 'Feierabendbier am Rifugio Vallesinella', None),
-        ('img-4468', 'Abend am Rifugio Vallesinella', None)],
+        ('geteilt-1f369e19', 'Feierabendbier am Rifugio Vallesinella', None)],
     8: [('img-4477', 'Wasserfall bei Vallesinella', None),
         ('img-4478', 'Morgens in den Brenta-Dolomiten', None),
         ('img-4487', 'Pause am Lago di Valagola', None),
         ('img-4497', 'Schiebestück kurz vor dem höchsten Punkt der Etappe', None),
         ('img-4513', 'Lago di Tenno', 0),
         ('img-4517', 'Erster Blick auf den Gardasee', None),
-        ('img-4524', 'Angekommen: am Hafen von Riva del Garda', None),
-        ('img-4526', 'Eis zur Ankunft in Riva del Garda', None),
-        ('geteilt-1703fca4', 'Angekommen im Gardasee', None),
-        ('img-4536', 'Abend mit Blick auf den Gardasee', None),
-        ('img-4538', 'Abendessen oberhalb von Torbole', None)],
+        ('geteilt-1703fca4', 'Angekommen im Gardasee', None)],
     9: [('img-4597', 'Pizza am Ufer in Torbole', 0)],
+}
+# Bildreihen am Ende eines Tages (Bestauswahl v2, Jannis 28.11.: „Mache ggf Collagen“): (Titel, [(Datei, eigene Unterschrift oder None)]).
+# Eigene Unterschriften nur, wo Jannis eine geschrieben hat; sonst gilt der Reihentitel.
+REIHEN = {
+    1: [('Am Plansee', [('img-4152', 'Am Ufer des Plansees'), ('img-4161', 'Am Plansee'),
+                        ('img-4170', 'Auf dem Uferweg am Plansee'), ('img-4171', 'Uferweg über dem türkisen Plansee')])],
+    2: [('Auf dem Blindseetrail', [('img-4225', 'Abfahrt auf dem Blindseetrail'), ('img-4227', None), ('img-4230', None)])],
+    4: [('Im Val S-charl', [('img-4299', None), ('img-4301', None)])],
+    5: [('Im Val Grosina', [('img-4357', 'Im Val Grosina'), ('img-4359', 'Weg durchs Val Grosina')])],
+    6: [('Trail hinunter Richtung Pezzo', [('img-4403', None), ('img-4404', None), ('geteilt-3f14a706', None)])],
+    7: [('Abfahrt zum Stausee', [('img-4426', 'Auf dem Weg zur Forcellina di Montozzo'), ('img-4432', 'Abfahrt mit Blick auf den Stausee'),
+                                 ('img-4435', 'Trail hinunter zum Stausee'), ('img-4438', 'Trail im Lärchenwald')])],
+    8: [('Ankunft in Riva del Garda', [('img-4524', 'Angekommen: am Hafen von Riva del Garda'), ('img-4526', 'Eis zur Ankunft in Riva del Garda')]),
+        ('Abend oberhalb von Torbole', [('img-4536', 'Abend mit Blick auf den Gardasee'), ('img-4538', 'Abendessen oberhalb von Torbole')])],
+}
+# Kurze Videoclips ohne Ton (vom Foto-Thread aufbereitet, ohne Metadaten), am Ende des Tages
+CLIPS = {
+    2: ('clip-tag2-morgen', 'Unterwegs am Morgen'),
+    4: ('clip-tag4-fimbatal', 'Auf dem Schotterweg durchs Fimbatal'),
 }
 # Unterkunft auf der Karte → Foto (nur wo eins von der Unterkunft dabei ist)
 UNTERKUNFT_FOTO = {2: 'img-4264', 5: 'img-4390', 7: 'img-4466'}
@@ -216,7 +211,7 @@ def fahrzeit(h):
 
 # Höchster Punkt je Tag: Name nur, wo GPS-Hochpunkt und Quelle zusammenpassen
 # (bergwelten.com Albrechtroute-Etappen 3–6, tirol.at „Fimbapass … knapp über 2.600 m“)
-PAESSE = {4: 'Fimbapass', 5: 'Döss Radond (2.240 m)', 6: 'Passo di Gavia (2.621 m)',
+PAESSE = {4: 'Fimbapass (2.608 m)', 5: 'Döss Radond (2.240 m)', 6: 'Passo di Gavia (2.621 m)',
           7: 'Forcellina di Montozzo (2.613 m)'}
 
 def hoechster(tag):
@@ -324,6 +319,14 @@ figure.foto { margin: 0; }
   .hero-hoch .bu-unter { padding: 0 1.5rem; }
   .hero-hoch .hero-inner { padding: 1rem 1.5rem 0; }
 }
+.bildreihe { margin: 0; background: #000; }
+.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; }
+.bildreihe .reihe figure { position: relative; margin: 0; min-width: 0; flex-grow: var(--ar); flex-basis: calc(var(--ar) * 9rem); }
+@media (min-width: 800px) { .bildreihe .reihe figure { flex-basis: calc(var(--ar) * 15rem); } }
+.bildreihe .reihe img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar); object-fit: cover; cursor: zoom-in; }
+.bildreihe > figcaption, .clip figcaption { color: #ddd; font-size: .8rem; padding: .1rem 1rem .7rem; }
+.clip { margin: 0; background: #000; text-align: center; padding-top: .4rem; }
+.clip video { display: inline-block; max-width: 100%; max-height: 80vh; max-height: 80svh; height: auto; }
 .leaflet-popup-content .huette-img { display: block; width: 100%; height: 110px; object-fit: cover; border-radius: 6px; margin-bottom: .4rem; }
 </style>"""
 
@@ -493,6 +496,36 @@ def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
 </div>
 """
 
+def tag_ende(tag):
+    """Bildreihen und Videoclip am Ende eines Tages."""
+    out = ''
+    for titel, bilder in REIHEN.get(tag, []):
+        figs = ''
+        for name, bu in bilder:
+            w, h = Image.open(ROOT / 'public' / bild(name).lstrip('/')).size
+            alt = esc(bu or titel)
+            figs += (f'<figure style="--ar:{w / h:.3f}"><img class="lightbox-img" src="{bild(name)}" alt="{alt}" loading="lazy">'
+                     + (f'<figcaption class="bu-drauf">{esc(bu)}</figcaption>' if bu else '') + '</figure>')
+        out += f'<figure class="bildreihe"><div class="reihe">{figs}</div><figcaption>{esc(titel)}</figcaption></figure>\n'
+    if tag in CLIPS:
+        name, bu = CLIPS[tag]
+        out += (f'<figure class="clip"><video muted loop playsinline preload="none" poster="{BILD}{name}.jpg" '
+                f'aria-label="{esc(bu)}"><source src="{BILD}{name}.mp4" type="video/mp4"></video>'
+                f'<figcaption>{esc(bu)} (Video ohne Ton)</figcaption></figure>\n')
+    return out
+
+CLIP_JS = """
+(function(){
+  var vids = document.querySelectorAll('.clip video');
+  if (!vids.length) return;
+  if (!('IntersectionObserver' in window)) { vids.forEach(function(v){ v.controls = true; }); return; }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.play().catch(function(){ e.target.controls = true; }); } else { e.target.pause(); } });
+  }, { threshold: 0.5 });
+  vids.forEach(function(v){ io.observe(v); });
+})();
+"""
+
 def etappe_zahlen(km, up, dn):
     return (f'<p class="etappe-zahlen"><span>↔ {zahl(km)} km</span>'
             f'<span>↑ {tsd(up)} Hm</span><span>↓ {tsd(dn)} Hm</span></p>')
@@ -520,7 +553,8 @@ def bericht():
     for (tag, datum, von, nach, km, up, dn, h) in ETAPPEN:
         s += tag_story(tag, f'Tag {tag}: {von} → {nach}', etappe_zahlen(km, up, dn),
                        '' if tag in TEXTE else luecke('Text zu diesem Tag folgt.'))
-    s += tag_story(9, 'Tag 9: Am Gardasee', '')
+        s += tag_ende(tag)
+    s += tag_story(9, 'Tag 9: Am Gardasee', '') + tag_ende(9)
     tag, datum, von, nach, km, up, dn, h = RUECKFAHRT  # ohne Foto
     s += (f'<section class="plain" id="tag{tag}"><h3>Tag {tag}: {esc(von)} → {esc(nach)}</h3>'
           f'{etappe_zahlen(km, up, dn)}{absaetze(tag)}</section>\n')
@@ -532,7 +566,7 @@ def bericht():
   <p>Etappenlängen, Höhenmeter, Fahrzeiten, Unterkünfte – gebündelt in <a href="{PFAD_FAKTEN}">Zahlen &amp; Fakten zum Alpencross</a>.</p>
 </section>
 """
-    s += FUSS + f'\n<script>{STORY_JS}</script>\n</body>\n</html>\n'
+    s += FUSS + f'\n<script>{STORY_JS}{CLIP_JS}</script>\n</body>\n</html>\n'
     return s
 
 # --------------------------------------------------------------------------- Zahlen & Fakten
@@ -552,7 +586,7 @@ def fakten():
 <tr><td><strong>Strecke</strong></td><td>{esc(route)}</td></tr>
 <tr><td><strong>Distanz / Höhenmeter</strong></td><td>{zahl(km, 0)} km, +{tsd(up)} / −{tsd(dn)} Hm<br><small>ohne Rückfahrt nach Rovereto ({zahl(RUECKFAHRT[4])} km)</small></td></tr>
 <tr><td><strong>Höchster Punkt</strong></td><td>ca. {tsd(max(hoechster(e[0]) for e in ETAPPEN))} m am Passo di Gavia (Tag 6)</td></tr>
-<tr><td><strong>Rad und Gepäck</strong></td><td>Fully; Cyclite-Touring-Rucksack (23 l) und Cyclite-Lenkerrolle</td></tr>
+<tr><td><strong>Rad und Gepäck</strong></td><td>Mein Rad: Canyon Neuron CF (Fully); Gepäck im Cyclite-Touring-Rucksack (23 l) und in der Cyclite-Lenkerrolle</td></tr>
 <tr><td><strong>Unterkunft</strong></td><td>Jede Nacht woanders, siehe Unterkünfte unten</td></tr>
 <tr><td><strong>Gruppengröße</strong></td><td>2 Personen</td></tr>
 <tr><td><strong>An- und Abreise</strong></td><td>Mit dem Zug nach Füssen; zurück ab Rovereto mit dem Fernverkehrszug samt Rad</td></tr>
