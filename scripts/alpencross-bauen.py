@@ -109,8 +109,7 @@ OFFEN = [
 
 # --------------------------------------------------------------------------- Fotos
 # Auswahl und Bildunterschriften von Jannis (28.11.2026), je Tag in Aufnahme-Reihenfolge.
-# Zweite Auswahl (28.11. abends): bearbeitete iPhone-Fassungen. Foto 44fb5825 (Abschied vom Ristorante Da Giusy)
-# bewusst noch nicht drin: Einverständnis der Wirtin ungeklärt.
+# Zweite Auswahl (28.11. abends): bearbeitete iPhone-Fassungen. Foto 44fb5825 mit der Wirtin: von Jannis freigegeben.
 # Dateien: bilder-original/mtb-alpencross/ (nicht im Repo) → npm run bilder → public/bilder/mtb-alpencross/
 # (verkleinert, ohne EXIF/GPS). „geteilt-…“ = von Kai geteilte Fotos. Kai ist mit erkennbaren Fotos einverstanden.
 # Eintrag: (Datei, Bildunterschrift, Absatz) – Absatz = Index in TEXTE[tag], der neben diesem Foto steht.
@@ -150,6 +149,7 @@ FOTOS = {
         ('img-4399', 'See unterhalb des Passo di Gavia', None),
         ('img-4406', 'Alm auf dem Weg nach Pezzo', None),
         ('img-4410', 'Mittagspause in Pezzo', None),
+        ('geteilt-44fb5825', 'Mit der Wirtin unserer Unterkunft in Pezzo', None),
         ('geteilt-07575dc2', 'Aperitif am Abend in Pezzo', None)],
     7: [('img-4425', 'Rückblick ins Tal oberhalb von Pezzo', None),
         ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', None),
