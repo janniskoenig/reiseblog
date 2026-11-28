@@ -98,7 +98,8 @@ TEXTE = {
         'erleichtert und zufrieden mit dem Timing. Am Kloster gab es ein sehr gutes Abendessen und ein Frühstücksbuffet, '
         'das Zimmer war komfortabel.'],
     # Tag 3 nach Jannis' Antworten (28.11.2026, Interview)
-    3: ['Der dritte Tag war eher ein Transfertag ohne Trail-Highlight.',
+    3: ['Der dritte Tag war eher ein Transfertag ohne großes Trail-Highlight. Am Anfang gab es aber einen kleinen Trail: '
+        'den Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg.',
         'Ischgl war im Sommer wie leergefegt, eine komische Atmosphäre. Von dort ging es auf einer Asphaltstraße hoch.',
         'Oben gab es Seen, leider kaum Pause, weil sich Regen andeutete. Die letzten 15 Minuten sind wir gesprintet und '
         'trotzdem triefnass an der Bodenalpe angekommen. Dort hieß es trocknen, Wäsche waschen und Komfort genießen – am '
