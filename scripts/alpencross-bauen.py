@@ -195,7 +195,7 @@ def bild(name):
 
 def art(name):
     w, h = Image.open(ROOT / 'public' / bild(name).lstrip('/')).size
-    return 'quer' if w / h > 1.05 else 'hoch'
+    return 'hoch' if w / h < 0.95 else 'quer'  # Quadratisch läuft wie Querformat (ganz sichtbar)
 
 # ---------------------------------------------------------------------------
 
