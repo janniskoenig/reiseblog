@@ -587,7 +587,7 @@ def fakten():
 <tr><td><strong>Distanz / Höhenmeter</strong></td><td>{zahl(km, 0)} km, +{tsd(up)} / −{tsd(dn)} Hm<br><small>ohne Rückfahrt nach Rovereto ({zahl(RUECKFAHRT[4])} km)</small></td></tr>
 <tr><td><strong>Höchster Punkt</strong></td><td>ca. {tsd(max(hoechster(e[0]) for e in ETAPPEN))} m am Passo di Gavia (Tag 6)</td></tr>
 <tr><td><strong>Räder</strong></td><td>Zwei Fullys: ich ein Canyon Neuron CF, Kai ein Canyon Spectral (etwas abfahrtslastiger). Wir waren beide zufrieden. Vereinzelt haben wir auch Hardtails gesehen, die auf den Trails aber weniger Spaß hatten – ein Fully war für uns die richtige Wahl.</td></tr>
-<tr><td><strong>Gepäck</strong></td><td>Cyclite-Touring-Rucksack (23 l) und Cyclite-Lenkerrolle</td></tr>
+<tr><td><strong>Gepäck</strong></td><td>Ich hatte einen leichten Cyclite-Touring-Rucksack (23 l) und eine Cyclite-Lenkerrolle dabei, Kai nur einen Rucksack. Die Lenkerrolle hat für mich gut funktioniert: Sie saß fest und hat Last vom Rücken genommen. Drin waren leichte Hüttenklamotten. Bei Stufen bergab war sie am Anfang etwas gewöhnungsbedürftig, am Ende war es normal.</td></tr>
 <tr><td><strong>Unterkunft</strong></td><td>Jede Nacht woanders, siehe Unterkünfte unten</td></tr>
 <tr><td><strong>Gruppengröße</strong></td><td>2 Personen</td></tr>
 <tr><td><strong>An- und Abreise</strong></td><td>Mit dem Zug nach Füssen; zurück ab Rovereto mit dem Fernverkehrszug samt Rad</td></tr>
