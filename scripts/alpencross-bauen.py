@@ -170,7 +170,11 @@ TEXTE = {
         'ganz verschiedene Klimazonen gefahren. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.',
         'Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf '
         'den See.'],
-    9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
+    9: ['Am Tag davor hatten wir noch überlegt, eine weitere Tour zu fahren: Rund um den See gibt es viele Trails, und '
+        'wann ist man schon mal mit dem eigenen Mountainbike in diesem Eldorado? Aber mit Kais kaputter Bremse ließen wir '
+        'die Räder lieber stehen und machten es uns entspannt.',
+        'Mit dem Bus ging es zum Lago di Ledro, das hat gut geklappt. Dort war es etwas ruhiger als am Gardasee. Am Abend '
+        'war in der Ferne ein Waldbrand zu sehen.'],
     10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in Rovereto. Die '
          'Strecke war gut ausgebaut und entspannt zu fahren.',
          'Von Rovereto ging es mit dem Fernverkehrszug samt Rad nach Hause. Auch die Rückfahrt hat geklappt, obwohl der '
