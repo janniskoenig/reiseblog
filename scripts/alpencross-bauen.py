@@ -78,58 +78,59 @@ EINKEHR = [
 
 # Texte nur aus Jannis' Notizen (Second Brain: Erfahrungsbericht + Antworten vom 17.11. und 26.11.2026).
 # Nichts ergänzen, was dort nicht steht; Lücken bleiben Platzhalter.
-EINLEITUNG = ('Mein erster Alpencross, zusammen mit meinem Freund Kai: in acht Etappen mit dem Mountainbike '
-              'von Füssen an den Gardasee, in Anlehnung an die Albrecht-Route. Unterwegs gab es viele schöne '
-              'Trails und eine schöne Abwechslung bei Unterkünften und Regionen – am Ende wäre ich gerne noch '
-              'weitergefahren.')
+EINLEITUNG = ('Mein erster Alpencross, zusammen mit meinem Freund Kai: acht Etappen mit dem Mountainbike von Füssen an '
+              'den Gardasee, angelehnt an die Albrecht-Route, durch Deutschland, Österreich, die Schweiz und Italien. Eine '
+              'Route mit ständig wechselnder Landschaft, hoch und runter, zwischen Genuss und Herausforderung – und am Ende '
+              'wäre ich gerne noch weitergefahren.')
 TEXTE = {
-    # Tag 1–7 nach Jannis' Antworten im Interview (28./29.11.2026), am 29.11. ausführlicher und persönlicher gefasst
+    # Nach Jannis' Antworten im Interview (28./29.11.2026); Fassung vom 29.11. abends, flüssiger formuliert
     1: ['Die Anreise mit dem Zug nach Füssen hat geklappt – die erste Erleichterung, denn bei der Bahn weiß man ja nie. '
         'Erst um kurz vor drei am Nachmittag saßen wir endlich auf den Rädern. Die erste Etappe hatten wir deshalb von '
         'vornherein auf zwei Tage aufgeteilt.',
-        'Schnell waren wir aus Füssen heraus, und schon ging es den ersten Anstieg hinauf zum Schloss Neuschwanstein. Für '
-        'mich war es das erste Mal dort, und es war entsprechend voll: Für den bekannten Blick von der Marienbrücke hätten '
-        'wir anstehen müssen. Das war uns zu lang, also ging es weiter.',
-        'Dann der erste Trail: der Schützensteig hinunter in den Ammerwald, mit leicht glitschigen Wurzeln. Mit dem ungewohnten Gepäck am Rad fühlte ich mich noch '
-        'unsicher und hoffte, dass es an den nächsten Tagen besser runterrollen würde.',
+        'Kaum aus Füssen heraus, wartete schon der erste Anstieg: hinauf zum Schloss Neuschwanstein. Für mich war es das '
+        'erste Mal dort, und es war entsprechend voll. Für den berühmten Blick von der Marienbrücke hätten wir anstehen '
+        'müssen. Das war uns zu lang, wir wollten weiter.',
+        'Dann der erste Trail: der Schützensteig hinunter in den Ammerwald, mit leicht glitschigen Wurzeln. Mit dem '
+        'ungewohnten Gepäck am Rad fühlte ich mich noch unsicher und hoffte, dass es an den nächsten Tagen besser '
+        'runterrollen würde.',
         'Am Plansee kam die verdiente Abkühlung. Das Baden im See war wunderschön, sogar Taucher waren unterwegs. Danach '
         'rollten wir auf dem Uferweg am Wasser entlang: idyllischer Flow, ohne Schwierigkeiten, einfach spaßig.',
         'Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal, wir waren ja fast da. Der erste Tag war geschafft '
         'und eine gute Einstimmung auf die kommenden. Zur Belohnung gab es ein Weizen.'],
-    2: ['Am Morgen lag leichter Nebel über dem Tal. Die Strecke war zunächst leicht hügelig und angenehm zum Einrollen, '
+    2: ['Am Morgen lag leichter Nebel über dem Tal. Die Strecke war zunächst leicht hügelig, genau richtig zum Einrollen, '
         'Richtung Fernpass wurde sie naturnäher. Im Kopf hatten wir schon das Ziel des Tages: den Blindseetrail.',
-        'Und der hat gehalten, was wir uns von ihm versprochen hatten. Landschaftlich war er der Wahnsinn, mit tollen '
-        'Ausblicken auf den See. Einzelne Stellen haben wir geschoben, aber das hat dem Spaß keinen Abbruch getan, und '
-        'immer wieder haben wir angehalten, einfach um zu schauen.',
-        'Bis ganz hinunter zum See sind wir nicht gefahren. Danach kam das Kontrastprogramm: Auf dem Inntal-Radweg ging es '
-        'durch ein industriell geprägtes Tal, reiner Transfer, auf dem wir Strecke gemacht haben.',
+        'Und der hielt, was wir uns von ihm versprochen hatten. Landschaftlich war er der Wahnsinn, mit tollen Ausblicken '
+        'auf den See. Einzelne Stellen haben wir geschoben, aber das tat dem Spaß keinen Abbruch, und immer wieder haben '
+        'wir angehalten, einfach um zu schauen.',
+        'Bis ganz hinunter zum See sind wir nicht gefahren. Danach folgte das Kontrastprogramm: Auf dem Inntal-Radweg '
+        'rollten wir durch ein industriell geprägtes Tal, reiner Transfer, auf dem wir Strecke gemacht haben.',
         'Zum Schluss wartete noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir schneller als das Wetter: '
-        'zehn Minuten vor dem Gewitter waren wir da, erleichtert und ziemlich zufrieden mit unserem Timing. Der Abend am '
+        'Zehn Minuten vor dem Gewitter kamen wir an, erleichtert und ziemlich zufrieden mit unserem Timing. Der Abend am '
         'Kloster war dann ein echter Genuss, mit einem sehr guten Abendessen.'],
     3: ['Der dritte Tag war eher ein Transfertag ohne großes Trail-Highlight. Gleich zu Beginn wartete aber ein kleiner '
         'Trail auf uns: der Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg. Ein Naturtrail, an den '
         'Seiten steil abfallend – alles fahrbar, aber nur langsam.',
         'Ischgl war im Sommer wie leergefegt, eine seltsame Atmosphäre für einen Ort, den man eher mit vollem '
-        'Winterbetrieb verbindet. Nach einem Stopp im Supermarkt ging es auf einer Asphaltstraße bergauf.',
+        'Winterbetrieb verbindet. Nach einem Stopp im Supermarkt schraubten wir uns auf einer Asphaltstraße bergauf.',
         'Oben warteten Seen, doch für eine Pause blieb kaum Zeit, denn der Himmel kündigte Regen an. Die letzten 15 Minuten '
         'sind wir regelrecht gesprintet und kamen trotzdem triefnass an der Bodenalpe an. Umso mehr haben wir den Komfort '
-        'dort genossen: trocknen, Wäsche waschen, durchatmen. Am nächsten Morgen ging es frisch und trocken weiter.'],
+        'dort genossen: trocknen, Wäsche waschen, durchatmen. Am nächsten Morgen starteten wir frisch und trocken.'],
     4: ['Der Highlight-Tag. Nach dem Frühstück rollten wir durch das Fimbatal: Der Weg schlängelte sich sanft durch eine '
-        'tolle Landschaft, und Murmeltiere waren zu sehen. Bis zur Heidelberger Hütte war es entspannt.',
+        'tolle Landschaft, und Murmeltiere ließen sich blicken. Bis zur Heidelberger Hütte war es entspannt.',
         'Dann wurde es ernst. Der Anstieg zum Fimbapass hieß oft schieben und tragen, Schritt für Schritt nach oben.',
-        'Oben dann die Belohnung: Der Fimbapass Trail war gut zu fahren, mit viel Schotter, und so langsam hatte ich mich '
+        'Oben die Belohnung: Der Fimbapass Trail ließ sich gut fahren, mit viel Schotter, und so langsam hatte ich mich '
         'wieder ans Bergabfahren gewöhnt. Für mich eines der Highlights der ganzen Tour.',
-        'Nach einer Pause an einem Eiscafé mit Bäckerei in Scuol ging es an einem Fluss entlang durch die UNESCO-Biosfera '
-        'Engiadina Val Müstair, zu der auch der Schweizerische Nationalpark gehört – noch ein Highlight. Gegen Ende wurde es '
-        'noch einmal richtig toll: flowige Singletrails, sogar im Anstieg, und wir fuhren regelrecht euphorisch durch die '
-        'Landschaft. Die Begeisterung hat die Erschöpfung verdrängt, die 2.000 Höhenmeter fühlten sich nicht so an. Nur der '
-        'letzte Trail war sehr steil. Im Al Rom in Tschierv kamen wir mit großem Hunger an, bei Schweizer Preisen. Dafür ist '
-        'die Unterkunft fahrradfreundlich und komfortabel.'],
+        'Nach einer Pause an einem Eiscafé mit Bäckerei in Scuol folgten wir einem Fluss durch die UNESCO-Biosfera '
+        'Engiadina Val Müstair, zu der auch der Schweizerische Nationalpark gehört. Gegen Ende wurde es noch einmal richtig '
+        'toll: flowige Singletrails, sogar im Anstieg, und wir fuhren regelrecht euphorisch durch die Landschaft. Die '
+        'Begeisterung hat die Erschöpfung verdrängt, die 2.000 Höhenmeter fühlten sich nicht so an. Nur der letzte Trail '
+        'war sehr steil. Im Al Rom in Tschierv kamen wir mit großem Hunger an, bei Schweizer Preisen. Dafür ist die '
+        'Unterkunft komfortabel.'],
     5: ['Der Morgen begann mit einem starken Anstieg, auf dem viel los war, auch mit vielen E-Bikern. Es war heiß, und '
         'eine Pause am Fluss war eine willkommene Erfrischung.',
-        'Oben öffnete sich eine Ebene im Hochtal. Danach ging es über die Grenze nach Italien, und am ersten See gönnten '
-        'wir uns in einem schönen Café Espresso und Dolci.',
-        'Flott ging es die Serpentinen der Scale di Fraele hinunter. Ganz am Ende ließen sie sich über eine steile '
+        'Oben öffnete sich eine weite Ebene im Hochtal. Dann über die Grenze nach Italien, und am ersten See gönnten wir '
+        'uns in einem schönen Café Espresso und Dolci. Spätestens jetzt waren wir in Italien angekommen.',
+        'Flott sausten wir die Serpentinen der Scale di Fraele hinunter. Ganz am Ende ließen sie sich über eine steile '
         'Schotterabfahrt abkürzen.',
         'Der Weg hinauf zur La Baita forderte uns noch einmal: sehr steil, teilweise wieder schieben, vorbei an kleinen '
         'verlassenen Dörfern. Am Ende wurde es idyllisch, mit Almen am Fluss vor der Hütte, alles naturbelassen.',
@@ -137,9 +138,9 @@ TEXTE = {
         'Begrüßung gab es selbst gepflückte Mirabellen und seine eigene Holunderschorle. Am Abend waren wir nur fünf Gäste, '
         'alle mit dem Mountainbike unterwegs, und es gab Steinpilzrisotto. Nach der langen Etappe genau das Richtige – '
         'unsere erste italienische Hütte.'],
-    6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, denn es waren Gewitter angesagt. '
-        'Zuerst führte der Weg hinauf zum Passo dell’Alpe (2.461 m), danach auf Asphalt zum Passo di Gavia, wo Rennradfahrer an uns '
-        'vorbeizogen. Oben gab es Espresso und Kuchen.',
+    6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem starteten wir früh, denn es waren Gewitter '
+        'angesagt. Zuerst führte der Weg hinauf zum Passo dell’Alpe (2.461 m), danach auf Asphalt zum Passo di Gavia, wo '
+        'Rennradfahrer an uns vorbeizogen. Oben gab es Espresso und Kuchen.',
         'Hinunter nach Pezzo nahmen wir den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt. Hier war volle '
         'Konzentration gefragt.',
         'Schon mittags waren wir an unserer Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen '
@@ -147,25 +148,26 @@ TEXTE = {
         'traditionelle Gerichte.',
         'Den Rest des Tages haben wir ruhig angehen lassen: Wäsche waschen und es uns nach zwei langen Etappen einfach gut '
         'gehen lassen.'],
-    7: ['Von Pezzo ging es gleich bergauf, vorbei an einer Hütte und hinauf zur Forcellina di Montozzo. Die letzte Rampe '
-        'hatte teilweise 30 % Steigung, selbst das Schieben war hier eine Herausforderung.',
-        'Nach der Abfahrt vom Montozzo ging es durch das Val di Peio hinunter nach Cogolo und von dort auf dem gut '
-        'ausgebauten Radweg durch das Val di Sole bis nach Dimaro. Eigentlich leicht bergab, aber wir hatten viel Gegenwind. '
-        'In Dimaro machten wir Pause in einer Bäckerei und kauften im Supermarkt ein, bevor es den zweiten langen Anstieg '
-        'hinauf Richtung Madonna di Campiglio ging.',
+    7: ['Von Pezzo aus ging es gleich bergauf, vorbei an einer Hütte und hinauf zur Forcellina di Montozzo. Die letzte '
+        'Rampe hatte teilweise 30 % Steigung, selbst das Schieben war hier eine Herausforderung.',
+        'Nach der Abfahrt vom Montozzo rollten wir durch das Val di Peio hinunter nach Cogolo und von dort auf dem gut '
+        'ausgebauten Radweg durch das Val di Sole bis nach Dimaro. Eigentlich leicht bergab, aber wir hatten viel '
+        'Gegenwind. In Dimaro machten wir Pause in einer Bäckerei und kauften im Supermarkt ein, bevor der zweite lange '
+        'Anstieg hinauf Richtung Madonna di Campiglio begann.',
         'Am Nachmittag erreichten wir das Rifugio Vallesinella. Es ist sehr modern und komfortabel und Ausgangspunkt für '
         'Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer '
         'und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.'],
     # Tag 8 nach Jannis' Antworten (29.11.2026, Interview)
-    8: ['Über den Lago di Valagola ging es hinauf zum Bregn de l’Ors, dem höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden '
+    8: ['Vom Lago di Valagola stiegen wir hinauf zum Bregn de l’Ors, dem höchsten Punkt der Etappe, das letzte Stück '
+        'schiebend. Oben fanden '
         'wir einen angenehmen Platz für Ruhe und eine Pause: ein letztes Mal den Tiefblick aus den Bergen genießen, und '
         'natürlich die Glocke läuten.',
         'Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer und mediterraner: erst Apfelplantagen, '
-        'dann Weinreben. Die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche ging es am Lago di '
+        'dann Weinreben. Die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche führte der Weg am Lago di '
         'Tenno vorbei und über versteckte Wege noch einmal hinunter zum See.',
         'Irgendwann auf dem Weg hinunter ging Kais Bremse kaputt, Öl lief aus. Ein Glück, dass das hier passiert ist und '
         'nicht ein paar Stunden zuvor in den Bergen.',
-        'Das Eis in Riva hatten wir uns verdient. Geschafft – und wir waren stolz. Zur Abkühlung ging es in den See, '
+        'Das Eis in Riva hatten wir uns verdient. Geschafft – und wir waren stolz. Zur Abkühlung gingen wir im See baden, '
         'natürlich mit Siegerfoto. Im Rückblick war die Natur in den vier Ländern sehr unterschiedlich, wir sind durch '
         'ganz verschiedene Klimazonen gefahren. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.',
         'Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf '
@@ -184,7 +186,10 @@ GESAMTEINDRUCK = [
     'Für mich war es das erste Mal hochalpin mit dem Mountainbike, und es hat Spaß gemacht. Die Trails lagen insgesamt '
     'bei S1–S2, an einzelnen Stellen etwas darüber, und mit Gepäck war es etwas anspruchsvoller als gewohnt. Der Taunus '
     'und die Trails um Freiburg waren ein gutes Übungsterrain, sodass ich nicht überfordert war.',
-    'Vor einigen Trails gab es Schiebepassagen, und manche Stellen waren für mich zu anspruchsvoll. Wir sind '
+    'Die Route bot viel Abwechslung: ständig wechselnde Landschaften, hoch und runter, Genuss und Herausforderung. Hin '
+    'und wieder gab es einen Transfer und steile Stücke, aber insgesamt war alles gut zu fahren, nur wenige Stellen '
+    'waren nicht fahrbar.',
+    'Vor einigen Trails mussten wir schieben, und manche Stellen waren für mich zu anspruchsvoll. Wir sind '
     'aber eher vorsichtig gefahren und haben nichts riskiert. Pannen hatte ich keine – bei Kai ging '
     'auf den letzten Kilometern vor dem Gardasee die Bremse kaputt, zum Glück erst dort und nicht schon in den Bergen.',
     'Mit dem Wetter hatten wir Glück: An den ersten Tagen gab es etwas Regen, aber nichts Problematisches, und auch '
@@ -289,7 +294,7 @@ REIHEN = {
 }
 # Kurze Videoclips ohne Ton (vom Foto-Thread aufbereitet, ohne Metadaten), am Ende des Tages
 CLIPS = {
-    2: ('clip-tag2-morgen', 'Unterwegs am Morgen'),
+    2: ('clip-tag2-morgen', 'Morgens bei Ehrwald, im Hintergrund die Zugspitze'),
     4: ('clip-tag4-fimbatal', 'Auf dem Schotterweg durchs Fimbatal'),
 }
 # Unterkunft auf der Karte → Foto (nur wo eins von der Unterkunft dabei ist)
@@ -424,9 +429,11 @@ figure.foto { margin: 0; }
   .hero-hoch .bu-unter { padding: 0 1.5rem; }
   .hero-hoch .hero-inner { padding: 1rem 1.5rem 0; }
 }
-.bildreihe { margin: 0; background: #000; }
-.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; }
+.bildreihe { margin: 0; background: #000; display: block; padding: 0; }
+.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; justify-content: center; }
 .bildreihe .reihe figure { position: relative; margin: 0; min-width: 0; flex-grow: var(--ar); flex-basis: calc(var(--ar) * 9rem); }
+/* einzelne Bilder nicht riesig werden lassen: höchstens 85 % der Bildschirmhöhe */
+.bildreihe .reihe figure { max-width: calc(var(--ar) * 85vh); }
 @media (min-width: 800px) { .bildreihe .reihe figure { flex-basis: calc(var(--ar) * 15rem); } }
 .bildreihe .reihe img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar); object-fit: cover; cursor: zoom-in; }
 .bildreihe > figcaption, .clip figcaption { color: #ddd; font-size: .8rem; padding: .1rem 1rem .7rem; }
@@ -608,14 +615,28 @@ def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
   </div>
 </div>
 """
-    erste = True
+    erste, lose = True, []
+    def flush_lose():
+        nonlocal lose, out
+        if lose:
+            out += reihe_html(None, [(n, b) for n, b, _ in lose])
+            lose = []
     for e in eintraege + [('#ende', None, None)]:
         if not e[0].startswith('#'):
+            if e[2] is None and not (erste and not block):
+                # Foto ohne Text: nicht als leerer Sticky-Abschnitt, sondern in eine Bildreihe
+                if block:
+                    out += story(block, erste)
+                    erste, block = False, []
+                lose.append(e)
+                continue
+            flush_lose()
             block.append(e)
             continue
         if block:
             out += story(block, erste)
             erste, block = False, []
+        flush_lose()
         if e[0] == '#reihe':
             out += reihe_html(*REIHEN[tag][e[1]])
         elif e[0] == '#clip':
@@ -627,10 +648,11 @@ def reihe_html(titel, bilder):
     figs = ''
     for name, bu in bilder:
         w, h = Image.open(ROOT / 'public' / bild(name).lstrip('/')).size
-        alt = esc(bu or titel)
+        alt = esc(bu or titel or '')
         figs += (f'<figure style="--ar:{w / h:.3f}"><img class="lightbox-img" src="{bild(name)}" alt="{alt}" loading="lazy">'
                  + (f'<figcaption class="bu-drauf">{esc(bu)}</figcaption>' if bu else '') + '</figure>')
-    return f'<figure class="bildreihe"><div class="reihe">{figs}</div><figcaption>{esc(titel)}</figcaption></figure>\n'
+    unter = f'<figcaption>{esc(titel)}</figcaption>' if titel else ''
+    return f'<figure class="bildreihe"><div class="reihe">{figs}</div>{unter}</figure>\n'
 
 def clip_html(name, bu):
     return (f'<figure class="clip"><video muted loop playsinline preload="none" poster="{BILD}{name}.jpg" '

@@ -225,9 +225,11 @@ figure.foto { margin: 0; }
   .hero-hoch .bu-unter { padding: 0 1.5rem; }
   .hero-hoch .hero-inner { padding: 1rem 1.5rem 0; }
 }
-.bildreihe { margin: 0; background: #000; }
-.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; }
+.bildreihe { margin: 0; background: #000; display: block; padding: 0; }
+.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; justify-content: center; }
 .bildreihe .reihe figure { position: relative; margin: 0; min-width: 0; flex-grow: var(--ar); flex-basis: calc(var(--ar) * 9rem); }
+/* einzelne Bilder nicht riesig werden lassen: höchstens 85 % der Bildschirmhöhe */
+.bildreihe .reihe figure { max-width: calc(var(--ar) * 85vh); }
 @media (min-width: 800px) { .bildreihe .reihe figure { flex-basis: calc(var(--ar) * 15rem); } }
 .bildreihe .reihe img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar); object-fit: cover; cursor: zoom-in; }
 .bildreihe > figcaption, .clip figcaption { color: #ddd; font-size: .8rem; padding: .1rem 1rem .7rem; }

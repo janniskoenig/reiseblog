@@ -225,9 +225,11 @@ figure.foto { margin: 0; }
   .hero-hoch .bu-unter { padding: 0 1.5rem; }
   .hero-hoch .hero-inner { padding: 1rem 1.5rem 0; }
 }
-.bildreihe { margin: 0; background: #000; }
-.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; }
+.bildreihe { margin: 0; background: #000; display: block; padding: 0; }
+.bildreihe .reihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; justify-content: center; }
 .bildreihe .reihe figure { position: relative; margin: 0; min-width: 0; flex-grow: var(--ar); flex-basis: calc(var(--ar) * 9rem); }
+/* einzelne Bilder nicht riesig werden lassen: höchstens 85 % der Bildschirmhöhe */
+.bildreihe .reihe figure { max-width: calc(var(--ar) * 85vh); }
 @media (min-width: 800px) { .bildreihe .reihe figure { flex-basis: calc(var(--ar) * 15rem); } }
 .bildreihe .reihe img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar); object-fit: cover; cursor: zoom-in; }
 .bildreihe > figcaption, .clip figcaption { color: #ddd; font-size: .8rem; padding: .1rem 1rem .7rem; }
@@ -240,7 +242,7 @@ figure.foto { margin: 0; }
 
 <nav class="blog-bar" aria-label="Blog"><a href="/">← Reiseblog</a><span><a href="/mtb-alpencross/">Bericht</a><a href="/mtb-alpencross/zahlen-fakten/">Zahlen &amp; Fakten</a></span></nav>
 <article>
-<section class="hero hero-hoch"><figure class="foto"><img class="hero-img lightbox-img" style="--ar:0.822" src="/bilder/mtb-alpencross/geteilt-1703fca4.jpg" alt="Angekommen im Gardasee"><figcaption class="bu-unter">Angekommen im Gardasee</figcaption></figure><div class="hero-inner"><h1 class="posttitle">MTB-Alpencross: In acht Etappen vom Allgäu an den Gardasee</h1><p>Mein erster Alpencross, zusammen mit meinem Freund Kai: in acht Etappen mit dem Mountainbike von Füssen an den Gardasee, in Anlehnung an die Albrecht-Route. Unterwegs gab es viele schöne Trails und eine schöne Abwechslung bei Unterkünften und Regionen – am Ende wäre ich gerne noch weitergefahren.</p></div></section>
+<section class="hero hero-hoch"><figure class="foto"><img class="hero-img lightbox-img" style="--ar:0.822" src="/bilder/mtb-alpencross/geteilt-1703fca4.jpg" alt="Angekommen im Gardasee"><figcaption class="bu-unter">Angekommen im Gardasee</figcaption></figure><div class="hero-inner"><h1 class="posttitle">MTB-Alpencross: In acht Etappen vom Allgäu an den Gardasee</h1><p>Mein erster Alpencross, zusammen mit meinem Freund Kai: acht Etappen mit dem Mountainbike von Füssen an den Gardasee, angelehnt an die Albrecht-Route, durch Deutschland, Österreich, die Schweiz und Italien. Eine Route mit ständig wechselnder Landschaft, hoch und runter, zwischen Genuss und Herausforderung – und am Ende wäre ich gerne noch weitergefahren.</p></div></section>
 
 <section class="plain routemap-wrap">
   <h2>Die Route</h2>
@@ -309,7 +311,7 @@ figure.foto { margin: 0; }
   </div>
   <div class="story-text">
     <section class="story-section" id="tag1" data-unit="t1-0" data-caption="Start am Bahnhof Füssen"><h3>Tag 1: Füssen → Heiterwang</h3><p class="etappe-zahlen"><span>↔ 33,8 km</span><span>↑ 712 Hm</span><span>↓ 525 Hm</span></p><p>Die Anreise mit dem Zug nach Füssen hat geklappt – die erste Erleichterung, denn bei der Bahn weiß man ja nie. Erst um kurz vor drei am Nachmittag saßen wir endlich auf den Rädern. Die erste Etappe hatten wir deshalb von vornherein auf zwei Tage aufgeteilt.</p></section>
-    <section class="story-section" data-unit="t1-1" data-caption="Schloss Neuschwanstein mit der Marienbrücke"><p>Schnell waren wir aus Füssen heraus, und schon ging es den ersten Anstieg hinauf zum Schloss Neuschwanstein. Für mich war es das erste Mal dort, und es war entsprechend voll: Für den bekannten Blick von der Marienbrücke hätten wir anstehen müssen. Das war uns zu lang, also ging es weiter.</p></section>
+    <section class="story-section" data-unit="t1-1" data-caption="Schloss Neuschwanstein mit der Marienbrücke"><p>Kaum aus Füssen heraus, wartete schon der erste Anstieg: hinauf zum Schloss Neuschwanstein. Für mich war es das erste Mal dort, und es war entsprechend voll. Für den berühmten Blick von der Marienbrücke hätten wir anstehen müssen. Das war uns zu lang, wir wollten weiter.</p></section>
     <section class="story-section" data-unit="t1-2" data-caption="Erste Pause am Plansee"><p>Dann der erste Trail: der Schützensteig hinunter in den Ammerwald, mit leicht glitschigen Wurzeln. Mit dem ungewohnten Gepäck am Rad fühlte ich mich noch unsicher und hoffte, dass es an den nächsten Tagen besser runterrollen würde.</p></section>
   </div>
 </div>
@@ -317,13 +319,22 @@ figure.foto { margin: 0; }
 
 <div class="story tagstory">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t1-3" src="/bilder/mtb-alpencross/img-4170.jpg" alt="Auf dem Uferweg am Plansee" loading="lazy"><img class="story-img quer" data-unit="t1-4" src="/bilder/mtb-alpencross/img-4171.jpg" alt="Uferweg über dem türkisen Plansee" loading="lazy"><img class="story-img quer" data-unit="t1-5" src="/bilder/mtb-alpencross/img-4177.jpg" alt="Auf dem Uferweg am Plansee" loading="lazy">
+    <img class="story-img quer active" data-unit="t1-3" src="/bilder/mtb-alpencross/img-4170.jpg" alt="Auf dem Uferweg am Plansee" loading="lazy">
     <div class="story-caption">Auf dem Uferweg am Plansee</div>
   </div>
   <div class="story-text">
     <section class="story-section" data-unit="t1-3" data-caption="Auf dem Uferweg am Plansee"><p>Am Plansee kam die verdiente Abkühlung. Das Baden im See war wunderschön, sogar Taucher waren unterwegs. Danach rollten wir auf dem Uferweg am Wasser entlang: idyllischer Flow, ohne Schwierigkeiten, einfach spaßig.</p></section>
-    <section class="story-section pic" data-unit="t1-4" data-caption="Uferweg über dem türkisen Plansee"></section>
-    <section class="story-section" data-unit="t1-5" data-caption="Auf dem Uferweg am Plansee"><p>Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal, wir waren ja fast da. Der erste Tag war geschafft und eine gute Einstimmung auf die kommenden. Zur Belohnung gab es ein Weizen.</p></section>
+  </div>
+</div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4171.jpg" alt="Uferweg über dem türkisen Plansee" loading="lazy"><figcaption class="bu-drauf">Uferweg über dem türkisen Plansee</figcaption></figure></div></figure>
+
+<div class="story tagstory">
+  <div class="story-media lightbox-container">
+    <img class="story-img quer active" data-unit="t1-4" src="/bilder/mtb-alpencross/img-4177.jpg" alt="Auf dem Uferweg am Plansee" loading="lazy">
+    <div class="story-caption">Auf dem Uferweg am Plansee</div>
+  </div>
+  <div class="story-text">
+    <section class="story-section" data-unit="t1-4" data-caption="Auf dem Uferweg am Plansee"><p>Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal, wir waren ja fast da. Der erste Tag war geschafft und eine gute Einstimmung auf die kommenden. Zur Belohnung gab es ein Weizen.</p></section>
   </div>
 </div>
 
@@ -333,45 +344,52 @@ figure.foto { margin: 0; }
     <div class="story-caption">Morgennebel auf dem Weg Richtung Ehrwald</div>
   </div>
   <div class="story-text">
-    <section class="story-section" id="tag2" data-unit="t2-0" data-caption="Morgennebel auf dem Weg Richtung Ehrwald"><h3>Tag 2: Heiterwang → Landeck</h3><p class="etappe-zahlen"><span>↔ 64,4 km</span><span>↑ 1.266 Hm</span><span>↓ 1.331 Hm</span></p><p>Am Morgen lag leichter Nebel über dem Tal. Die Strecke war zunächst leicht hügelig und angenehm zum Einrollen, Richtung Fernpass wurde sie naturnäher. Im Kopf hatten wir schon das Ziel des Tages: den Blindseetrail.</p></section>
+    <section class="story-section" id="tag2" data-unit="t2-0" data-caption="Morgennebel auf dem Weg Richtung Ehrwald"><h3>Tag 2: Heiterwang → Landeck</h3><p class="etappe-zahlen"><span>↔ 64,4 km</span><span>↑ 1.266 Hm</span><span>↓ 1.331 Hm</span></p><p>Am Morgen lag leichter Nebel über dem Tal. Die Strecke war zunächst leicht hügelig, genau richtig zum Einrollen, Richtung Fernpass wurde sie naturnäher. Im Kopf hatten wir schon das Ziel des Tages: den Blindseetrail.</p></section>
   </div>
 </div>
-<figure class="clip"><video muted loop playsinline preload="none" poster="/bilder/mtb-alpencross/clip-tag2-morgen.jpg" aria-label="Unterwegs am Morgen"><source src="/bilder/mtb-alpencross/clip-tag2-morgen.mp4" type="video/mp4"></video><figcaption>Unterwegs am Morgen (Video ohne Ton)</figcaption></figure>
+<figure class="clip"><video muted loop playsinline preload="none" poster="/bilder/mtb-alpencross/clip-tag2-morgen.jpg" aria-label="Morgens bei Ehrwald, im Hintergrund die Zugspitze"><source src="/bilder/mtb-alpencross/clip-tag2-morgen.mp4" type="video/mp4"></video><figcaption>Morgens bei Ehrwald, im Hintergrund die Zugspitze (Video ohne Ton)</figcaption></figure>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4216.jpg" alt="Die Zugspitze von der Alm aus" loading="lazy"><figcaption class="bu-drauf">Die Zugspitze von der Alm aus</figcaption></figure></div></figure>
 
-<div class="story tagstory">
+<div class="story tagstory nurhoch">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t2-1" src="/bilder/mtb-alpencross/img-4216.jpg" alt="Die Zugspitze von der Alm aus" loading="lazy"><img class="story-img hoch" data-unit="t2-2" src="/bilder/mtb-alpencross/img-4217.jpg" alt="Einstieg in den Blindseetrail" loading="lazy"><img class="story-img quer" data-unit="t2-3" src="/bilder/mtb-alpencross/img-4221.jpg" alt="Auf dem Blindseetrail" loading="lazy"><img class="story-img quer" data-unit="t2-4" src="/bilder/mtb-alpencross/img-4224.jpg" alt="Blick vom Blindseetrail auf den Blindsee" loading="lazy">
-    <div class="story-caption">Die Zugspitze von der Alm aus</div>
+    <img class="story-img hoch active" data-unit="t2-1" src="/bilder/mtb-alpencross/img-4217.jpg" alt="Einstieg in den Blindseetrail" loading="lazy">
+    <div class="story-caption">Einstieg in den Blindseetrail</div>
   </div>
   <div class="story-text">
-    <section class="story-section pic" data-unit="t2-1" data-caption="Die Zugspitze von der Alm aus"></section>
-    <section class="story-section hochbild" data-unit="t2-2" data-caption="Einstieg in den Blindseetrail" data-unit-mobil="t2-1"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4217.jpg" alt="Einstieg in den Blindseetrail" loading="lazy"><figcaption class="bu-drauf">Einstieg in den Blindseetrail</figcaption></figure><div class="vollbild-text"><p>Und der hat gehalten, was wir uns von ihm versprochen hatten. Landschaftlich war er der Wahnsinn, mit tollen Ausblicken auf den See. Einzelne Stellen haben wir geschoben, aber das hat dem Spaß keinen Abbruch getan, und immer wieder haben wir angehalten, einfach um zu schauen.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section pic" data-unit="t2-3" data-caption="Auf dem Blindseetrail"></section>
-    <section class="story-section pic" data-unit="t2-4" data-caption="Blick vom Blindseetrail auf den Blindsee"></section>
+    <section class="story-section hochbild" data-unit="t2-1" data-caption="Einstieg in den Blindseetrail"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4217.jpg" alt="Einstieg in den Blindseetrail" loading="lazy"><figcaption class="bu-drauf">Einstieg in den Blindseetrail</figcaption></figure><div class="vollbild-text"><p>Und der hielt, was wir uns von ihm versprochen hatten. Landschaftlich war er der Wahnsinn, mit tollen Ausblicken auf den See. Einzelne Stellen haben wir geschoben, aber das tat dem Spaß keinen Abbruch, und immer wieder haben wir angehalten, einfach um zu schauen.</p></div><div class="vollbild-luft"></div></section>
   </div>
 </div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4221.jpg" alt="Auf dem Blindseetrail" loading="lazy"><figcaption class="bu-drauf">Auf dem Blindseetrail</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4224.jpg" alt="Blick vom Blindseetrail auf den Blindsee" loading="lazy"><figcaption class="bu-drauf">Blick vom Blindseetrail auf den Blindsee</figcaption></figure></div></figure>
 <figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4225.jpg" alt="Abfahrt auf dem Blindseetrail" loading="lazy"><figcaption class="bu-drauf">Abfahrt auf dem Blindseetrail</figcaption></figure><figure style="--ar:0.750"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4227.jpg" alt="Auf dem Blindseetrail" loading="lazy"></figure><figure style="--ar:0.750"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4230.jpg" alt="Auf dem Blindseetrail" loading="lazy"></figure></div><figcaption>Auf dem Blindseetrail</figcaption></figure>
 
 <div class="story tagstory nurhoch">
   <div class="story-media lightbox-container">
-    <img class="story-img hoch active" data-unit="t2-5" src="/bilder/mtb-alpencross/img-4262.jpg" alt="Feierabend nach der Etappe" loading="lazy">
+    <img class="story-img hoch active" data-unit="t2-2" src="/bilder/mtb-alpencross/img-4262.jpg" alt="Feierabend nach der Etappe" loading="lazy">
     <div class="story-caption">Feierabend nach der Etappe</div>
   </div>
   <div class="story-text">
-    <section class="story-section hochbild" data-unit="t2-5" data-caption="Feierabend nach der Etappe"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4262.jpg" alt="Feierabend nach der Etappe" loading="lazy"><figcaption class="bu-drauf">Feierabend nach der Etappe</figcaption></figure><div class="vollbild-text"><p>Bis ganz hinunter zum See sind wir nicht gefahren. Danach kam das Kontrastprogramm: Auf dem Inntal-Radweg ging es durch ein industriell geprägtes Tal, reiner Transfer, auf dem wir Strecke gemacht haben.</p><p>Zum Schluss wartete noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir schneller als das Wetter: zehn Minuten vor dem Gewitter waren wir da, erleichtert und ziemlich zufrieden mit unserem Timing. Der Abend am Kloster war dann ein echter Genuss, mit einem sehr guten Abendessen.</p></div><div class="vollbild-luft"></div></section>
+    <section class="story-section hochbild" data-unit="t2-2" data-caption="Feierabend nach der Etappe"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4262.jpg" alt="Feierabend nach der Etappe" loading="lazy"><figcaption class="bu-drauf">Feierabend nach der Etappe</figcaption></figure><div class="vollbild-text"><p>Bis ganz hinunter zum See sind wir nicht gefahren. Danach folgte das Kontrastprogramm: Auf dem Inntal-Radweg rollten wir durch ein industriell geprägtes Tal, reiner Transfer, auf dem wir Strecke gemacht haben.</p><p>Zum Schluss wartete noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir schneller als das Wetter: Zehn Minuten vor dem Gewitter kamen wir an, erleichtert und ziemlich zufrieden mit unserem Timing. Der Abend am Kloster war dann ein echter Genuss, mit einem sehr guten Abendessen.</p></div><div class="vollbild-luft"></div></section>
   </div>
 </div>
 
 <div class="story tagstory">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t3-0" src="/bilder/mtb-alpencross/img-4264.jpg" alt="Morgen am Klostergut Kronburg" loading="lazy"><img class="story-img quer" data-unit="t3-1" src="/bilder/mtb-alpencross/img-4268.jpg" alt="Pause oberhalb des Paznauntals" loading="lazy"><img class="story-img hoch" data-unit="t3-2" src="/bilder/mtb-alpencross/img-4270.jpg" alt="An der Trisanna im Paznaun" loading="lazy"><img class="story-img quer" data-unit="t3-3" src="/bilder/mtb-alpencross/img-4272.jpg" alt="Die Trisanna bei Ischgl" loading="lazy">
+    <img class="story-img quer active" data-unit="t3-0" src="/bilder/mtb-alpencross/img-4264.jpg" alt="Morgen am Klostergut Kronburg" loading="lazy">
     <div class="story-caption">Morgen am Klostergut Kronburg</div>
   </div>
   <div class="story-text">
     <section class="story-section" id="tag3" data-unit="t3-0" data-caption="Morgen am Klostergut Kronburg"><h3>Tag 3: Landeck → Bodenalpe</h3><p class="etappe-zahlen"><span>↔ 45,6 km</span><span>↑ 1.516 Hm</span><span>↓ 636 Hm</span></p><p>Der dritte Tag war eher ein Transfertag ohne großes Trail-Highlight. Gleich zu Beginn wartete aber ein kleiner Trail auf uns: der Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg. Ein Naturtrail, an den Seiten steil abfallend – alles fahrbar, aber nur langsam.</p></section>
-    <section class="story-section pic" data-unit="t3-1" data-caption="Pause oberhalb des Paznauntals"></section>
-    <section class="story-section pic hochbild" data-unit="t3-2" data-caption="An der Trisanna im Paznaun" data-unit-mobil="t3-1"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4270.jpg" alt="An der Trisanna im Paznaun" loading="lazy"><figcaption class="bu-drauf">An der Trisanna im Paznaun</figcaption></figure><div class="vollbild-luft"></div></section>
-    <section class="story-section" data-unit="t3-3" data-caption="Die Trisanna bei Ischgl"><p>Ischgl war im Sommer wie leergefegt, eine seltsame Atmosphäre für einen Ort, den man eher mit vollem Winterbetrieb verbindet. Nach einem Stopp im Supermarkt ging es auf einer Asphaltstraße bergauf.</p><p>Oben warteten Seen, doch für eine Pause blieb kaum Zeit, denn der Himmel kündigte Regen an. Die letzten 15 Minuten sind wir regelrecht gesprintet und kamen trotzdem triefnass an der Bodenalpe an. Umso mehr haben wir den Komfort dort genossen: trocknen, Wäsche waschen, durchatmen. Am nächsten Morgen ging es frisch und trocken weiter.</p></section>
+  </div>
+</div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4268.jpg" alt="Pause oberhalb des Paznauntals" loading="lazy"><figcaption class="bu-drauf">Pause oberhalb des Paznauntals</figcaption></figure><figure style="--ar:0.750"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4270.jpg" alt="An der Trisanna im Paznaun" loading="lazy"><figcaption class="bu-drauf">An der Trisanna im Paznaun</figcaption></figure></div></figure>
+
+<div class="story tagstory">
+  <div class="story-media lightbox-container">
+    <img class="story-img quer active" data-unit="t3-1" src="/bilder/mtb-alpencross/img-4272.jpg" alt="Die Trisanna bei Ischgl" loading="lazy">
+    <div class="story-caption">Die Trisanna bei Ischgl</div>
+  </div>
+  <div class="story-text">
+    <section class="story-section" data-unit="t3-1" data-caption="Die Trisanna bei Ischgl"><p>Ischgl war im Sommer wie leergefegt, eine seltsame Atmosphäre für einen Ort, den man eher mit vollem Winterbetrieb verbindet. Nach einem Stopp im Supermarkt schraubten wir uns auf einer Asphaltstraße bergauf.</p><p>Oben warteten Seen, doch für eine Pause blieb kaum Zeit, denn der Himmel kündigte Regen an. Die letzten 15 Minuten sind wir regelrecht gesprintet und kamen trotzdem triefnass an der Bodenalpe an. Umso mehr haben wir den Komfort dort genossen: trocknen, Wäsche waschen, durchatmen. Am nächsten Morgen starteten wir frisch und trocken.</p></section>
   </div>
 </div>
 
@@ -381,24 +399,33 @@ figure.foto { margin: 0; }
     <div class="story-caption">Morgens im Fimbatal</div>
   </div>
   <div class="story-text">
-    <section class="story-section" id="tag4" data-unit="t4-0" data-caption="Morgens im Fimbatal"><h3>Tag 4: Bodenalpe → Tschierv (Münstertal)</h3><p class="etappe-zahlen"><span>↔ 64,5 km</span><span>↑ 1.991 Hm</span><span>↓ 2.130 Hm</span></p><p>Der Highlight-Tag. Nach dem Frühstück rollten wir durch das Fimbatal: Der Weg schlängelte sich sanft durch eine tolle Landschaft, und Murmeltiere waren zu sehen. Bis zur Heidelberger Hütte war es entspannt.</p></section>
+    <section class="story-section" id="tag4" data-unit="t4-0" data-caption="Morgens im Fimbatal"><h3>Tag 4: Bodenalpe → Tschierv (Münstertal)</h3><p class="etappe-zahlen"><span>↔ 64,5 km</span><span>↑ 1.991 Hm</span><span>↓ 2.130 Hm</span></p><p>Der Highlight-Tag. Nach dem Frühstück rollten wir durch das Fimbatal: Der Weg schlängelte sich sanft durch eine tolle Landschaft, und Murmeltiere ließen sich blicken. Bis zur Heidelberger Hütte war es entspannt.</p></section>
   </div>
 </div>
 <figure class="clip"><video muted loop playsinline preload="none" poster="/bilder/mtb-alpencross/clip-tag4-fimbatal.jpg" aria-label="Auf dem Schotterweg durchs Fimbatal"><source src="/bilder/mtb-alpencross/clip-tag4-fimbatal.mp4" type="video/mp4"></video><figcaption>Auf dem Schotterweg durchs Fimbatal (Video ohne Ton)</figcaption></figure>
 
-<div class="story tagstory">
+<div class="story tagstory nurhoch">
   <div class="story-media lightbox-container">
-    <img class="story-img hoch active" data-unit="t4-1" src="/bilder/mtb-alpencross/img-4286.jpg" alt="Schiebepassage kurz vor dem Fimbapass" loading="lazy"><img class="story-img hoch" data-unit="t4-2" src="/bilder/mtb-alpencross/geteilt-285c211b.jpg" alt="Am Fimbapass" loading="lazy"><img class="story-img quer" data-unit="t4-3" src="/bilder/mtb-alpencross/img-4292.jpg" alt="Abfahrt vom Fimbapass" loading="lazy"><img class="story-img quer" data-unit="t4-4" src="/bilder/mtb-alpencross/img-4293.jpg" alt="Scuol mit der Kirche über dem Inn" loading="lazy"><img class="story-img hoch" data-unit="t4-5" src="/bilder/mtb-alpencross/img-4298.jpg" alt="Im Val S-charl" loading="lazy">
+    <img class="story-img hoch active" data-unit="t4-1" src="/bilder/mtb-alpencross/img-4286.jpg" alt="Schiebepassage kurz vor dem Fimbapass" loading="lazy">
     <div class="story-caption">Schiebepassage kurz vor dem Fimbapass</div>
   </div>
   <div class="story-text">
-    <section class="story-section hochbild" data-unit="t4-1" data-caption="Schiebepassage kurz vor dem Fimbapass" data-unit-mobil="t4-3"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4286.jpg" alt="Schiebepassage kurz vor dem Fimbapass" loading="lazy"><figcaption class="bu-drauf">Schiebepassage kurz vor dem Fimbapass</figcaption></figure><div class="vollbild-text"><p>Dann wurde es ernst. Der Anstieg zum Fimbapass hieß oft schieben und tragen, Schritt für Schritt nach oben.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section pic hochbild" data-unit="t4-2" data-caption="Am Fimbapass" data-unit-mobil="t4-3"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-285c211b.jpg" alt="Am Fimbapass" loading="lazy"><figcaption class="bu-drauf">Am Fimbapass</figcaption></figure><div class="vollbild-luft"></div></section>
-    <section class="story-section" data-unit="t4-3" data-caption="Abfahrt vom Fimbapass"><p>Oben dann die Belohnung: Der Fimbapass Trail war gut zu fahren, mit viel Schotter, und so langsam hatte ich mich wieder ans Bergabfahren gewöhnt. Für mich eines der Highlights der ganzen Tour.</p></section>
-    <section class="story-section" data-unit="t4-4" data-caption="Scuol mit der Kirche über dem Inn"><p>Nach einer Pause an einem Eiscafé mit Bäckerei in Scuol ging es an einem Fluss entlang durch die UNESCO-Biosfera Engiadina Val Müstair, zu der auch der Schweizerische Nationalpark gehört – noch ein Highlight. Gegen Ende wurde es noch einmal richtig toll: flowige Singletrails, sogar im Anstieg, und wir fuhren regelrecht euphorisch durch die Landschaft. Die Begeisterung hat die Erschöpfung verdrängt, die 2.000 Höhenmeter fühlten sich nicht so an. Nur der letzte Trail war sehr steil. Im Al Rom in Tschierv kamen wir mit großem Hunger an, bei Schweizer Preisen. Dafür ist die Unterkunft fahrradfreundlich und komfortabel.</p></section>
-    <section class="story-section pic hochbild" data-unit="t4-5" data-caption="Im Val S-charl" data-unit-mobil="t4-4"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4298.jpg" alt="Im Val S-charl" loading="lazy"><figcaption class="bu-drauf">Im Val S-charl</figcaption></figure><div class="vollbild-luft"></div></section>
+    <section class="story-section hochbild" data-unit="t4-1" data-caption="Schiebepassage kurz vor dem Fimbapass"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4286.jpg" alt="Schiebepassage kurz vor dem Fimbapass" loading="lazy"><figcaption class="bu-drauf">Schiebepassage kurz vor dem Fimbapass</figcaption></figure><div class="vollbild-text"><p>Dann wurde es ernst. Der Anstieg zum Fimbapass hieß oft schieben und tragen, Schritt für Schritt nach oben.</p></div><div class="vollbild-luft"></div></section>
   </div>
 </div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:0.563"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-285c211b.jpg" alt="Am Fimbapass" loading="lazy"><figcaption class="bu-drauf">Am Fimbapass</figcaption></figure></div></figure>
+
+<div class="story tagstory">
+  <div class="story-media lightbox-container">
+    <img class="story-img quer active" data-unit="t4-2" src="/bilder/mtb-alpencross/img-4292.jpg" alt="Abfahrt vom Fimbapass" loading="lazy"><img class="story-img quer" data-unit="t4-3" src="/bilder/mtb-alpencross/img-4293.jpg" alt="Scuol mit der Kirche über dem Inn" loading="lazy">
+    <div class="story-caption">Abfahrt vom Fimbapass</div>
+  </div>
+  <div class="story-text">
+    <section class="story-section" data-unit="t4-2" data-caption="Abfahrt vom Fimbapass"><p>Oben die Belohnung: Der Fimbapass Trail ließ sich gut fahren, mit viel Schotter, und so langsam hatte ich mich wieder ans Bergabfahren gewöhnt. Für mich eines der Highlights der ganzen Tour.</p></section>
+    <section class="story-section" data-unit="t4-3" data-caption="Scuol mit der Kirche über dem Inn"><p>Nach einer Pause an einem Eiscafé mit Bäckerei in Scuol folgten wir einem Fluss durch die UNESCO-Biosfera Engiadina Val Müstair, zu der auch der Schweizerische Nationalpark gehört. Gegen Ende wurde es noch einmal richtig toll: flowige Singletrails, sogar im Anstieg, und wir fuhren regelrecht euphorisch durch die Landschaft. Die Begeisterung hat die Erschöpfung verdrängt, die 2.000 Höhenmeter fühlten sich nicht so an. Nur der letzte Trail war sehr steil. Im Al Rom in Tschierv kamen wir mit großem Hunger an, bei Schweizer Preisen. Dafür ist die Unterkunft komfortabel.</p></section>
+  </div>
+</div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:0.750"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4298.jpg" alt="Im Val S-charl" loading="lazy"><figcaption class="bu-drauf">Im Val S-charl</figcaption></figure></div></figure>
 <figure class="bildreihe"><div class="reihe"><figure style="--ar:0.750"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4299.jpg" alt="Im Val S-charl" loading="lazy"></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4301.jpg" alt="Im Val S-charl" loading="lazy"></figure></div><figcaption>Im Val S-charl</figcaption></figure>
 
 <div class="story tagstory">
@@ -408,24 +435,23 @@ figure.foto { margin: 0; }
   </div>
   <div class="story-text">
     <section class="story-section hochbild" id="tag5" data-unit="t5-0" data-caption="Bach auf dem Weg zum Döss Radond" data-unit-mobil="t5-1"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4321.jpg" alt="Bach auf dem Weg zum Döss Radond" loading="lazy"><figcaption class="bu-drauf">Bach auf dem Weg zum Döss Radond</figcaption></figure><div class="vollbild-text"><h3>Tag 5: Tschierv → Val di Rezzalo</h3><p class="etappe-zahlen"><span>↔ 73,4 km</span><span>↑ 1.726 Hm</span><span>↓ 1.543 Hm</span></p><p>Der Morgen begann mit einem starken Anstieg, auf dem viel los war, auch mit vielen E-Bikern. Es war heiß, und eine Pause am Fluss war eine willkommene Erfrischung.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section" data-unit="t5-1" data-caption="Im Val Mora"><p>Oben öffnete sich eine Ebene im Hochtal. Danach ging es über die Grenze nach Italien, und am ersten See gönnten wir uns in einem schönen Café Espresso und Dolci.</p></section>
-    <section class="story-section" data-unit="t5-2" data-caption="Die Serpentinen der Scale di Fraele"><p>Flott ging es die Serpentinen der Scale di Fraele hinunter. Ganz am Ende ließen sie sich über eine steile Schotterabfahrt abkürzen.</p></section>
+    <section class="story-section" data-unit="t5-1" data-caption="Im Val Mora"><p>Oben öffnete sich eine weite Ebene im Hochtal. Dann über die Grenze nach Italien, und am ersten See gönnten wir uns in einem schönen Café Espresso und Dolci. Spätestens jetzt waren wir in Italien angekommen.</p></section>
+    <section class="story-section" data-unit="t5-2" data-caption="Die Serpentinen der Scale di Fraele"><p>Flott sausten wir die Serpentinen der Scale di Fraele hinunter. Ganz am Ende ließen sie sich über eine steile Schotterabfahrt abkürzen.</p></section>
   </div>
 </div>
 <figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4357.jpg" alt="Im Val di Rezzalo" loading="lazy"><figcaption class="bu-drauf">Im Val di Rezzalo</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4359.jpg" alt="Weg durchs Val di Rezzalo" loading="lazy"><figcaption class="bu-drauf">Weg durchs Val di Rezzalo</figcaption></figure></div><figcaption>Im Val di Rezzalo</figcaption></figure>
 
 <div class="story tagstory">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t5-3" src="/bilder/mtb-alpencross/img-4358.jpg" alt="Almsiedlung im Val di Rezzalo" loading="lazy"><img class="story-img hoch" data-unit="t5-4" src="/bilder/mtb-alpencross/img-4368.jpg" alt="Willkommen an der Hütte La Baita" loading="lazy"><img class="story-img quer" data-unit="t5-5" src="/bilder/mtb-alpencross/img-4378.jpg" alt="Abendspaziergang an der Hütte La Baita" loading="lazy"><img class="story-img quer" data-unit="t5-6" src="/bilder/mtb-alpencross/img-4390.jpg" alt="Die Hütte La Baita am Abend" loading="lazy">
+    <img class="story-img quer active" data-unit="t5-3" src="/bilder/mtb-alpencross/img-4358.jpg" alt="Almsiedlung im Val di Rezzalo" loading="lazy"><img class="story-img hoch" data-unit="t5-4" src="/bilder/mtb-alpencross/img-4368.jpg" alt="Willkommen an der Hütte La Baita" loading="lazy">
     <div class="story-caption">Almsiedlung im Val di Rezzalo</div>
   </div>
   <div class="story-text">
     <section class="story-section" data-unit="t5-3" data-caption="Almsiedlung im Val di Rezzalo"><p>Der Weg hinauf zur La Baita forderte uns noch einmal: sehr steil, teilweise wieder schieben, vorbei an kleinen verlassenen Dörfern. Am Ende wurde es idyllisch, mit Almen am Fluss vor der Hütte, alles naturbelassen.</p></section>
     <section class="story-section hochbild" data-unit="t5-4" data-caption="Willkommen an der Hütte La Baita" data-unit-mobil="t5-3"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4368.jpg" alt="Willkommen an der Hütte La Baita" loading="lazy"><figcaption class="bu-drauf">Willkommen an der Hütte La Baita</figcaption></figure><div class="vollbild-text"><p>Die La Baita liegt entlegen und ist sehr persönlich, geführt von einem leidenschaftlichen Hüttenwirt. Zur Begrüßung gab es selbst gepflückte Mirabellen und seine eigene Holunderschorle. Am Abend waren wir nur fünf Gäste, alle mit dem Mountainbike unterwegs, und es gab Steinpilzrisotto. Nach der langen Etappe genau das Richtige – unsere erste italienische Hütte.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section pic" data-unit="t5-5" data-caption="Abendspaziergang an der Hütte La Baita"></section>
-    <section class="story-section pic" data-unit="t5-6" data-caption="Die Hütte La Baita am Abend"></section>
   </div>
 </div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4378.jpg" alt="Abendspaziergang an der Hütte La Baita" loading="lazy"><figcaption class="bu-drauf">Abendspaziergang an der Hütte La Baita</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4390.jpg" alt="Die Hütte La Baita am Abend" loading="lazy"><figcaption class="bu-drauf">Die Hütte La Baita am Abend</figcaption></figure></div></figure>
 
 <div class="story tagstory">
   <div class="story-media lightbox-container">
@@ -433,82 +459,106 @@ figure.foto { margin: 0; }
     <div class="story-caption">Am Passo di Gavia</div>
   </div>
   <div class="story-text">
-    <section class="story-section" id="tag6" data-unit="t6-0" data-caption="Am Passo di Gavia"><h3>Tag 6: Val di Rezzalo → Pezzo</h3><p class="etappe-zahlen"><span>↔ 25,8 km</span><span>↑ 929 Hm</span><span>↓ 1.237 Hm</span></p><p>Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, denn es waren Gewitter angesagt. Zuerst führte der Weg hinauf zum Passo dell’Alpe (2.461 m), danach auf Asphalt zum Passo di Gavia, wo Rennradfahrer an uns vorbeizogen. Oben gab es Espresso und Kuchen.</p></section>
+    <section class="story-section" id="tag6" data-unit="t6-0" data-caption="Am Passo di Gavia"><h3>Tag 6: Val di Rezzalo → Pezzo</h3><p class="etappe-zahlen"><span>↔ 25,8 km</span><span>↑ 929 Hm</span><span>↓ 1.237 Hm</span></p><p>Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem starteten wir früh, denn es waren Gewitter angesagt. Zuerst führte der Weg hinauf zum Passo dell’Alpe (2.461 m), danach auf Asphalt zum Passo di Gavia, wo Rennradfahrer an uns vorbeizogen. Oben gab es Espresso und Kuchen.</p></section>
     <section class="story-section" data-unit="t6-1" data-caption="See unterhalb des Passo di Gavia"><p>Hinunter nach Pezzo nahmen wir den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt. Hier war volle Konzentration gefragt.</p></section>
   </div>
 </div>
 <figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4403.jpg" alt="Trail hinunter Richtung Pezzo" loading="lazy"></figure><figure style="--ar:0.750"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4404.jpg" alt="Trail hinunter Richtung Pezzo" loading="lazy"></figure><figure style="--ar:0.563"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-3f14a706.jpg" alt="Trail hinunter Richtung Pezzo" loading="lazy"></figure></div><figcaption>Trail hinunter Richtung Pezzo</figcaption></figure>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4406.jpg" alt="Alm auf dem Weg nach Pezzo" loading="lazy"><figcaption class="bu-drauf">Alm auf dem Weg nach Pezzo</figcaption></figure></div></figure>
 
-<div class="story tagstory">
+<div class="story tagstory nurhoch">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t6-2" src="/bilder/mtb-alpencross/img-4406.jpg" alt="Alm auf dem Weg nach Pezzo" loading="lazy"><img class="story-img hoch" data-unit="t6-3" src="/bilder/mtb-alpencross/img-4410.jpg" alt="Mittagspause in Pezzo" loading="lazy"><img class="story-img quer" data-unit="t6-4" src="/bilder/mtb-alpencross/geteilt-44fb5825.jpg" alt="Mit der Wirtin unserer Unterkunft in Pezzo" loading="lazy"><img class="story-img hoch" data-unit="t6-5" src="/bilder/mtb-alpencross/geteilt-07575dc2.jpg" alt="Aperitif am Abend in Pezzo" loading="lazy">
-    <div class="story-caption">Alm auf dem Weg nach Pezzo</div>
+    <img class="story-img hoch active" data-unit="t6-2" src="/bilder/mtb-alpencross/img-4410.jpg" alt="Mittagspause in Pezzo" loading="lazy">
+    <div class="story-caption">Mittagspause in Pezzo</div>
   </div>
   <div class="story-text">
-    <section class="story-section pic" data-unit="t6-2" data-caption="Alm auf dem Weg nach Pezzo"></section>
-    <section class="story-section hochbild" data-unit="t6-3" data-caption="Mittagspause in Pezzo" data-unit-mobil="t6-2"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4410.jpg" alt="Mittagspause in Pezzo" loading="lazy"><figcaption class="bu-drauf">Mittagspause in Pezzo</figcaption></figure><div class="vollbild-text"><p>Schon mittags waren wir an unserer Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen kleinen Dorf. Die Wirtsleute haben uns sehr herzlich aufgenommen. Mittags gab es Pizza, abends lokale, traditionelle Gerichte.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section pic" data-unit="t6-4" data-caption="Mit der Wirtin unserer Unterkunft in Pezzo"></section>
-    <section class="story-section hochbild" data-unit="t6-5" data-caption="Aperitif am Abend in Pezzo" data-unit-mobil="t6-4"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-07575dc2.jpg" alt="Aperitif am Abend in Pezzo" loading="lazy"><figcaption class="bu-drauf">Aperitif am Abend in Pezzo</figcaption></figure><div class="vollbild-text"><p>Den Rest des Tages haben wir ruhig angehen lassen: Wäsche waschen und es uns nach zwei langen Etappen einfach gut gehen lassen.</p></div><div class="vollbild-luft"></div></section>
+    <section class="story-section hochbild" data-unit="t6-2" data-caption="Mittagspause in Pezzo"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4410.jpg" alt="Mittagspause in Pezzo" loading="lazy"><figcaption class="bu-drauf">Mittagspause in Pezzo</figcaption></figure><div class="vollbild-text"><p>Schon mittags waren wir an unserer Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen kleinen Dorf. Die Wirtsleute haben uns sehr herzlich aufgenommen. Mittags gab es Pizza, abends lokale, traditionelle Gerichte.</p></div><div class="vollbild-luft"></div></section>
+  </div>
+</div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.000"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-44fb5825.jpg" alt="Mit der Wirtin unserer Unterkunft in Pezzo" loading="lazy"><figcaption class="bu-drauf">Mit der Wirtin unserer Unterkunft in Pezzo</figcaption></figure></div></figure>
+
+<div class="story tagstory nurhoch">
+  <div class="story-media lightbox-container">
+    <img class="story-img hoch active" data-unit="t6-3" src="/bilder/mtb-alpencross/geteilt-07575dc2.jpg" alt="Aperitif am Abend in Pezzo" loading="lazy">
+    <div class="story-caption">Aperitif am Abend in Pezzo</div>
+  </div>
+  <div class="story-text">
+    <section class="story-section hochbild" data-unit="t6-3" data-caption="Aperitif am Abend in Pezzo"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-07575dc2.jpg" alt="Aperitif am Abend in Pezzo" loading="lazy"><figcaption class="bu-drauf">Aperitif am Abend in Pezzo</figcaption></figure><div class="vollbild-text"><p>Den Rest des Tages haben wir ruhig angehen lassen: Wäsche waschen und es uns nach zwei langen Etappen einfach gut gehen lassen.</p></div><div class="vollbild-luft"></div></section>
   </div>
 </div>
 
 <div class="story tagstory">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t7-0" src="/bilder/mtb-alpencross/img-4425.jpg" alt="Rückblick ins Tal oberhalb von Pezzo" loading="lazy"><img class="story-img quer" data-unit="t7-1" src="/bilder/mtb-alpencross/img-4426.jpg" alt="Auf dem Weg zur Forcellina di Montozzo" loading="lazy"><img class="story-img quer" data-unit="t7-2" src="/bilder/mtb-alpencross/geteilt-ce4ba2a3.jpg" alt="An der Forcellina di Montozzo" loading="lazy"><img class="story-img quer" data-unit="t7-3" src="/bilder/mtb-alpencross/img-4431.jpg" alt="Steinmänner am Montozzo" loading="lazy">
+    <img class="story-img quer active" data-unit="t7-0" src="/bilder/mtb-alpencross/img-4425.jpg" alt="Rückblick ins Tal oberhalb von Pezzo" loading="lazy"><img class="story-img quer" data-unit="t7-1" src="/bilder/mtb-alpencross/img-4426.jpg" alt="Auf dem Weg zur Forcellina di Montozzo" loading="lazy">
     <div class="story-caption">Rückblick ins Tal oberhalb von Pezzo</div>
   </div>
   <div class="story-text">
     <section class="story-section" id="tag7" data-unit="t7-0" data-caption="Rückblick ins Tal oberhalb von Pezzo"><h3>Tag 7: Pezzo → Madonna di Campiglio</h3><p class="etappe-zahlen"><span>↔ 65,5 km</span><span>↑ 2.026 Hm</span><span>↓ 2.090 Hm</span></p></section>
-    <section class="story-section" data-unit="t7-1" data-caption="Auf dem Weg zur Forcellina di Montozzo"><p>Von Pezzo ging es gleich bergauf, vorbei an einer Hütte und hinauf zur Forcellina di Montozzo. Die letzte Rampe hatte teilweise 30 % Steigung, selbst das Schieben war hier eine Herausforderung.</p></section>
-    <section class="story-section pic" data-unit="t7-2" data-caption="An der Forcellina di Montozzo"></section>
-    <section class="story-section pic" data-unit="t7-3" data-caption="Steinmänner am Montozzo"></section>
+    <section class="story-section" data-unit="t7-1" data-caption="Auf dem Weg zur Forcellina di Montozzo"><p>Von Pezzo aus ging es gleich bergauf, vorbei an einer Hütte und hinauf zur Forcellina di Montozzo. Die letzte Rampe hatte teilweise 30 % Steigung, selbst das Schieben war hier eine Herausforderung.</p></section>
   </div>
 </div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.777"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-ce4ba2a3.jpg" alt="An der Forcellina di Montozzo" loading="lazy"><figcaption class="bu-drauf">An der Forcellina di Montozzo</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4431.jpg" alt="Steinmänner am Montozzo" loading="lazy"><figcaption class="bu-drauf">Steinmänner am Montozzo</figcaption></figure></div></figure>
 <figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4432.jpg" alt="Abfahrt mit Blick auf den Stausee" loading="lazy"><figcaption class="bu-drauf">Abfahrt mit Blick auf den Stausee</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4435.jpg" alt="Trail hinunter zum Stausee" loading="lazy"><figcaption class="bu-drauf">Trail hinunter zum Stausee</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4438.jpg" alt="Trail im Lärchenwald" loading="lazy"><figcaption class="bu-drauf">Trail im Lärchenwald</figcaption></figure></div><figcaption>Abfahrt zum Stausee</figcaption></figure>
 
 <div class="story tagstory">
   <div class="story-media lightbox-container">
-    <img class="story-img quer active" data-unit="t7-4" src="/bilder/mtb-alpencross/img-4442.jpg" alt="Erster Blick auf die Brenta" loading="lazy"><img class="story-img quer" data-unit="t7-5" src="/bilder/mtb-alpencross/img-4443.jpg" alt="Hinweis auf Braunbären" loading="lazy"><img class="story-img hoch" data-unit="t7-6" src="/bilder/mtb-alpencross/img-4453.jpg" alt="Das Rifugio Vallesinella" loading="lazy"><img class="story-img quer" data-unit="t7-7" src="/bilder/mtb-alpencross/img-4466.jpg" alt="Abend am Rifugio Vallesinella" loading="lazy"><img class="story-img hoch" data-unit="t7-8" src="/bilder/mtb-alpencross/geteilt-1f369e19.jpg" alt="Feierabendbier am Rifugio Vallesinella" loading="lazy">
+    <img class="story-img quer active" data-unit="t7-2" src="/bilder/mtb-alpencross/img-4442.jpg" alt="Erster Blick auf die Brenta" loading="lazy">
     <div class="story-caption">Erster Blick auf die Brenta</div>
   </div>
   <div class="story-text">
-    <section class="story-section" data-unit="t7-4" data-caption="Erster Blick auf die Brenta"><p>Nach der Abfahrt vom Montozzo ging es durch das Val di Peio hinunter nach Cogolo und von dort auf dem gut ausgebauten Radweg durch das Val di Sole bis nach Dimaro. Eigentlich leicht bergab, aber wir hatten viel Gegenwind. In Dimaro machten wir Pause in einer Bäckerei und kauften im Supermarkt ein, bevor es den zweiten langen Anstieg hinauf Richtung Madonna di Campiglio ging.</p></section>
-    <section class="story-section pic" data-unit="t7-5" data-caption="Hinweis auf Braunbären"></section>
-    <section class="story-section hochbild" data-unit="t7-6" data-caption="Das Rifugio Vallesinella" data-unit-mobil="t7-5"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4453.jpg" alt="Das Rifugio Vallesinella" loading="lazy"><figcaption class="bu-drauf">Das Rifugio Vallesinella</figcaption></figure><div class="vollbild-text"><p>Am Nachmittag erreichten wir das Rifugio Vallesinella. Es ist sehr modern und komfortabel und Ausgangspunkt für Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section pic" data-unit="t7-7" data-caption="Abend am Rifugio Vallesinella"></section>
-    <section class="story-section pic hochbild" data-unit="t7-8" data-caption="Feierabendbier am Rifugio Vallesinella" data-unit-mobil="t7-7"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-1f369e19.jpg" alt="Feierabendbier am Rifugio Vallesinella" loading="lazy"><figcaption class="bu-drauf">Feierabendbier am Rifugio Vallesinella</figcaption></figure><div class="vollbild-luft"></div></section>
+    <section class="story-section" data-unit="t7-2" data-caption="Erster Blick auf die Brenta"><p>Nach der Abfahrt vom Montozzo rollten wir durch das Val di Peio hinunter nach Cogolo und von dort auf dem gut ausgebauten Radweg durch das Val di Sole bis nach Dimaro. Eigentlich leicht bergab, aber wir hatten viel Gegenwind. In Dimaro machten wir Pause in einer Bäckerei und kauften im Supermarkt ein, bevor der zweite lange Anstieg hinauf Richtung Madonna di Campiglio begann.</p></section>
   </div>
 </div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4443.jpg" alt="Hinweis auf Braunbären" loading="lazy"><figcaption class="bu-drauf">Hinweis auf Braunbären</figcaption></figure></div></figure>
 
-<div class="story tagstory">
+<div class="story tagstory nurhoch">
   <div class="story-media lightbox-container">
-    <img class="story-img hoch active" data-unit="t8-0" src="/bilder/mtb-alpencross/img-4477.jpg" alt="Wasserfall bei Vallesinella" loading="lazy"><img class="story-img quer" data-unit="t8-1" src="/bilder/mtb-alpencross/img-4478.jpg" alt="Morgens in den Brenta-Dolomiten" loading="lazy"><img class="story-img quer" data-unit="t8-2" src="/bilder/mtb-alpencross/img-4487.jpg" alt="Pause am Lago di Valagola" loading="lazy"><img class="story-img quer" data-unit="t8-3" src="/bilder/mtb-alpencross/img-4497.jpg" alt="Schiebestück kurz vor dem höchsten Punkt der Etappe" loading="lazy"><img class="story-img hoch" data-unit="t8-4" src="/bilder/mtb-alpencross/img-4513.jpg" alt="Lago di Tenno" loading="lazy"><img class="story-img quer" data-unit="t8-5" src="/bilder/mtb-alpencross/img-4517.jpg" alt="Erster Blick auf den Gardasee" loading="lazy">
+    <img class="story-img hoch active" data-unit="t7-3" src="/bilder/mtb-alpencross/img-4453.jpg" alt="Das Rifugio Vallesinella" loading="lazy">
+    <div class="story-caption">Das Rifugio Vallesinella</div>
+  </div>
+  <div class="story-text">
+    <section class="story-section hochbild" data-unit="t7-3" data-caption="Das Rifugio Vallesinella"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4453.jpg" alt="Das Rifugio Vallesinella" loading="lazy"><figcaption class="bu-drauf">Das Rifugio Vallesinella</figcaption></figure><div class="vollbild-text"><p>Am Nachmittag erreichten wir das Rifugio Vallesinella. Es ist sehr modern und komfortabel und Ausgangspunkt für Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.</p></div><div class="vollbild-luft"></div></section>
+  </div>
+</div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4466.jpg" alt="Abend am Rifugio Vallesinella" loading="lazy"><figcaption class="bu-drauf">Abend am Rifugio Vallesinella</figcaption></figure><figure style="--ar:0.563"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-1f369e19.jpg" alt="Feierabendbier am Rifugio Vallesinella" loading="lazy"><figcaption class="bu-drauf">Feierabendbier am Rifugio Vallesinella</figcaption></figure></div></figure>
+
+<div class="story tagstory nurhoch">
+  <div class="story-media lightbox-container">
+    <img class="story-img hoch active" data-unit="t8-0" src="/bilder/mtb-alpencross/img-4477.jpg" alt="Wasserfall bei Vallesinella" loading="lazy">
     <div class="story-caption">Wasserfall bei Vallesinella</div>
   </div>
   <div class="story-text">
-    <section class="story-section hochbild" id="tag8" data-unit="t8-0" data-caption="Wasserfall bei Vallesinella" data-unit-mobil="t8-1"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4477.jpg" alt="Wasserfall bei Vallesinella" loading="lazy"><figcaption class="bu-drauf">Wasserfall bei Vallesinella</figcaption></figure><div class="vollbild-text"><h3>Tag 8: Madonna di Campiglio → Torbole (Gardasee)</h3><p class="etappe-zahlen"><span>↔ 64,2 km</span><span>↑ 1.160 Hm</span><span>↓ 2.606 Hm</span></p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section pic" data-unit="t8-1" data-caption="Morgens in den Brenta-Dolomiten"></section>
-    <section class="story-section pic" data-unit="t8-2" data-caption="Pause am Lago di Valagola"></section>
-    <section class="story-section" data-unit="t8-3" data-caption="Schiebestück kurz vor dem höchsten Punkt der Etappe"><p>Über den Lago di Valagola ging es hinauf zum Bregn de l’Ors, dem höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden wir einen angenehmen Platz für Ruhe und eine Pause: ein letztes Mal den Tiefblick aus den Bergen genießen, und natürlich die Glocke läuten.</p></section>
-    <section class="story-section hochbild" data-unit="t8-4" data-caption="Lago di Tenno" data-unit-mobil="t8-3"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4513.jpg" alt="Lago di Tenno" loading="lazy"><figcaption class="bu-drauf">Lago di Tenno</figcaption></figure><div class="vollbild-text"><p>Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer und mediterraner: erst Apfelplantagen, dann Weinreben. Die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche ging es am Lago di Tenno vorbei und über versteckte Wege noch einmal hinunter zum See.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section" data-unit="t8-5" data-caption="Erster Blick auf den Gardasee"><p>Irgendwann auf dem Weg hinunter ging Kais Bremse kaputt, Öl lief aus. Ein Glück, dass das hier passiert ist und nicht ein paar Stunden zuvor in den Bergen.</p></section>
+    <section class="story-section hochbild" id="tag8" data-unit="t8-0" data-caption="Wasserfall bei Vallesinella"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4477.jpg" alt="Wasserfall bei Vallesinella" loading="lazy"><figcaption class="bu-drauf">Wasserfall bei Vallesinella</figcaption></figure><div class="vollbild-text"><h3>Tag 8: Madonna di Campiglio → Torbole (Gardasee)</h3><p class="etappe-zahlen"><span>↔ 64,2 km</span><span>↑ 1.160 Hm</span><span>↓ 2.606 Hm</span></p></div><div class="vollbild-luft"></div></section>
+  </div>
+</div>
+<figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4478.jpg" alt="Morgens in den Brenta-Dolomiten" loading="lazy"><figcaption class="bu-drauf">Morgens in den Brenta-Dolomiten</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4487.jpg" alt="Pause am Lago di Valagola" loading="lazy"><figcaption class="bu-drauf">Pause am Lago di Valagola</figcaption></figure></div></figure>
+
+<div class="story tagstory">
+  <div class="story-media lightbox-container">
+    <img class="story-img quer active" data-unit="t8-1" src="/bilder/mtb-alpencross/img-4497.jpg" alt="Schiebestück kurz vor dem höchsten Punkt der Etappe" loading="lazy"><img class="story-img hoch" data-unit="t8-2" src="/bilder/mtb-alpencross/img-4513.jpg" alt="Lago di Tenno" loading="lazy"><img class="story-img quer" data-unit="t8-3" src="/bilder/mtb-alpencross/img-4517.jpg" alt="Erster Blick auf den Gardasee" loading="lazy">
+    <div class="story-caption">Schiebestück kurz vor dem höchsten Punkt der Etappe</div>
+  </div>
+  <div class="story-text">
+    <section class="story-section" data-unit="t8-1" data-caption="Schiebestück kurz vor dem höchsten Punkt der Etappe"><p>Vom Lago di Valagola stiegen wir hinauf zum Bregn de l’Ors, dem höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden wir einen angenehmen Platz für Ruhe und eine Pause: ein letztes Mal den Tiefblick aus den Bergen genießen, und natürlich die Glocke läuten.</p></section>
+    <section class="story-section hochbild" data-unit="t8-2" data-caption="Lago di Tenno" data-unit-mobil="t8-1"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4513.jpg" alt="Lago di Tenno" loading="lazy"><figcaption class="bu-drauf">Lago di Tenno</figcaption></figure><div class="vollbild-text"><p>Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer und mediterraner: erst Apfelplantagen, dann Weinreben. Die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche führte der Weg am Lago di Tenno vorbei und über versteckte Wege noch einmal hinunter zum See.</p></div><div class="vollbild-luft"></div></section>
+    <section class="story-section" data-unit="t8-3" data-caption="Erster Blick auf den Gardasee"><p>Irgendwann auf dem Weg hinunter ging Kais Bremse kaputt, Öl lief aus. Ein Glück, dass das hier passiert ist und nicht ein paar Stunden zuvor in den Bergen.</p></section>
   </div>
 </div>
 <figure class="bildreihe"><div class="reihe"><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4524.jpg" alt="Angekommen: am Hafen von Riva del Garda" loading="lazy"><figcaption class="bu-drauf">Angekommen: am Hafen von Riva del Garda</figcaption></figure><figure style="--ar:1.333"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4526.jpg" alt="Eis zur Ankunft in Riva del Garda" loading="lazy"><figcaption class="bu-drauf">Eis zur Ankunft in Riva del Garda</figcaption></figure></div><figcaption>Ankunft in Riva del Garda</figcaption></figure>
 
 <div class="story tagstory nurhoch">
   <div class="story-media lightbox-container">
-    <img class="story-img hoch active" data-unit="t8-6" src="/bilder/mtb-alpencross/geteilt-1703fca4.jpg" alt="Angekommen im Gardasee" loading="lazy"><img class="story-img hoch" data-unit="t8-7" src="/bilder/mtb-alpencross/img-4536.jpg" alt="Abend mit Blick auf den Gardasee" loading="lazy">
+    <img class="story-img hoch active" data-unit="t8-4" src="/bilder/mtb-alpencross/geteilt-1703fca4.jpg" alt="Angekommen im Gardasee" loading="lazy"><img class="story-img hoch" data-unit="t8-5" src="/bilder/mtb-alpencross/img-4536.jpg" alt="Abend mit Blick auf den Gardasee" loading="lazy">
     <div class="story-caption">Angekommen im Gardasee</div>
   </div>
   <div class="story-text">
-    <section class="story-section hochbild" data-unit="t8-6" data-caption="Angekommen im Gardasee"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-1703fca4.jpg" alt="Angekommen im Gardasee" loading="lazy"><figcaption class="bu-drauf">Angekommen im Gardasee</figcaption></figure><div class="vollbild-text"><p>Das Eis in Riva hatten wir uns verdient. Geschafft – und wir waren stolz. Zur Abkühlung ging es in den See, natürlich mit Siegerfoto. Im Rückblick war die Natur in den vier Ländern sehr unterschiedlich, wir sind durch ganz verschiedene Klimazonen gefahren. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.</p></div><div class="vollbild-luft"></div></section>
-    <section class="story-section hochbild" data-unit="t8-7" data-caption="Abend mit Blick auf den Gardasee"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4536.jpg" alt="Abend mit Blick auf den Gardasee" loading="lazy"><figcaption class="bu-drauf">Abend mit Blick auf den Gardasee</figcaption></figure><div class="vollbild-text"><p>Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf den See.</p></div><div class="vollbild-luft"></div></section>
+    <section class="story-section hochbild" data-unit="t8-4" data-caption="Angekommen im Gardasee"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/geteilt-1703fca4.jpg" alt="Angekommen im Gardasee" loading="lazy"><figcaption class="bu-drauf">Angekommen im Gardasee</figcaption></figure><div class="vollbild-text"><p>Das Eis in Riva hatten wir uns verdient. Geschafft – und wir waren stolz. Zur Abkühlung gingen wir im See baden, natürlich mit Siegerfoto. Im Rückblick war die Natur in den vier Ländern sehr unterschiedlich, wir sind durch ganz verschiedene Klimazonen gefahren. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.</p></div><div class="vollbild-luft"></div></section>
+    <section class="story-section hochbild" data-unit="t8-5" data-caption="Abend mit Blick auf den Gardasee"><figure class="vollbild"><img class="lightbox-img" src="/bilder/mtb-alpencross/img-4536.jpg" alt="Abend mit Blick auf den Gardasee" loading="lazy"><figcaption class="bu-drauf">Abend mit Blick auf den Gardasee</figcaption></figure><div class="vollbild-text"><p>Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf den See.</p></div><div class="vollbild-luft"></div></section>
   </div>
 </div>
 <section class="plain" id="tag9"><h3>Tag 9: Am Gardasee</h3><p>Am Tag davor hatten wir noch überlegt, eine weitere Tour zu fahren: Rund um den See gibt es viele Trails, und wann ist man schon mal mit dem eigenen Mountainbike in diesem Eldorado? Aber mit Kais kaputter Bremse ließen wir die Räder lieber stehen und machten es uns entspannt.</p><p>Mit dem Bus ging es zum Lago di Ledro, das hat gut geklappt. Dort war es etwas ruhiger als am Gardasee. Am Abend war in der Ferne ein Waldbrand zu sehen.</p></section>
 <section class="plain" id="tag10"><h3>Tag 10: Torbole → Bahnhof Rovereto</h3><p class="etappe-zahlen"><span>↔ 22,2 km</span><span>↑ 271 Hm</span><span>↓ 146 Hm</span></p><p>Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in Rovereto. Die Strecke war gut ausgebaut und entspannt zu fahren.</p><p>Von Rovereto ging es mit dem Fernverkehrszug samt Rad nach Hause. Auch die Rückfahrt hat geklappt, obwohl der Zug hoffnungslos überfüllt war.</p></section>
-<section class="plain"><h2>Gesamteindruck</h2><p>Für mich war es das erste Mal hochalpin mit dem Mountainbike, und es hat Spaß gemacht. Die Trails lagen insgesamt bei S1–S2, an einzelnen Stellen etwas darüber, und mit Gepäck war es etwas anspruchsvoller als gewohnt. Der Taunus und die Trails um Freiburg waren ein gutes Übungsterrain, sodass ich nicht überfordert war.</p><p>Vor einigen Trails gab es Schiebepassagen, und manche Stellen waren für mich zu anspruchsvoll. Wir sind aber eher vorsichtig gefahren und haben nichts riskiert. Pannen hatte ich keine – bei Kai ging auf den letzten Kilometern vor dem Gardasee die Bremse kaputt, zum Glück erst dort und nicht schon in den Bergen.</p><p>Mit dem Wetter hatten wir Glück: An den ersten Tagen gab es etwas Regen, aber nichts Problematisches, und auch sonst hat alles gepasst. Anstrengend waren eher manche Anstiege auf Asphalt in der Sonne, wenn es keinen Schatten gab.</p><p>Die Regeneration war super: Dank der Vorbereitung konnte ich alles gut genießen, war nie so richtig k.o. und hatte auch nach langen Fahrtagen noch Kraftpuffer.</p><p>Zum Gepäck: Die Kombination aus einem Cyclite-Touring-Rucksack (23 l) und der Cyclite-Lenkerrolle war super und stabil.</p></section>
+<section class="plain"><h2>Gesamteindruck</h2><p>Für mich war es das erste Mal hochalpin mit dem Mountainbike, und es hat Spaß gemacht. Die Trails lagen insgesamt bei S1–S2, an einzelnen Stellen etwas darüber, und mit Gepäck war es etwas anspruchsvoller als gewohnt. Der Taunus und die Trails um Freiburg waren ein gutes Übungsterrain, sodass ich nicht überfordert war.</p><p>Die Route bot viel Abwechslung: ständig wechselnde Landschaften, hoch und runter, Genuss und Herausforderung. Hin und wieder gab es einen Transfer und steile Stücke, aber insgesamt war alles gut zu fahren, nur wenige Stellen waren nicht fahrbar.</p><p>Vor einigen Trails mussten wir schieben, und manche Stellen waren für mich zu anspruchsvoll. Wir sind aber eher vorsichtig gefahren und haben nichts riskiert. Pannen hatte ich keine – bei Kai ging auf den letzten Kilometern vor dem Gardasee die Bremse kaputt, zum Glück erst dort und nicht schon in den Bergen.</p><p>Mit dem Wetter hatten wir Glück: An den ersten Tagen gab es etwas Regen, aber nichts Problematisches, und auch sonst hat alles gepasst. Anstrengend waren eher manche Anstiege auf Asphalt in der Sonne, wenn es keinen Schatten gab.</p><p>Die Regeneration war super: Dank der Vorbereitung konnte ich alles gut genießen, war nie so richtig k.o. und hatte auch nach langen Fahrtagen noch Kraftpuffer.</p><p>Zum Gepäck: Die Kombination aus einem Cyclite-Touring-Rucksack (23 l) und der Cyclite-Lenkerrolle war super und stabil.</p></section>
 <section class="plain"><h2>Fazit</h2><p>Eine tolle Tour und Erfahrung mit schönen Trails. Ich wäre gerne noch weitergefahren.</p></section>
 
 <section class="plain crosslink">
