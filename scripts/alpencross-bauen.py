@@ -83,70 +83,75 @@ EINLEITUNG = ('Mein erster Alpencross, zusammen mit meinem Freund Kai: in acht E
               'Trails und eine schöne Abwechslung bei Unterkünften und Regionen – am Ende wäre ich gerne noch '
               'weitergefahren.')
 TEXTE = {
-    # Tag 1 nach Jannis' Antworten (28.11.2026, Interview)
-    1: ['Mit dem Zug ging es nach Füssen – und es hat geklappt, die erste Entspannung, denn bei der Bahn weiß man '
-        'ja nie. Losgefahren sind wir erst um kurz vor drei am Nachmittag, deshalb haben wir die erste Etappe auf zwei Tage aufgeteilt.',
-        'Schnell ging es aus Füssen raus und den ersten Anstieg hinauf zum Schloss Neuschwanstein, für mich das erste Mal. '
-        'Es war sehr voll: Für den bekannten Blick von der Brücke hätte man anstehen müssen. Das hat uns zu lange gedauert, '
-        'also sind wir weitergefahren.',
-        'Dann kam der erste Trail, mit leicht glitschigen Wurzeln. Mit dem Gepäck habe ich mich noch unsicher gefühlt und '
-        'gehofft, dass es an den nächsten Tagen besser runterrollt.',
-        'Am Plansee gab es die verdiente Abkühlung: schönes Baden, sogar Taucher waren unterwegs. Der Uferweg danach war '
-        'idyllischer Flow ohne Schwierigkeiten, aber spaßig.',
-        'Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal. Der erste Tag war geschafft, eine gute Einstimmung. '
-        'Zur Belohnung gab es ein Weizen.'],
-    # Tag 2 nach Jannis' Antworten (28.11.2026, Interview)
-    2: ['Am Morgen lag leichter Nebel. Die Strecke war leicht hügelig und angenehm zum Einrollen, Richtung Fernpass dann '
-        'naturnah. Das Ziel des Tages war der Blindseetrail.',
-        'Der Trail hatte einen tollen Ausblick, landschaftlich der Wahnsinn mit dem Blick auf den See. Einzelne Stellen haben '
-        'wir geschoben, aber es hat Spaß gemacht, und wir haben immer wieder Pausen zum Gucken eingelegt.',
-        'Bis ganz zum See sind wir nicht gefahren. Der Inntal-Radweg danach war eher Transfer durch ein industriell geprägtes '
-        'Tal, auf dem wir Strecke gemacht haben.',
-        'Am Ende kam noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir zehn Minuten vor einem Gewitter da – '
-        'erleichtert und zufrieden mit dem Timing. Am Kloster gab es ein sehr gutes Abendessen und ein Frühstücksbuffet, '
-        'das Zimmer war komfortabel.'],
-    # Tag 3 nach Jannis' Antworten (28.11.2026, Interview)
-    3: ['Der dritte Tag war eher ein Transfertag ohne großes Trail-Highlight. Am Anfang gab es aber einen kleinen Trail: '
-        'den Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg. Ein Naturtrail, an den Seiten steil '
-        'abfallend – alles fahrbar, aber langsam.',
-        'Ischgl war im Sommer wie leergefegt, eine komische Atmosphäre. Von dort ging es auf einer Asphaltstraße hoch.',
-        'Oben gab es Seen, leider kaum Pause, weil sich Regen andeutete. Die letzten 15 Minuten sind wir gesprintet und '
-        'trotzdem triefnass an der Bodenalpe angekommen. Dort hieß es trocknen, Wäsche waschen und Komfort genießen – am '
-        'nächsten Tag ging es frisch und trocken weiter.'],
-    # Tag 4 nach Jannis' Antworten (29.11.2026, Interview)
-    4: ['Der Highlight-Tag. Nach dem Frühstück ging es durch das Fimbatal: tolle Landschaft, der Weg schlängelt sich '
-        'leicht, dazu Murmeltiere. Bis zur Heidelberger Hütte war es entspannt.',
-        'Dann kam der Anstieg zum Fimbapass, mit häufigen Schiebe- und Tragepassagen.',
-        'Der Fimbapass Trail bergab war gut zu fahren, mit viel Schotter. So langsam hatte ich mich wieder ans Bergabfahren '
-        'gewöhnt – eines der Highlights der Tour.',
-        'Ein weiteres Highlight war die Fahrt entlang eines Flusses durch die UNESCO-Biosfera Engiadina Val Müstair, '
-        'zu der auch der Schweizerische Nationalpark gehört. Am Ende war es nochmal richtig toll: euphorisch durch die '
-        'Landschaft, flowige Singletrails, auch im Anstieg. Die Euphorie über die Landschaft vertrieb die Erschöpfung – '
-        'es fühlte sich nicht an wie 2.000 Höhenmeter. Der letzte Trail war allerdings sehr steil. Im Al Rom in Tschierv '
-        'hatten wir dann viel Hunger, bei Schweizer Preisen. Die Unterkunft war fahrradfreundlich und komfortabel.'],
-    # Tag 5 nach Jannis' Antworten (29.11.2026, Interview)
-    5: ['Am Morgen ging es einen starken Anstieg hinauf, viel befahren, auch von E-Bikern. Es war heiß, eine erfrischende '
-        'Pause am Fluss tat gut.',
-        'Oben dann eine Ebene im Hochtal, danach die Einfahrt nach Italien und die Einkehr am See: Espresso und Dolci.',
-        'Flott ging es die Serpentinen hinunter. Am Ende konnte man sie über eine steile Schotterabfahrt abkürzen.',
-        'Dann ging es hinauf zur La Baita: sehr steil, teilweise wieder schieben, durch kleine verlassene italienische '
-        'Dörfer. Idyllisch am Ende die Almen vor der Hütte am Fluss, alles naturbelassen.',
-        'Die La Baita liegt entlegen und idyllisch und ist sehr persönlich, mit einem leidenschaftlichen Hüttenwirt: Zur '
-        'Begrüßung gab es selbst gepflückte Mirabellen und seine eigene Holunderschorle. Nur fünf Gäste waren am Abend da, '
-        'alle mit dem Mountainbike unterwegs. Zum Essen gab es Steinpilzrisotto – unsere erste italienische Hütte, nach einer langen Etappe.'],
-    # Tag 6 nach Jannis' Antworten (29.11.2026, Interview)
-    6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, weil Gewitter angesagt waren. '
-        'Zuerst ging es hoch zu einer Scharte, danach auf Asphalt hinauf zum Passo di Gavia, Rennräder zogen an uns vorbei.',
-        'Hinunter nach Pezzo ging es über den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt.',
-        'Mittags waren wir schon an der Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen kleinen '
-        'Dorf. Mittags gab es Pizza, abends lokale traditionelle Gerichte. Die Wirtsleute waren sehr herzlich und einladend.',
-        'Wäsche waschen, und nach zwei langen Etappen haben wir es uns gut gehen lassen.'],
-    # Tag 7 nach Jannis' Antworten (29.11.2026, Interview; Rest folgt)
-    7: ['Vorbei an einer Hütte ging es hoch zur Forcellina di Montozzo, die letzte Rampe mit teilweise 30 % Steigung – '
-        'selbst das Schieben war herausfordernd.',
-        'Das Rifugio Vallesinella ist sehr modern und komfortabel. Es ist Ausgangspunkt für Wanderungen in die Brenta, '
-        'entsprechend waren viele Leute und Busse da. Vom Zimmer und von der Terrasse hatten wir einen sehr schönen Blick '
-        'auf die Brenta. Das Essen war eher mittelmäßig.'],
+    # Tag 1–7 nach Jannis' Antworten im Interview (28./29.11.2026), am 29.11. ausführlicher und persönlicher gefasst
+    1: ['Die Anreise mit dem Zug nach Füssen hat geklappt – die erste Erleichterung, denn bei der Bahn weiß man ja nie. '
+        'Erst um kurz vor drei am Nachmittag saßen wir endlich auf den Rädern. Die erste Etappe hatten wir deshalb von '
+        'vornherein auf zwei Tage aufgeteilt.',
+        'Schnell waren wir aus Füssen heraus, und schon ging es den ersten Anstieg hinauf zum Schloss Neuschwanstein. Für '
+        'mich war es das erste Mal dort, und es war entsprechend voll: Für den bekannten Blick von der Marienbrücke hätten '
+        'wir anstehen müssen. Das war uns zu lang, also ging es weiter.',
+        'Dann der erste Trail, mit leicht glitschigen Wurzeln. Mit dem ungewohnten Gepäck am Rad fühlte ich mich noch '
+        'unsicher und hoffte, dass es an den nächsten Tagen besser runterrollen würde.',
+        'Am Plansee kam die verdiente Abkühlung. Das Baden im See war wunderschön, sogar Taucher waren unterwegs. Danach '
+        'rollten wir auf dem Uferweg am Wasser entlang: idyllischer Flow, ohne Schwierigkeiten, einfach spaßig.',
+        'Fünf Minuten vor Heiterwang setzte leichter Regen ein – egal, wir waren ja fast da. Der erste Tag war geschafft '
+        'und eine gute Einstimmung auf die kommenden. Zur Belohnung gab es ein Weizen.'],
+    2: ['Am Morgen lag leichter Nebel über dem Tal. Die Strecke war zunächst leicht hügelig und angenehm zum Einrollen, '
+        'Richtung Fernpass wurde sie naturnäher. Im Kopf hatten wir schon das Ziel des Tages: den Blindseetrail.',
+        'Und der hat gehalten, was wir uns von ihm versprochen hatten. Landschaftlich war er der Wahnsinn, mit tollen '
+        'Ausblicken auf den See. Einzelne Stellen haben wir geschoben, aber das hat dem Spaß keinen Abbruch getan, und '
+        'immer wieder haben wir angehalten, einfach um zu schauen.',
+        'Bis ganz hinunter zum See sind wir nicht gefahren. Danach kam das Kontrastprogramm: Auf dem Inntal-Radweg ging es '
+        'durch ein industriell geprägtes Tal, reiner Transfer, auf dem wir Strecke gemacht haben.',
+        'Zum Schluss wartete noch der Anstieg hinauf zum Klostergut Kronburg. Diesmal waren wir schneller als das Wetter: '
+        'zehn Minuten vor dem Gewitter waren wir da, erleichtert und ziemlich zufrieden mit unserem Timing. Der Abend am '
+        'Kloster war dann ein echter Genuss, mit einem sehr guten Abendessen.'],
+    3: ['Der dritte Tag war eher ein Transfertag ohne großes Trail-Highlight. Gleich zu Beginn wartete aber ein kleiner '
+        'Trail auf uns: der Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg. Ein Naturtrail, an den '
+        'Seiten steil abfallend – alles fahrbar, aber nur langsam.',
+        'Ischgl war im Sommer wie leergefegt, eine seltsame Atmosphäre für einen Ort, den man eher mit vollem '
+        'Winterbetrieb verbindet. Nach einem Stopp im Supermarkt ging es auf einer Asphaltstraße bergauf.',
+        'Oben warteten Seen, doch für eine Pause blieb kaum Zeit, denn der Himmel kündigte Regen an. Die letzten 15 Minuten '
+        'sind wir regelrecht gesprintet und kamen trotzdem triefnass an der Bodenalpe an. Umso mehr haben wir den Komfort '
+        'dort genossen: trocknen, Wäsche waschen, durchatmen. Am nächsten Morgen ging es frisch und trocken weiter.'],
+    4: ['Der Highlight-Tag. Nach dem Frühstück rollten wir durch das Fimbatal: Der Weg schlängelte sich sanft durch eine '
+        'tolle Landschaft, und Murmeltiere waren zu sehen. Bis zur Heidelberger Hütte war es entspannt.',
+        'Dann wurde es ernst. Der Anstieg zum Fimbapass hieß oft schieben und tragen, Schritt für Schritt nach oben.',
+        'Oben dann die Belohnung: Der Fimbapass Trail war gut zu fahren, mit viel Schotter, und so langsam hatte ich mich '
+        'wieder ans Bergabfahren gewöhnt. Für mich eines der Highlights der ganzen Tour.',
+        'Nach einer Pause an einem Eiscafé mit Bäckerei in Scuol ging es an einem Fluss entlang durch die UNESCO-Biosfera '
+        'Engiadina Val Müstair, zu der auch der Schweizerische Nationalpark gehört – noch ein Highlight. Gegen Ende wurde es '
+        'noch einmal richtig toll: flowige Singletrails, sogar im Anstieg, und wir fuhren regelrecht euphorisch durch die '
+        'Landschaft. Die Begeisterung hat die Erschöpfung verdrängt, die 2.000 Höhenmeter fühlten sich nicht so an. Nur der '
+        'letzte Trail war sehr steil. Im Al Rom in Tschierv kamen wir mit großem Hunger an, bei Schweizer Preisen. Dafür ist '
+        'die Unterkunft fahrradfreundlich und komfortabel.'],
+    5: ['Der Morgen begann mit einem starken Anstieg, auf dem viel los war, auch mit vielen E-Bikern. Es war heiß, und '
+        'eine Pause am Fluss war eine willkommene Erfrischung.',
+        'Oben öffnete sich eine Ebene im Hochtal. Danach ging es über die Grenze nach Italien, und am ersten See gönnten '
+        'wir uns in einem schönen Café Espresso und Dolci.',
+        'Flott ging es die Serpentinen der Scale di Fraele hinunter. Ganz am Ende ließen sie sich über eine steile '
+        'Schotterabfahrt abkürzen.',
+        'Der Weg hinauf zur La Baita forderte uns noch einmal: sehr steil, teilweise wieder schieben, vorbei an kleinen '
+        'verlassenen Dörfern. Am Ende wurde es idyllisch, mit Almen am Fluss vor der Hütte, alles naturbelassen.',
+        'Die La Baita liegt entlegen und ist sehr persönlich, geführt von einem leidenschaftlichen Hüttenwirt. Zur '
+        'Begrüßung gab es selbst gepflückte Mirabellen und seine eigene Holunderschorle. Am Abend waren wir nur fünf Gäste, '
+        'alle mit dem Mountainbike unterwegs, und es gab Steinpilzrisotto. Nach der langen Etappe genau das Richtige – '
+        'unsere erste italienische Hütte.'],
+    6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, denn es waren Gewitter angesagt. '
+        'Zuerst führte der Weg hinauf zu einer Scharte, danach auf Asphalt zum Passo di Gavia, wo Rennradfahrer an uns '
+        'vorbeizogen. Oben gab es Espresso und Kuchen.',
+        'Hinunter nach Pezzo nahmen wir den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt. Hier war volle '
+        'Konzentration gefragt.',
+        'Schon mittags waren wir an unserer Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen '
+        'kleinen Dorf. Die Wirtsleute haben uns sehr herzlich aufgenommen. Mittags gab es Pizza, abends lokale, '
+        'traditionelle Gerichte.',
+        'Den Rest des Tages haben wir ruhig angehen lassen: Wäsche waschen und es uns nach zwei langen Etappen einfach gut '
+        'gehen lassen.'],
+    7: ['Von Pezzo ging es gleich bergauf, vorbei an einer Hütte und hinauf zur Forcellina di Montozzo. Die letzte Rampe '
+        'hatte teilweise 30 % Steigung, selbst das Schieben war hier eine Herausforderung.',
+        'Am Nachmittag erreichten wir das Rifugio Vallesinella. Es ist sehr modern und komfortabel und Ausgangspunkt für '
+        'Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer '
+        'und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.'],
     8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
     10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in '
@@ -182,47 +187,59 @@ OFFEN = [
 BILD = f'/bilder/{SLUG}/'
 TITELBILD = ('geteilt-1703fca4', 'Angekommen im Gardasee')
 FOTOS = {
+    # Reihenfolge je Tag nach Aufnahme (iPhone-Nummern; geteilte Fotos nach Inhalt eingeordnet).
+    # ('#reihe', n, None) setzt die n-te Bildreihe aus REIHEN[tag] an diese Stelle, ('#clip', None, None) den Clip.
     1: [('geteilt-646806dd', 'Start am Bahnhof Füssen', 0),
         ('img-4141', 'Schloss Neuschwanstein mit der Marienbrücke', 1),
         ('img-4147', 'Erste Pause am Plansee', 2),
-        ('img-4155', 'Rast am Plansee', 3),
+        ('#reihe', 0, None),
+        ('img-4170', 'Auf dem Uferweg am Plansee', 3),
+        ('img-4171', 'Uferweg über dem türkisen Plansee', None),
         ('img-4177', 'Auf dem Uferweg am Plansee', 4)],
     2: [('img-4208', 'Morgennebel auf dem Weg Richtung Ehrwald', 0),
+        ('#clip', None, None),
         ('img-4216', 'Die Zugspitze von der Alm aus', None),
         ('img-4217', 'Einstieg in den Blindseetrail', 1),
         ('img-4221', 'Auf dem Blindseetrail', None),
-        ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', 2),
-        ('img-4262', 'Feierabend nach der Etappe', 3)],
+        ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', None),
+        ('#reihe', 0, None),
+        ('img-4262', 'Feierabend nach der Etappe', (2, 3))],
     3: [('img-4264', 'Morgen am Klostergut Kronburg', 0),
         ('img-4268', 'Pause oberhalb des Paznauntals', None),
         ('img-4270', 'An der Trisanna im Paznaun', None),
         ('img-4272', 'Die Trisanna bei Ischgl', (1, 2))],
     4: [('img-4279', 'Morgens im Fimbatal', 0),
+        ('#clip', None, None),
         ('img-4286', 'Schiebepassage kurz vor dem Fimbapass', 1),
         ('geteilt-285c211b', 'Am Fimbapass', None),
         ('img-4292', 'Abfahrt vom Fimbapass', 2),
-        ('img-4293', 'Scuol mit der Kirche über dem Inn', None),
-        ('img-4298', 'Im Val S-charl', 3)],
+        ('img-4293', 'Scuol mit der Kirche über dem Inn', 3),
+        ('img-4298', 'Im Val S-charl', None),
+        ('#reihe', 0, None)],
     5: [('img-4321', 'Bach auf dem Weg zum Döss Radond', 0),
         ('img-4336', 'Im Val Mora', 1),
         ('img-4347', 'Die Serpentinen der Scale di Fraele', 2),
+        ('#reihe', 0, None),
         ('img-4358', 'Almsiedlung im Val Grosina', 3),
         ('img-4368', 'Willkommen an der Hütte La Baita', 4),
         ('img-4378', 'Abendspaziergang an der Hütte La Baita', None),
         ('img-4390', 'Die Hütte La Baita am Abend', None)],
     6: [('geteilt-beef35bc', 'Am Passo di Gavia', 0),
-        ('img-4399', 'See unterhalb des Passo di Gavia', None),
-        ('img-4406', 'Alm auf dem Weg nach Pezzo', 1),
+        ('img-4399', 'See unterhalb des Passo di Gavia', 1),
+        ('#reihe', 0, None),
+        ('img-4406', 'Alm auf dem Weg nach Pezzo', None),
         ('img-4410', 'Mittagspause in Pezzo', 2),
         ('geteilt-44fb5825', 'Mit der Wirtin unserer Unterkunft in Pezzo', None),
         ('geteilt-07575dc2', 'Aperitif am Abend in Pezzo', 3)],
     7: [('img-4425', 'Rückblick ins Tal oberhalb von Pezzo', None),
-        ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', 0),
+        ('img-4426', 'Auf dem Weg zur Forcellina di Montozzo', 0),
+        ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', None),
         ('img-4431', 'Steinmänner am Montozzo', None),
+        ('#reihe', 0, None),
         ('img-4442', 'Erster Blick auf die Brenta', None),
         ('img-4443', 'Hinweis auf Braunbären', None),
-        ('img-4453', 'Das Rifugio Vallesinella', None),
-        ('img-4466', 'Abend am Rifugio Vallesinella', 1),
+        ('img-4453', 'Das Rifugio Vallesinella', 1),
+        ('img-4466', 'Abend am Rifugio Vallesinella', None),
         ('geteilt-1f369e19', 'Feierabendbier am Rifugio Vallesinella', None)],
     8: [('img-4477', 'Wasserfall bei Vallesinella', None),
         ('img-4478', 'Morgens in den Brenta-Dolomiten', None),
@@ -236,13 +253,12 @@ FOTOS = {
 # Bildreihen am Ende eines Tages (Bestauswahl v2, Jannis 28.11.: „Mache ggf Collagen“): (Titel, [(Datei, eigene Unterschrift oder None)]).
 # Eigene Unterschriften nur, wo Jannis eine geschrieben hat; sonst gilt der Reihentitel.
 REIHEN = {
-    1: [('Am Plansee', [('img-4152', 'Am Ufer des Plansees'), ('img-4161', 'Am Plansee'),
-                        ('img-4170', 'Auf dem Uferweg am Plansee'), ('img-4171', 'Uferweg über dem türkisen Plansee')])],
+    1: [('Am Plansee', [('img-4152', 'Am Ufer des Plansees'), ('img-4155', 'Rast am Plansee'), ('img-4161', 'Am Plansee')])],
     2: [('Auf dem Blindseetrail', [('img-4225', 'Abfahrt auf dem Blindseetrail'), ('img-4227', None), ('img-4230', None)])],
     4: [('Im Val S-charl', [('img-4299', None), ('img-4301', None)])],
     5: [('Im Val Grosina', [('img-4357', 'Im Val Grosina'), ('img-4359', 'Weg durchs Val Grosina')])],
     6: [('Trail hinunter Richtung Pezzo', [('img-4403', None), ('img-4404', None), ('geteilt-3f14a706', None)])],
-    7: [('Abfahrt zum Stausee', [('img-4426', 'Auf dem Weg zur Forcellina di Montozzo'), ('img-4432', 'Abfahrt mit Blick auf den Stausee'),
+    7: [('Abfahrt zum Stausee', [('img-4432', 'Abfahrt mit Blick auf den Stausee'),
                                  ('img-4435', 'Trail hinunter zum Stausee'), ('img-4438', 'Trail im Lärchenwald')])],
     8: [('Ankunft in Riva del Garda', [('img-4524', 'Angekommen: am Hafen von Riva del Garda'), ('img-4526', 'Eis zur Ankunft in Riva del Garda')]),
         ('Abend oberhalb von Torbole', [('img-4536', 'Abend mit Blick auf den Gardasee'), ('img-4538', 'Abendessen oberhalb von Torbole')])],
@@ -514,45 +530,50 @@ LEGENDE = """  <div class="legend">
 # --------------------------------------------------------------------------- Bericht
 
 def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
-    """Sticky-Story eines Tages: ein Abschnitt je Foto, Texte stehen neben dem in FOTOS genannten Foto."""
-    fotos, texte = FOTOS[tag], TEXTE.get(tag, [])
+    """Ein Tag in Aufnahme-Reihenfolge: Sticky-Storys (ein Abschnitt je Foto, Text neben dem in FOTOS genannten Foto),
+    unterbrochen von Bildreihen und Clips an der Stelle, an der sie in FOTOS stehen."""
+    eintraege, texte = FOTOS[tag], TEXTE.get(tag, [])
     def liste(a):  # Absatz: None, Index oder Tupel von Indizes
         return [] if a is None else list(a) if isinstance(a, tuple) else [a]
-    genutzt = sorted(i for _, _, a in fotos for i in liste(a))
+    genutzt = sorted(i for n, _, a in eintraege if not n.startswith('#') for i in liste(a))
     assert genutzt == list(range(len(texte))), f'Tag {tag}: Absätze {genutzt}, Texte {len(texte)}'
-    arten = [art(n) for n, _, _ in fotos]
-    units = [f't{tag}-{i}' for i in range(len(fotos))]
-    def ersatz(i):  # Querformat für den Handy-Streifen neben einem Hochformat
-        vor = [units[j] for j in range(i) if arten[j] == 'quer']
-        nach = [units[j] for j in range(i + 1, len(fotos)) if arten[j] == 'quer']
-        return (vor[-1:] or nach[:1] or [None])[0]
-    imgs, secs = [], []
-    for i, (name, bu, absatz) in enumerate(fotos):
-        bu_ = esc(bu)
-        imgs.append(f'<img class="story-img {arten[i]}{" active" if i == 0 else ""}" data-unit="{units[i]}" '
-                    f'src="{bild(name)}" alt="{bu_}" loading="lazy">')
-        inhalt = ''
-        if i == 0:
-            inhalt += f'<h3>{esc(titel)}</h3>{zahlen_html}'
-        for i in liste(absatz):
-            inhalt += '<p>' + esc(texte[i]) + '</p>'
-        if i == 0:
-            inhalt += platzhalter_html
-        attr = (f' id="tag{tag}"' if i == 0 else '') + f' data-unit="{units[i]}" data-caption="{bu_}"'
-        cls = '' if inhalt else ' pic'
-        if arten[i] == 'hoch':
-            e = ersatz(i)
-            if e:
-                attr += f' data-unit-mobil="{e}"'
-            voll = (f'<figure class="vollbild"><img class="lightbox-img" src="{bild(name)}" alt="{bu_}" loading="lazy">'
-                    f'<figcaption class="bu-drauf">{bu_}</figcaption></figure>')
-            text_ = (f'<div class="vollbild-text">{inhalt}</div>' if inhalt else '') + '<div class="vollbild-luft"></div>'
-            secs.append(f'<section class="story-section{cls} hochbild"{attr}>{voll}{text_}</section>')
-        else:
-            secs.append(f'<section class="story-section{cls}"{attr}>{inhalt}</section>')
-    nurhoch = ' nurhoch' if 'quer' not in arten else ''
-    nl = '\n    '
-    return f"""
+    out, block, k = '', [], 0
+    def story(fotos, erste):
+        nonlocal k
+        arten = [art(n) for n, _, _ in fotos]
+        units = [f't{tag}-{k + i}' for i in range(len(fotos))]
+        k += len(fotos)
+        def ersatz(i):  # Querformat für den Handy-Streifen neben einem Hochformat
+            vor = [units[j] for j in range(i) if arten[j] == 'quer']
+            nach = [units[j] for j in range(i + 1, len(fotos)) if arten[j] == 'quer']
+            return (vor[-1:] or nach[:1] or [None])[0]
+        imgs, secs = [], []
+        for i, (name, bu, absatz) in enumerate(fotos):
+            bu_ = esc(bu)
+            imgs.append(f'<img class="story-img {arten[i]}{" active" if i == 0 else ""}" data-unit="{units[i]}" '
+                        f'src="{bild(name)}" alt="{bu_}" loading="lazy">')
+            inhalt = ''
+            if i == 0 and erste:
+                inhalt += f'<h3>{esc(titel)}</h3>{zahlen_html}'
+            for a in liste(absatz):
+                inhalt += '<p>' + esc(texte[a]) + '</p>'
+            if i == 0 and erste:
+                inhalt += platzhalter_html
+            attr = (f' id="tag{tag}"' if i == 0 and erste else '') + f' data-unit="{units[i]}" data-caption="{bu_}"'
+            cls = '' if inhalt else ' pic'
+            if arten[i] == 'hoch':
+                e = ersatz(i)
+                if e:
+                    attr += f' data-unit-mobil="{e}"'
+                voll = (f'<figure class="vollbild"><img class="lightbox-img" src="{bild(name)}" alt="{bu_}" loading="lazy">'
+                        f'<figcaption class="bu-drauf">{bu_}</figcaption></figure>')
+                text_ = (f'<div class="vollbild-text">{inhalt}</div>' if inhalt else '') + '<div class="vollbild-luft"></div>'
+                secs.append(f'<section class="story-section{cls} hochbild"{attr}>{voll}{text_}</section>')
+            else:
+                secs.append(f'<section class="story-section{cls}"{attr}>{inhalt}</section>')
+        nurhoch = ' nurhoch' if 'quer' not in arten else ''
+        nl = '\n    '
+        return f"""
 <div class="story tagstory{nurhoch}">
   <div class="story-media lightbox-container">
     {''.join(imgs)}
@@ -563,23 +584,41 @@ def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
   </div>
 </div>
 """
+    erste = True
+    for e in eintraege + [('#ende', None, None)]:
+        if not e[0].startswith('#'):
+            block.append(e)
+            continue
+        if block:
+            out += story(block, erste)
+            erste, block = False, []
+        if e[0] == '#reihe':
+            out += reihe_html(*REIHEN[tag][e[1]])
+        elif e[0] == '#clip':
+            out += clip_html(*CLIPS[tag])
+    assert not erste, f'Tag {tag}: erstes Element muss ein Foto sein'
+    return out
+
+def reihe_html(titel, bilder):
+    figs = ''
+    for name, bu in bilder:
+        w, h = Image.open(ROOT / 'public' / bild(name).lstrip('/')).size
+        alt = esc(bu or titel)
+        figs += (f'<figure style="--ar:{w / h:.3f}"><img class="lightbox-img" src="{bild(name)}" alt="{alt}" loading="lazy">'
+                 + (f'<figcaption class="bu-drauf">{esc(bu)}</figcaption>' if bu else '') + '</figure>')
+    return f'<figure class="bildreihe"><div class="reihe">{figs}</div><figcaption>{esc(titel)}</figcaption></figure>\n'
+
+def clip_html(name, bu):
+    return (f'<figure class="clip"><video muted loop playsinline preload="none" poster="{BILD}{name}.jpg" '
+            f'aria-label="{esc(bu)}"><source src="{BILD}{name}.mp4" type="video/mp4"></video>'
+            f'<figcaption>{esc(bu)} (Video ohne Ton)</figcaption></figure>\n')
 
 def tag_ende(tag):
-    """Bildreihen und Videoclip am Ende eines Tages."""
-    out = ''
-    for titel, bilder in REIHEN.get(tag, []):
-        figs = ''
-        for name, bu in bilder:
-            w, h = Image.open(ROOT / 'public' / bild(name).lstrip('/')).size
-            alt = esc(bu or titel)
-            figs += (f'<figure style="--ar:{w / h:.3f}"><img class="lightbox-img" src="{bild(name)}" alt="{alt}" loading="lazy">'
-                     + (f'<figcaption class="bu-drauf">{esc(bu)}</figcaption>' if bu else '') + '</figure>')
-        out += f'<figure class="bildreihe"><div class="reihe">{figs}</div><figcaption>{esc(titel)}</figcaption></figure>\n'
-    if tag in CLIPS:
-        name, bu = CLIPS[tag]
-        out += (f'<figure class="clip"><video muted loop playsinline preload="none" poster="{BILD}{name}.jpg" '
-                f'aria-label="{esc(bu)}"><source src="{BILD}{name}.mp4" type="video/mp4"></video>'
-                f'<figcaption>{esc(bu)} (Video ohne Ton)</figcaption></figure>\n')
+    """Bildreihen und Clip, die in FOTOS nicht an eine Stelle gesetzt sind, ans Tagesende."""
+    gesetzt = {e[1] for e in FOTOS.get(tag, []) if e[0] == '#reihe'}
+    out = ''.join(reihe_html(*r) for n, r in enumerate(REIHEN.get(tag, [])) if n not in gesetzt)
+    if tag in CLIPS and not any(e[0] == '#clip' for e in FOTOS.get(tag, [])):
+        out += clip_html(*CLIPS[tag])
     return out
 
 CLIP_JS = """
