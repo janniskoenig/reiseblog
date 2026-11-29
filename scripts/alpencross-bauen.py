@@ -51,6 +51,11 @@ ETAPPEN = [
     (7, '07.08.', 'Pezzo', 'Madonna di Campiglio', 65.5, 2026, 2090, 8.87),
     (8, '08.08.', 'Madonna di Campiglio', 'Torbole (Gardasee)', 64.2, 1160, 2606, 8.17),
 ]
+# Komoot-Aufzeichnungen je Tag (Tour-IDs aus dem Artifact „Meine Touren“); Tag 4 und 7 dort ohne ID
+KOMOOT = {1: '3161285163', 2: '3164153571', 3: '3166969400', 5: '3173497292', 6: '3175135411',
+          8: '3181782049', 10: '3187322933'}
+def komoot_url(tag):
+    return f'https://www.komoot.com/tour/{KOMOOT[tag]}' if tag in KOMOOT else ''
 RUECKFAHRT = (10, '10.08.', 'Torbole', 'Bahnhof Rovereto', 22.2, 271, 146, 2.57)
 
 # Übernachtungen: Name wie in Jannis' Stichpunkten; Lage = Etappenende im Track
@@ -228,10 +233,9 @@ FOTOS = {
         ('#clip', None, None),
         ('img-4216', 'Die Zugspitze von der Alm aus', None),
         ('img-4217', 'Einstieg in den Blindseetrail', 1),
-        ('img-4221', 'Auf dem Blindseetrail', None),
-        ('img-4224', 'Blick vom Blindseetrail auf den Blindsee', None),
         ('#reihe', 0, None),
-        ('img-4262', 'Feierabend nach der Etappe', (2, 3))],
+        ('img-4230', 'Auf dem Blindseetrail', (2, 3)),
+        ('img-4262', 'Feierabend nach der Etappe', None)],
     3: [('img-4264', 'Morgen am Klostergut Kronburg', 0),
         ('img-4268', 'Pause oberhalb des Paznauntals', None),
         ('img-4270', 'An der Trisanna im Paznaun', None),
@@ -242,7 +246,6 @@ FOTOS = {
         ('geteilt-285c211b', 'Am Fimbapass', None),
         ('img-4292', 'Abfahrt vom Fimbapass', 2),
         ('img-4293', 'Scuol mit der Kirche über dem Inn', 3),
-        ('img-4298', 'Im Val S-charl', None),
         ('#reihe', 0, None)],
     5: [('img-4321', 'Bach auf dem Weg zum Döss Radond', 0),
         ('img-4336', 'Im Val Mora', 1),
@@ -283,8 +286,9 @@ FOTOS = {
 # Eigene Unterschriften nur, wo Jannis eine geschrieben hat; sonst gilt der Reihentitel.
 REIHEN = {
     1: [('Am Plansee', [('img-4152', 'Am Ufer des Plansees'), ('img-4155', 'Rast am Plansee'), ('img-4161', 'Am Plansee')])],
-    2: [('Auf dem Blindseetrail', [('img-4225', 'Abfahrt auf dem Blindseetrail'), ('img-4227', None), ('img-4230', None)])],
-    4: [('Im Val S-charl', [('img-4299', None), ('img-4301', None)])],
+    2: [('Auf dem Blindseetrail', [('img-4221', 'Auf dem Blindseetrail'), ('img-4224', 'Blick vom Blindseetrail auf den Blindsee'),
+                                  ('img-4225', 'Abfahrt auf dem Blindseetrail'), ('img-4227', None)])],
+    4: [('Im Val S-charl', [('img-4298', None), ('img-4299', None), ('img-4301', None)])],
     5: [('Im Val di Rezzalo', [('img-4357', 'Im Val di Rezzalo'), ('img-4359', 'Weg durchs Val di Rezzalo')])],
     6: [('Trail hinunter Richtung Pezzo', [('img-4403', None), ('img-4404', None), ('geteilt-3f14a706', None)])],
     7: [('Abfahrt zum Stausee', [('img-4432', 'Abfahrt mit Blick auf den Stausee'),
@@ -515,7 +519,8 @@ KARTE_JS = r"""
     line.bindPopup('<div class="title">' + s.titel + '</div>' +
       '<div class="segstat"><span class="ic">↔</span>' + s.km + '</div>' +
       '<div class="segstat">' + HM + s.hm + '</div>' +
-      '<a href="#tag' + s.tag + '">Tagesbeschreibung lesen →</a>', { maxWidth: 220 });
+      '<a href="#tag' + s.tag + '">Tagesbeschreibung lesen →</a>' +
+      (s.komoot ? '<br><a href="' + s.komoot + '" target="_blank" rel="noopener">Track in Komoot öffnen ↗</a>' : ''), { maxWidth: 220 });
     line.on("mouseover", function(){ line.setStyle({ weight: 6 }); });
     line.on("mouseout", function(){ line.setStyle({ weight: 4.5 }); });
   });
@@ -548,7 +553,7 @@ def karten_daten():
     for i, e in enumerate(ETAPPEN + [RUECKFAHRT]):
         tag, datum, von, nach, km, up, dn, h = e
         sg.append(dict(tag=tag, titel=f'Tag {tag}: {von} → {nach}', km=f'{zahl(km)} km',
-                       hm=f'+{tsd(up)} / −{tsd(dn)} m', pts=TRACK[i]))
+                       hm=f'+{tsd(up)} / −{tsd(dn)} m', komoot=komoot_url(tag), pts=TRACK[i]))
     return dict(segs=sg, stops=stops(), einkehr=EINKEHR, geplant=[],
                 ziel=dict(pt=TRACK[8][-1], titel='Bahnhof Rovereto', text='Ende der Tour, Rückreise mit dem Zug'))
 
@@ -644,13 +649,25 @@ def tag_story(tag, titel, zahlen_html, platzhalter_html=''):
     assert not erste, f'Tag {tag}: erstes Element muss ein Foto sein'
     return out
 
+# Gemeinsame Unterschrift für automatische Collagen (Fotos ohne Text hintereinander), Schlüssel = erstes Foto
+COLLAGE_TITEL = {
+    'img-4268': 'Unterwegs im Paznaun, an der Trisanna',
+    'img-4378': 'Abend an der Hütte La Baita',
+    'geteilt-ce4ba2a3': 'An der Forcellina di Montozzo',
+    'img-4466': 'Abend am Rifugio Vallesinella',
+    'img-4478': 'Morgens in den Brenta-Dolomiten, Pause am Lago di Valagola',
+}
+
 def reihe_html(titel, bilder):
+    """Collage mit nur einer gemeinsamen Bildunterschrift (Wunsch Jannis 29.11.2026); Einzel-Unterschriften bleiben als Alt-Text."""
+    if not titel:
+        titel = bilder[0][1] if len(bilder) == 1 else COLLAGE_TITEL[bilder[0][0]]
     figs = ''
     for name, bu in bilder:
         w, h = Image.open(ROOT / 'public' / bild(name).lstrip('/')).size
         alt = esc(bu or titel or '')
         figs += (f'<figure style="--ar:{w / h:.3f}"><img class="lightbox-img" src="{bild(name)}" alt="{alt}" loading="lazy">'
-                 + (f'<figcaption class="bu-drauf">{esc(bu)}</figcaption>' if bu else '') + '</figure>')
+                 + '</figure>')
     unter = f'<figcaption>{esc(titel)}</figcaption>' if titel else ''
     return f'<figure class="bildreihe"><div class="reihe">{figs}</div>{unter}</figure>\n'
 
@@ -725,6 +742,10 @@ def bericht():
 
 # --------------------------------------------------------------------------- Zahlen & Fakten
 
+def komoot_link(tag):
+    u = komoot_url(tag)
+    return f'<a href="{u}" target="_blank" rel="noopener">Komoot ↗</a>' if u else '–'
+
 def fakten():
     t = TITEL + ' – Zahlen & Fakten'
     s = kopf(t, 'Der MTB-Alpencross in Zahlen: Etappen, Distanzen, Höhenmeter und Fahrzeiten, '
@@ -751,18 +772,27 @@ def fakten():
 {luecke('Bewertung (Ausdauer, Schwierigkeit, Landschaft jeweils 1–5) wie bei der Alta Via?')}</section>
 """
     s += """<section class="plain"><h2>Die Etappen, Tag für Tag</h2><div class="table-scroll"><table class="factstable">
-<thead><tr><th>Tag</th><th>Datum</th><th>Etappe</th><th>Distanz</th><th>Höhenmeter</th><th>Fahrzeit</th><th>Höchster Punkt</th></tr></thead>
+<thead><tr><th>Tag</th><th>Datum</th><th>Etappe</th><th>Distanz</th><th>Höhenmeter</th><th>Fahrzeit</th><th>Höchster Punkt</th><th>Track</th></tr></thead>
 <tbody>
 """
     for (tag, datum, von, nach, km_, up_, dn_, h) in ETAPPEN:
         s += (f'<tr><td>{tag}</td><td>{datum}</td><td>{esc(von)} → {esc(nach)}</td><td>{zahl(km_)} km</td>'
-              f'<td>+{tsd(up_)}/−{tsd(dn_)}</td><td>{fahrzeit(h)}</td><td>ca. {tsd(hoechster(tag))} m' + (f'<br><small>{esc(PAESSE[tag])}</small>' if tag in PAESSE else '') + '</td></tr>\n')
-    s += '<tr><td>9</td><td>09.08.</td><td>Gardasee</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>\n'
+              f'<td>+{tsd(up_)}/−{tsd(dn_)}</td><td>{fahrzeit(h)}</td><td>ca. {tsd(hoechster(tag))} m' + (f'<br><small>{esc(PAESSE[tag])}</small>' if tag in PAESSE else '') + f'</td><td>{komoot_link(tag)}</td></tr>\n')
+    s += '<tr><td>9</td><td>09.08.</td><td>Gardasee (Ruhetag)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>\n'
     tag, datum, von, nach, km_, up_, dn_, h = RUECKFAHRT
     s += (f'<tr><td>{tag}</td><td>{datum}</td><td>{esc(von)} → {esc(nach)}</td><td>{zahl(km_)} km</td>'
-          f'<td>+{tsd(up_)}/−{tsd(dn_)}</td><td>{fahrzeit(h)}</td><td>–</td></tr>\n')
-    s += ('</tbody></table></div>\n<p class="tabnote"><small>Distanz, Höhenmeter und Fahrzeit aus den Aufzeichnungen, '
-          'höchster Punkt aus den GPS-Tracks (gerundet).</small></p></section>\n')
+          f'<td>+{tsd(up_)}/−{tsd(dn_)}</td><td>{fahrzeit(h)}</td><td>–</td><td>{komoot_link(tag)}</td></tr>\n')
+    alle = ETAPPEN + [RUECKFAHRT]
+    s += ('</tbody><tfoot>'
+          f'<tr><td colspan="3"><strong>Summe 8 Etappen</strong></td><td><strong>{zahl(km)} km</strong></td>'
+          f'<td><strong>+{tsd(up)}/−{tsd(dn)}</strong></td><td><strong>{fahrzeit(sum(e[7] for e in ETAPPEN))}</strong></td>'
+          f'<td><strong>ca. {tsd(max(hoechster(e[0]) for e in ETAPPEN))} m</strong></td><td></td></tr>'
+          f'<tr><td colspan="3"><strong>Summe mit Rückfahrt</strong></td><td><strong>{zahl(sum(e[4] for e in alle))} km</strong></td>'
+          f'<td><strong>+{tsd(sum(e[5] for e in alle))}/−{tsd(sum(e[6] for e in alle))}</strong></td>'
+          f'<td><strong>{fahrzeit(sum(e[7] for e in alle))}</strong></td><td></td><td></td></tr>'
+          '</tfoot>')
+    s += ('</table></div>\n<p class="tabnote"><small>Distanz, Höhenmeter und Fahrzeit aus den Aufzeichnungen, '
+          'höchster Punkt aus den GPS-Tracks (gerundet). Für Tag 4 und 7 ist noch kein Komoot-Link hinterlegt.</small></p></section>\n')
     s += """<section class="plain"><h2>Unterkünfte</h2><div class="table-scroll"><table class="factstable">
 <thead><tr><th>Nacht</th><th>Unterkunft</th><th>Ort</th><th>Höhe</th><th>Hinweise</th></tr></thead>
 <tbody>
