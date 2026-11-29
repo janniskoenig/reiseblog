@@ -59,7 +59,7 @@ UNTERKUENFTE = [
     dict(tag=2, name='Klostergut Kronburg', ort='bei Landeck', hinweis='Sehr gutes Abendessen und Frühstücksbuffet, komfortables Zimmer'),
     dict(tag=3, name='Bodenalpe', ort='', hinweis='Komfortabel, Wäsche waschen und trocknen möglich'),
     dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal', hinweis='Fahrradfreundlich und komfortabel, Schweizer Preise'),
-    dict(tag=5, name='La Baita', ort='Grosio', hinweis='Entlegen und idyllisch, sehr persönlich, wenige Gäste; Steinpilzrisotto'),
+    dict(tag=5, name='La Baita', ort='Grosio', hinweis='Entlegen und idyllisch, leidenschaftlicher Hüttenwirt, wenige Gäste; Mirabellen zur Begrüßung, Steinpilzrisotto'),
     dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo', hinweis='Einzige Unterkunft im Dorf, sehr herzlich; mittags Pizza, abends lokale traditionelle Gerichte'),
     dict(tag=7, name='Vallesinella', ort='Madonna di Campiglio'),
     dict(tag=8, name='Eco Hotel Garnì Bonapace', ort='Torbole', naechte='Tag 8 und 9'),
@@ -130,8 +130,9 @@ TEXTE = {
         'Flott ging es die Serpentinen hinunter. Am Ende konnte man sie über eine steile Schotterabfahrt abkürzen.',
         'Dann ging es hinauf zur La Baita: sehr steil, teilweise wieder schieben, durch kleine verlassene italienische '
         'Dörfer. Idyllisch am Ende die Almen vor der Hütte am Fluss, alles naturbelassen.',
-        'Die La Baita liegt entlegen und idyllisch und ist sehr persönlich: Nur fünf Gäste waren am Abend da, alle mit dem '
-        'Mountainbike unterwegs. Zum Essen gab es Steinpilzrisotto – unsere erste italienische Hütte, nach einer langen Etappe.'],
+        'Die La Baita liegt entlegen und idyllisch und ist sehr persönlich, mit einem leidenschaftlichen Hüttenwirt: Zur '
+        'Begrüßung gab es selbst gepflückte Mirabellen und seine eigene Holunderschorle. Nur fünf Gäste waren am Abend da, '
+        'alle mit dem Mountainbike unterwegs. Zum Essen gab es Steinpilzrisotto – unsere erste italienische Hütte, nach einer langen Etappe.'],
     # Tag 6 nach Jannis' Antworten (29.11.2026, Interview)
     6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, weil Gewitter angesagt waren. '
         'Vorbei an einer Hütte ging es hoch zu einer Scharte, die letzte Rampe mit teilweise 30 % Steigung – selbst das '
