@@ -58,8 +58,8 @@ UNTERKUENFTE = [
     dict(tag=1, name='Pension Posthansel', ort='Heiterwang'),
     dict(tag=2, name='Klostergut Kronburg', ort='bei Landeck', hinweis='Sehr gutes Abendessen und Frühstücksbuffet, komfortables Zimmer'),
     dict(tag=3, name='Bodenalpe', ort='', hinweis='Komfortabel, Wäsche waschen und trocknen möglich'),
-    dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal'),
-    dict(tag=5, name='La Baita', ort='Grosio'),
+    dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal', hinweis='Fahrradfreundlich und komfortabel, Schweizer Preise'),
+    dict(tag=5, name='La Baita', ort='Grosio', hinweis='Entlegen und idyllisch, sehr persönlich, wenige Gäste; Steinpilzrisotto'),
     dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo'),
     dict(tag=7, name='Vallesinella', ort='Madonna di Campiglio'),
     dict(tag=8, name='Eco Hotel Garnì Bonapace', ort='Torbole', naechte='Tag 8 und 9'),
@@ -114,8 +114,17 @@ TEXTE = {
         'Ein weiteres Highlight war die Fahrt entlang eines Flusses durch die UNESCO-Biosfera Engiadina Val Müstair, '
         'zu der auch der Schweizerische Nationalpark gehört. Am Ende war es nochmal richtig toll: euphorisch durch die '
         'Landschaft, flowige Singletrails, auch im Anstieg. Die Euphorie über die Landschaft vertrieb die Erschöpfung – '
-        'es fühlte sich nicht an wie 2.000 Höhenmeter. Der letzte Trail war allerdings sehr steil.'],
-    5: ['Unterkunft war die entlegene Hütte La Baita in einer pittoresken Landschaft.'],
+        'es fühlte sich nicht an wie 2.000 Höhenmeter. Der letzte Trail war allerdings sehr steil. Im Al Rom in Tschierv '
+        'hatten wir dann viel Hunger, bei Schweizer Preisen. Die Unterkunft war fahrradfreundlich und komfortabel.'],
+    # Tag 5 nach Jannis' Antworten (29.11.2026, Interview)
+    5: ['Am Morgen ging es einen starken Anstieg hinauf, viel befahren, auch von E-Bikern. Es war heiß, eine erfrischende '
+        'Pause am Fluss tat gut.',
+        'Oben dann eine Ebene im Hochtal, danach die Einfahrt nach Italien und die Einkehr am See: Espresso und Dolci.',
+        'Flott ging es die Serpentinen hinunter. Am Ende konnte man sie über eine steile Schotterabfahrt abkürzen.',
+        'Dann ging es hinauf zur La Baita: sehr steil, teilweise wieder schieben, durch kleine verlassene italienische '
+        'Dörfer. Idyllisch am Ende die Almen vor der Hütte am Fluss, alles naturbelassen.',
+        'Die La Baita liegt entlegen und idyllisch und ist sehr persönlich: Nur fünf Gäste waren am Abend da, alle mit dem '
+        'Mountainbike unterwegs. Zum Essen gab es Steinpilzrisotto – unsere erste italienische Hütte, nach einer langen Etappe.'],
     8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
     10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in '
@@ -171,11 +180,11 @@ FOTOS = {
         ('img-4292', 'Abfahrt vom Fimbapass', 2),
         ('img-4293', 'Scuol mit der Kirche über dem Inn', None),
         ('img-4298', 'Im Val S-charl', 3)],
-    5: [('img-4321', 'Bach auf dem Weg zum Döss Radond', None),
-        ('img-4336', 'Im Val Mora', None),
-        ('img-4347', 'Die Serpentinen der Scale di Fraele', None),
-        ('img-4358', 'Almsiedlung im Val Grosina', None),
-        ('img-4368', 'Willkommen an der Hütte La Baita', 0),
+    5: [('img-4321', 'Bach auf dem Weg zum Döss Radond', 0),
+        ('img-4336', 'Im Val Mora', 1),
+        ('img-4347', 'Die Serpentinen der Scale di Fraele', 2),
+        ('img-4358', 'Almsiedlung im Val Grosina', 3),
+        ('img-4368', 'Willkommen an der Hütte La Baita', 4),
         ('img-4378', 'Abendspaziergang an der Hütte La Baita', None),
         ('img-4390', 'Die Hütte La Baita am Abend', None)],
     6: [('geteilt-beef35bc', 'Am Passo di Gavia', None),
