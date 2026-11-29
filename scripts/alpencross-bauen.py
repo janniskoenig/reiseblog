@@ -66,7 +66,14 @@ UNTERKUENFTE = [
 ]
 # Einkehrmöglichkeiten unterwegs (graue Tasse): erst eintragen, wenn Jannis sie bestätigt hat.
 # Format wie Alta Via: dict(name=…, elev='… m', day='Tag N', lat=…, lon=…, info='…', img='', imgAlt='')
-EINKEHR = []
+# Einkehr unterwegs (Jannis 29.11.2026), Lage = Pause im GPS-Track (Stillstand ≥ 10 min), Zeit MESZ
+EINKEHR = [
+    dict(day='Tag 3', name='Supermarkt in Ischgl', lat=47.01378, lon=10.29458, elev='ca. 1.360 m', info='Pause gegen 12:40 Uhr'),
+    dict(day='Tag 4', name='Eiscafé und Bäckerei in Scuol', lat=46.79572, lon=10.29581, elev='ca. 1.250 m', info='Mittagspause gegen 12:40 Uhr'),
+    dict(day='Tag 5', name='Café am ersten italienischen See (Valle di Fraele)', lat=46.53639, lon=10.25877, elev='ca. 1.970 m', info='Espresso und Dolci zur Mittagszeit'),
+    dict(day='Tag 6', name='Passo di Gavia', lat=46.34352, lon=10.48738, elev='ca. 2.620 m', info='Espresso und Kuchen am Pass'),
+    dict(day='Tag 8', name='Supermarkt in Ponte Arche (Comano Terme)', lat=46.03318, lon=10.87008, elev='ca. 410 m', info='Kurz vor dem Gardasee'),
+]
 
 # Texte nur aus Jannis' Notizen (Second Brain: Erfahrungsbericht + Antworten vom 17.11. und 26.11.2026).
 # Nichts ergänzen, was dort nicht steht; Lücken bleiben Platzhalter.
@@ -484,6 +491,7 @@ def karten_daten():
 
 LEGENDE = """  <div class="legend">
     <span><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2.5 1.8 11.2h3v10h14.4v-10h3z" fill="#d9480f" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><text x="12" y="18.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text></svg> Übernachtung</span>
+    <span><svg viewBox="0 0 24 24" width="15" height="15"><circle cx="12" cy="12" r="11" fill="#fff" stroke="#8a8a8a" stroke-width="1.2"/><path d="M6.5 9h8.5v4.2a3.6 3.6 0 0 1-3.6 3.6h-1.3a3.6 3.6 0 0 1-3.6-3.6z M15 10h1.2a1.9 1.9 0 0 1 0 3.8H15" fill="none" stroke="#6f6f6f" stroke-width="1.7" stroke-linejoin="round"/></svg> Einkehr</span>
     <span><span class="bar"></span> Strecke antippen → Zahlen &amp; Tagesbeschreibung</span>
   </div>"""
 
@@ -663,7 +671,10 @@ def fakten():
     s += ('</tbody></table></div>\n'
           + luecke('Hinweise je Unterkunft: Lage, Zimmer, Essen, Radkeller, was gut oder weniger gut war.')
           + '</section>\n')
-    s += '<section class="plain"><h2>Einkehr unterwegs</h2><p>Unterwegs gab es meist genug Möglichkeiten zum Einkehren.</p></section>\n'
+    s += ('<section class="plain"><h2>Einkehr unterwegs</h2><p>Unterwegs gab es meist genug Möglichkeiten zum Einkehren. '
+          'An diese Stopps erinnere ich mich (auf der Karte als Tasse):</p><ul>'
+          + ''.join(f"<li><strong>{e['day']}:</strong> {esc(e['name'])} – {esc(e['info'])}</li>" for e in EINKEHR)
+          + '</ul></section>\n')
     s += ('<section class="plain"><h2>Noch zu ergänzen</h2><div class="luecke"><ul>'
           + ''.join(f'<li>{esc(f)}</li>' for f in OFFEN) + '</ul></div></section>\n')
     s += FUSS + '\n</body>\n</html>\n'
