@@ -136,14 +136,15 @@ TEXTE = {
         'alle mit dem Mountainbike unterwegs. Zum Essen gab es Steinpilzrisotto – unsere erste italienische Hütte, nach einer langen Etappe.'],
     # Tag 6 nach Jannis' Antworten (29.11.2026, Interview)
     6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, weil Gewitter angesagt waren. '
-        'Vorbei an einer Hütte ging es hoch zu einer Scharte, die letzte Rampe mit teilweise 30 % Steigung – selbst das '
-        'Schieben war herausfordernd. Danach ging es auf Asphalt hinauf zum Passo di Gavia, Rennräder zogen an uns vorbei.',
+        'Zuerst ging es hoch zu einer Scharte, danach auf Asphalt hinauf zum Passo di Gavia, Rennräder zogen an uns vorbei.',
         'Hinunter nach Pezzo ging es über den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt.',
         'Mittags waren wir schon an der Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen kleinen '
         'Dorf. Mittags gab es Pizza, abends lokale traditionelle Gerichte. Die Wirtsleute waren sehr herzlich und einladend.',
         'Wäsche waschen, und nach zwei langen Etappen haben wir es uns gut gehen lassen.'],
     # Tag 7 nach Jannis' Antworten (29.11.2026, Interview; Rest folgt)
-    7: ['Das Rifugio Vallesinella ist sehr modern und komfortabel. Es ist Ausgangspunkt für Wanderungen in die Brenta, '
+    7: ['Vorbei an einer Hütte ging es hoch zur Forcellina di Montozzo, die letzte Rampe mit teilweise 30 % Steigung – '
+        'selbst das Schieben war herausfordernd.',
+        'Das Rifugio Vallesinella ist sehr modern und komfortabel. Es ist Ausgangspunkt für Wanderungen in die Brenta, '
         'entsprechend waren viele Leute und Busse da. Vom Zimmer und von der Terrasse hatten wir einen sehr schönen Blick '
         'auf die Brenta. Das Essen war eher mittelmäßig.'],
     8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
@@ -216,12 +217,12 @@ FOTOS = {
         ('geteilt-44fb5825', 'Mit der Wirtin unserer Unterkunft in Pezzo', None),
         ('geteilt-07575dc2', 'Aperitif am Abend in Pezzo', 3)],
     7: [('img-4425', 'Rückblick ins Tal oberhalb von Pezzo', None),
-        ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', None),
+        ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', 0),
         ('img-4431', 'Steinmänner am Montozzo', None),
         ('img-4442', 'Erster Blick auf die Brenta', None),
         ('img-4443', 'Hinweis auf Braunbären', None),
         ('img-4453', 'Das Rifugio Vallesinella', None),
-        ('img-4466', 'Abend am Rifugio Vallesinella', 0),
+        ('img-4466', 'Abend am Rifugio Vallesinella', 1),
         ('geteilt-1f369e19', 'Feierabendbier am Rifugio Vallesinella', None)],
     8: [('img-4477', 'Wasserfall bei Vallesinella', None),
         ('img-4478', 'Morgens in den Brenta-Dolomiten', None),
