@@ -156,7 +156,19 @@ TEXTE = {
         'Am Nachmittag erreichten wir das Rifugio Vallesinella. Es ist sehr modern und komfortabel und Ausgangspunkt für '
         'Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer '
         'und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.'],
-    8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
+    # Tag 8 nach Jannis' Antworten (29.11.2026, Interview)
+    8: ['Über den Lago di Valagola ging es hinauf zum höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden '
+        'wir einen angenehmen Platz für Ruhe und eine Pause: ein letztes Mal den Tiefblick aus den Bergen genießen, und '
+        'natürlich die Glocke läuten.',
+        'Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer. Das mediterrane Flair war deutlich zu '
+        'spüren, und die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche ging es am Lago di '
+        'Tenno vorbei und über versteckte Wege noch einmal hinunter zum See.',
+        'Irgendwann auf dem Weg hinunter ging Kais Bremse kaputt, Öl lief aus. Ein Glück, dass das hier passiert ist und '
+        'nicht ein paar Stunden zuvor in den Bergen.',
+        'Das Eis in Riva hatten wir uns verdient. Geschafft – und wir waren stolz. Zur Abkühlung ging es in den See, '
+        'natürlich mit Siegerfoto. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.',
+        'Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf '
+        'den See.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
     10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in '
          'Rovereto. Von dort ging es mit dem Fernverkehrszug samt Rad nach Hause.'],
@@ -164,7 +176,7 @@ TEXTE = {
 GESAMTEINDRUCK = [
     'Vor einigen Trails gab es Schiebepassagen, und manche Trails waren für mich zu anspruchsvoll. Wir sind '
     'aber immer auf Nummer sicher gefahren und haben nichts riskiert. Pannen hatte ich keine – bei Kai ging '
-    'auf den letzten Kilometern die Bremse kaputt, zum Glück konnten wir sicher ausrollen.',
+    'auf den letzten Kilometern vor dem Gardasee die Bremse kaputt, zum Glück erst dort und nicht schon in den Bergen.',
     'Die Regeneration war super: Dank der Vorbereitung konnte ich alles gut genießen, war nie so richtig k.o. '
     'und hatte auch nach langen Fahrtagen noch Kraftpuffer.',
     'Zum Gepäck: Die Kombination aus einem Cyclite-Touring-Rucksack (23 l) und der Cyclite-Lenkerrolle war '
@@ -176,9 +188,7 @@ FAZIT = 'Eine tolle Tour und Erfahrung mit schönen Trails. Ich wäre gerne noch
 OFFEN = [
     'Tag 1: Wie hieß der erste Trail nach Neuschwanstein (du hattest „Schützentrail?“ geschrieben)?',
     'Tag 8: Ging es über den Passo Bregn de l’Ors? Der höchste Punkt liegt laut GPS bei ca. 1.860 m.',
-    'Kais Bremse: auf den letzten Kilometern welcher Etappe?',
     'Tag 6: Wie heißt die Scharte vor dem Passo di Gavia (laut Track ca. 2.460 m, zwischen Val Grosina und Gavia-Straße)?',
-    'Texte: Tag 7 und 8 im Interview ergänzen',
 ]
 
 # --------------------------------------------------------------------------- Fotos
@@ -248,10 +258,13 @@ FOTOS = {
     8: [('img-4477', 'Wasserfall bei Vallesinella', None),
         ('img-4478', 'Morgens in den Brenta-Dolomiten', None),
         ('img-4487', 'Pause am Lago di Valagola', None),
-        ('img-4497', 'Schiebestück kurz vor dem höchsten Punkt der Etappe', None),
-        ('img-4513', 'Lago di Tenno', 0),
-        ('img-4517', 'Erster Blick auf den Gardasee', None),
-        ('geteilt-1703fca4', 'Angekommen im Gardasee', None)],
+        ('img-4497', 'Schiebestück kurz vor dem höchsten Punkt der Etappe', 0),
+        ('img-4513', 'Lago di Tenno', 1),
+        ('img-4517', 'Erster Blick auf den Gardasee', 2),
+        ('#reihe', 0, None),
+        ('geteilt-1703fca4', 'Angekommen im Gardasee', 3),
+        ('img-4536', 'Abend mit Blick auf den Gardasee', 4),
+        ('img-4538', 'Abendessen oberhalb von Torbole', None)],
     9: [('img-4597', 'Pizza am Ufer in Torbole', 0)],
 }
 # Bildreihen am Ende eines Tages (Bestauswahl v2, Jannis 28.11.: „Mache ggf Collagen“): (Titel, [(Datei, eigene Unterschrift oder None)]).
@@ -265,7 +278,7 @@ REIHEN = {
     7: [('Abfahrt zum Stausee', [('img-4432', 'Abfahrt mit Blick auf den Stausee'),
                                  ('img-4435', 'Trail hinunter zum Stausee'), ('img-4438', 'Trail im Lärchenwald')])],
     8: [('Ankunft in Riva del Garda', [('img-4524', 'Angekommen: am Hafen von Riva del Garda'), ('img-4526', 'Eis zur Ankunft in Riva del Garda')]),
-        ('Abend oberhalb von Torbole', [('img-4536', 'Abend mit Blick auf den Gardasee'), ('img-4538', 'Abendessen oberhalb von Torbole')])],
+        ],
 }
 # Kurze Videoclips ohne Ton (vom Foto-Thread aufbereitet, ohne Metadaten), am Ende des Tages
 CLIPS = {
