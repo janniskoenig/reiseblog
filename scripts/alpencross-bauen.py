@@ -264,9 +264,7 @@ FOTOS = {
         ('img-4517', 'Erster Blick auf den Gardasee', 2),
         ('#reihe', 0, None),
         ('geteilt-1703fca4', 'Angekommen im Gardasee', 3),
-        ('img-4536', 'Abend mit Blick auf den Gardasee', 4),
-        ('img-4538', 'Abendessen oberhalb von Torbole', None)],
-    9: [('img-4597', 'Pizza am Ufer in Torbole', 0)],
+        ('img-4536', 'Abend mit Blick auf den Gardasee', 4)],
 }
 # Bildreihen am Ende eines Tages (Bestauswahl v2, Jannis 28.11.: „Mache ggf Collagen“): (Titel, [(Datei, eigene Unterschrift oder None)]).
 # Eigene Unterschriften nur, wo Jannis eine geschrieben hat; sonst gilt der Reihentitel.
@@ -679,7 +677,8 @@ def bericht():
         s += tag_story(tag, f'Tag {tag}: {von} → {nach}', etappe_zahlen(km, up, dn),
                        '' if tag in TEXTE else luecke('Text zu diesem Tag folgt.'))
         s += tag_ende(tag)
-    s += tag_story(9, 'Tag 9: Am Gardasee', '') + tag_ende(9)
+    # Tag 9 ohne Foto (Pizza-Foto auf Jannis' Wunsch entfernt, 29.11.2026)
+    s += f'<section class="plain" id="tag9"><h3>Tag 9: Am Gardasee</h3>{absaetze(9)}</section>\n'
     tag, datum, von, nach, km, up, dn, h = RUECKFAHRT  # ohne Foto
     s += (f'<section class="plain" id="tag{tag}"><h3>Tag {tag}: {esc(von)} → {esc(nach)}</h3>'
           f'{etappe_zahlen(km, up, dn)}{absaetze(tag)}</section>\n')
