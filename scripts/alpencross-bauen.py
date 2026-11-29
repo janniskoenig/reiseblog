@@ -60,7 +60,7 @@ UNTERKUENFTE = [
     dict(tag=3, name='Bodenalpe', ort='', hinweis='Komfortabel, Wäsche waschen und trocknen möglich'),
     dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal', hinweis='Fahrradfreundlich und komfortabel, Schweizer Preise'),
     dict(tag=5, name='La Baita', ort='Grosio', hinweis='Entlegen und idyllisch, sehr persönlich, wenige Gäste; Steinpilzrisotto'),
-    dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo'),
+    dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo', hinweis='Einzige Unterkunft im Dorf, sehr herzlich; mittags Pizza, abends lokale traditionelle Gerichte'),
     dict(tag=7, name='Vallesinella', ort='Madonna di Campiglio'),
     dict(tag=8, name='Eco Hotel Garnì Bonapace', ort='Torbole', naechte='Tag 8 und 9'),
 ]
@@ -132,6 +132,14 @@ TEXTE = {
         'Dörfer. Idyllisch am Ende die Almen vor der Hütte am Fluss, alles naturbelassen.',
         'Die La Baita liegt entlegen und idyllisch und ist sehr persönlich: Nur fünf Gäste waren am Abend da, alle mit dem '
         'Mountainbike unterwegs. Zum Essen gab es Steinpilzrisotto – unsere erste italienische Hütte, nach einer langen Etappe.'],
+    # Tag 6 nach Jannis' Antworten (29.11.2026, Interview)
+    6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, weil Gewitter angesagt waren. '
+        'Vorbei an einer Hütte ging es hoch zu einer Scharte, die letzte Rampe mit teilweise 30 % Steigung – selbst das '
+        'Schieben war herausfordernd. Danach ging es auf Asphalt hinauf zum Passo di Gavia, Rennräder zogen an uns vorbei.',
+        'Hinunter nach Pezzo ging es über den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt.',
+        'Mittags waren wir schon an der Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen kleinen '
+        'Dorf. Mittags gab es Pizza, abends lokale traditionelle Gerichte. Die Wirtsleute waren sehr herzlich und einladend.',
+        'Wäsche waschen, und nach zwei langen Etappen haben wir es uns gut gehen lassen.'],
     8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
     10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in '
@@ -153,7 +161,8 @@ OFFEN = [
     'Tag 1: Wie hieß der erste Trail nach Neuschwanstein (du hattest „Schützentrail?“ geschrieben)?',
     'Tag 8: Ging es über den Passo Bregn de l’Ors? Der höchste Punkt liegt laut GPS bei ca. 1.860 m.',
     'Kais Bremse: auf den letzten Kilometern welcher Etappe?',
-    'Texte: Tag 4 bis 8 im Interview ergänzen',
+    'Tag 6: Wie heißt die Scharte vor dem Passo di Gavia (laut Track ca. 2.460 m, zwischen Val Grosina und Gavia-Straße)?',
+    'Texte: Tag 7 und 8 im Interview ergänzen',
 ]
 
 # --------------------------------------------------------------------------- Fotos
@@ -194,12 +203,12 @@ FOTOS = {
         ('img-4368', 'Willkommen an der Hütte La Baita', 4),
         ('img-4378', 'Abendspaziergang an der Hütte La Baita', None),
         ('img-4390', 'Die Hütte La Baita am Abend', None)],
-    6: [('geteilt-beef35bc', 'Am Passo di Gavia', None),
+    6: [('geteilt-beef35bc', 'Am Passo di Gavia', 0),
         ('img-4399', 'See unterhalb des Passo di Gavia', None),
-        ('img-4406', 'Alm auf dem Weg nach Pezzo', None),
-        ('img-4410', 'Mittagspause in Pezzo', None),
+        ('img-4406', 'Alm auf dem Weg nach Pezzo', 1),
+        ('img-4410', 'Mittagspause in Pezzo', 2),
         ('geteilt-44fb5825', 'Mit der Wirtin unserer Unterkunft in Pezzo', None),
-        ('geteilt-07575dc2', 'Aperitif am Abend in Pezzo', None)],
+        ('geteilt-07575dc2', 'Aperitif am Abend in Pezzo', 3)],
     7: [('img-4425', 'Rückblick ins Tal oberhalb von Pezzo', None),
         ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', None),
         ('img-4431', 'Steinmänner am Montozzo', None),
