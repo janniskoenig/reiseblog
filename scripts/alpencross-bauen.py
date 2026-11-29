@@ -61,7 +61,7 @@ UNTERKUENFTE = [
     dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal', hinweis='Fahrradfreundlich und komfortabel, Schweizer Preise'),
     dict(tag=5, name='La Baita', ort='Grosio', hinweis='Entlegen und idyllisch, leidenschaftlicher Hüttenwirt, wenige Gäste; Mirabellen zur Begrüßung, Steinpilzrisotto'),
     dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo', hinweis='Einzige Unterkunft im Dorf, sehr herzlich; mittags Pizza, abends lokale traditionelle Gerichte'),
-    dict(tag=7, name='Vallesinella', ort='Madonna di Campiglio'),
+    dict(tag=7, name='Vallesinella', ort='Madonna di Campiglio', hinweis='Modern und komfortabel, Blick auf die Brenta; viel Betrieb, Essen mittelmäßig'),
     dict(tag=8, name='Eco Hotel Garnì Bonapace', ort='Torbole', naechte='Tag 8 und 9'),
 ]
 # Einkehrmöglichkeiten unterwegs (graue Tasse): erst eintragen, wenn Jannis sie bestätigt hat.
@@ -142,6 +142,10 @@ TEXTE = {
         'Mittags waren wir schon an der Unterkunft, dem Ristorante Da Giusy, der einzigen Unterkunft in dem schönen kleinen '
         'Dorf. Mittags gab es Pizza, abends lokale traditionelle Gerichte. Die Wirtsleute waren sehr herzlich und einladend.',
         'Wäsche waschen, und nach zwei langen Etappen haben wir es uns gut gehen lassen.'],
+    # Tag 7 nach Jannis' Antworten (29.11.2026, Interview; Rest folgt)
+    7: ['Das Rifugio Vallesinella ist sehr modern und komfortabel. Es ist Ausgangspunkt für Wanderungen in die Brenta, '
+        'entsprechend waren viele Leute und Busse da. Vom Zimmer und von der Terrasse hatten wir einen sehr schönen Blick '
+        'auf die Brenta. Das Essen war eher mittelmäßig.'],
     8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
     10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in '
@@ -217,7 +221,7 @@ FOTOS = {
         ('img-4442', 'Erster Blick auf die Brenta', None),
         ('img-4443', 'Hinweis auf Braunbären', None),
         ('img-4453', 'Das Rifugio Vallesinella', None),
-        ('img-4466', 'Abend am Rifugio Vallesinella', None),
+        ('img-4466', 'Abend am Rifugio Vallesinella', 0),
         ('geteilt-1f369e19', 'Feierabendbier am Rifugio Vallesinella', None)],
     8: [('img-4477', 'Wasserfall bei Vallesinella', None),
         ('img-4478', 'Morgens in den Brenta-Dolomiten', None),
