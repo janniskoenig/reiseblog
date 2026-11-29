@@ -171,8 +171,10 @@ TEXTE = {
         'Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf '
         'den See.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
-    10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in '
-         'Rovereto. Von dort ging es mit dem Fernverkehrszug samt Rad nach Hause.'],
+    10: ['Der letzte Tag war keine richtige Etappe mehr, nur noch die Fahrt vom Gardasee zum Bahnhof in Rovereto. Die '
+         'Strecke war gut ausgebaut und entspannt zu fahren.',
+         'Von Rovereto ging es mit dem Fernverkehrszug samt Rad nach Hause. Auch die Rückfahrt hat geklappt, obwohl der '
+         'Zug hoffnungslos überfüllt war.'],
 }
 GESAMTEINDRUCK = [
     'Vor einigen Trails gab es Schiebepassagen, und manche Trails waren für mich zu anspruchsvoll. Wir sind '
