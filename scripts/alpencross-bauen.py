@@ -99,15 +99,22 @@ TEXTE = {
         'das Zimmer war komfortabel.'],
     # Tag 3 nach Jannis' Antworten (28.11.2026, Interview)
     3: ['Der dritte Tag war eher ein Transfertag ohne großes Trail-Highlight. Am Anfang gab es aber einen kleinen Trail: '
-        'den Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg.',
+        'den Singletrail Tobadill von Giggl durch den Wald hinunter nach Frödenegg. Ein Naturtrail, an den Seiten steil '
+        'abfallend – alles fahrbar, aber langsam.',
         'Ischgl war im Sommer wie leergefegt, eine komische Atmosphäre. Von dort ging es auf einer Asphaltstraße hoch.',
         'Oben gab es Seen, leider kaum Pause, weil sich Regen andeutete. Die letzten 15 Minuten sind wir gesprintet und '
         'trotzdem triefnass an der Bodenalpe angekommen. Dort hieß es trocknen, Wäsche waschen und Komfort genießen – am '
         'nächsten Tag ging es frisch und trocken weiter.'],
-    4: ['Von der Heidelberger Hütte ging es über den Fimbapass und dann auf dem Fimbapass Trail bergab, '
-        'eines der Highlights der Tour.',
+    # Tag 4 nach Jannis' Antworten (29.11.2026, Interview)
+    4: ['Der Highlight-Tag. Nach dem Frühstück ging es durch das Fimbatal: tolle Landschaft, der Weg schlängelt sich '
+        'leicht, dazu Murmeltiere. Bis zur Heidelberger Hütte war es entspannt.',
+        'Dann kam der Anstieg zum Fimbapass, mit häufigen Schiebe- und Tragepassagen.',
+        'Der Fimbapass Trail bergab war gut zu fahren, mit viel Schotter. So langsam hatte ich mich wieder ans Bergabfahren '
+        'gewöhnt – eines der Highlights der Tour.',
         'Ein weiteres Highlight war die Fahrt entlang eines Flusses durch die UNESCO-Biosfera Engiadina Val Müstair, '
-        'zu der auch der Schweizerische Nationalpark gehört.'],
+        'zu der auch der Schweizerische Nationalpark gehört. Am Ende war es nochmal richtig toll: euphorisch durch die '
+        'Landschaft, flowige Singletrails, auch im Anstieg. Die Euphorie über die Landschaft vertrieb die Erschöpfung – '
+        'es fühlte sich nicht an wie 2.000 Höhenmeter. Der letzte Trail war allerdings sehr steil.'],
     5: ['Unterkunft war die entlegene Hütte La Baita in einer pittoresken Landschaft.'],
     8: ['Auf dem Weg zum Gardasee und am See selbst war das mediterrane Flair deutlich zu spüren.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
@@ -159,11 +166,11 @@ FOTOS = {
         ('img-4270', 'An der Trisanna im Paznaun', None),
         ('img-4272', 'Die Trisanna bei Ischgl', (1, 2))],
     4: [('img-4279', 'Morgens im Fimbatal', 0),
-        ('img-4286', 'Schiebepassage kurz vor dem Fimbapass', None),
+        ('img-4286', 'Schiebepassage kurz vor dem Fimbapass', 1),
         ('geteilt-285c211b', 'Am Fimbapass', None),
-        ('img-4292', 'Abfahrt vom Fimbapass', None),
+        ('img-4292', 'Abfahrt vom Fimbapass', 2),
         ('img-4293', 'Scuol mit der Kirche über dem Inn', None),
-        ('img-4298', 'Im Val S-charl', 1)],
+        ('img-4298', 'Im Val S-charl', 3)],
     5: [('img-4321', 'Bach auf dem Weg zum Döss Radond', None),
         ('img-4336', 'Im Val Mora', None),
         ('img-4347', 'Die Serpentinen der Scale di Fraele', None),
