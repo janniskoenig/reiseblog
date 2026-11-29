@@ -90,7 +90,7 @@ TEXTE = {
         'Schnell waren wir aus Füssen heraus, und schon ging es den ersten Anstieg hinauf zum Schloss Neuschwanstein. Für '
         'mich war es das erste Mal dort, und es war entsprechend voll: Für den bekannten Blick von der Marienbrücke hätten '
         'wir anstehen müssen. Das war uns zu lang, also ging es weiter.',
-        'Dann der erste Trail, mit leicht glitschigen Wurzeln. Mit dem ungewohnten Gepäck am Rad fühlte ich mich noch '
+        'Dann der erste Trail: der Schützensteig hinunter in den Ammerwald, mit leicht glitschigen Wurzeln. Mit dem ungewohnten Gepäck am Rad fühlte ich mich noch '
         'unsicher und hoffte, dass es an den nächsten Tagen besser runterrollen würde.',
         'Am Plansee kam die verdiente Abkühlung. Das Baden im See war wunderschön, sogar Taucher waren unterwegs. Danach '
         'rollten wir auf dem Uferweg am Wasser entlang: idyllischer Flow, ohne Schwierigkeiten, einfach spaßig.',
@@ -157,7 +157,7 @@ TEXTE = {
         'Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer '
         'und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.'],
     # Tag 8 nach Jannis' Antworten (29.11.2026, Interview)
-    8: ['Über den Lago di Valagola ging es hinauf zum höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden '
+    8: ['Über den Lago di Valagola ging es hinauf zum Bregn de l’Ors, dem höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden '
         'wir einen angenehmen Platz für Ruhe und eine Pause: ein letztes Mal den Tiefblick aus den Bergen genießen, und '
         'natürlich die Glocke läuten.',
         'Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer und mediterraner: erst Apfelplantagen, '
@@ -189,8 +189,6 @@ FAZIT = 'Eine tolle Tour und Erfahrung mit schönen Trails. Ich wäre gerne noch
 
 # Offene Fragen (erscheinen unten in Zahlen & Fakten unter „Noch zu ergänzen“)
 OFFEN = [
-    'Tag 1: Wie hieß der erste Trail nach Neuschwanstein (du hattest „Schützentrail?“ geschrieben)?',
-    'Tag 8: Ging es über den Passo Bregn de l’Ors? Der höchste Punkt liegt laut GPS bei ca. 1.860 m.',
     'Tag 6: Wie heißt die Scharte vor dem Passo di Gavia (laut Track ca. 2.460 m, zwischen Val Grosina und Gavia-Straße)?',
 ]
 
@@ -311,7 +309,7 @@ def fahrzeit(h):
 # Höchster Punkt je Tag: Name nur, wo GPS-Hochpunkt und Quelle zusammenpassen
 # (bergwelten.com Albrechtroute-Etappen 3–6, tirol.at „Fimbapass … knapp über 2.600 m“)
 PAESSE = {4: 'Fimbapass (2.608 m)', 5: 'Döss Radond (2.240 m)', 6: 'Passo di Gavia (2.621 m)',
-          7: 'Forcellina di Montozzo (2.613 m)'}
+          7: 'Forcellina di Montozzo (2.613 m)', 8: 'Bregn de l’Ors (ca. 1.840 m)'}
 
 def hoechster(tag):
     return round(HOECHSTE[tag - 1], -1)
