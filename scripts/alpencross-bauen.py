@@ -46,8 +46,8 @@ ETAPPEN = [
     (2, '02.08.', 'Heiterwang', 'Landeck', 64.4, 1266, 1331, 6.28),
     (3, '03.08.', 'Landeck', 'Bodenalpe', 45.6, 1516, 636, 5.77),
     (4, '04.08.', 'Bodenalpe', 'Tschierv (Münstertal)', 64.5, 1991, 2130, 9.35),
-    (5, '05.08.', 'Tschierv', 'Grosio', 73.4, 1726, 1543, 7.95),
-    (6, '06.08.', 'Grosio', 'Pezzo', 25.8, 929, 1237, 4.38),
+    (5, '05.08.', 'Tschierv', 'Val di Rezzalo', 73.4, 1726, 1543, 7.95),
+    (6, '06.08.', 'Val di Rezzalo', 'Pezzo', 25.8, 929, 1237, 4.38),
     (7, '07.08.', 'Pezzo', 'Madonna di Campiglio', 65.5, 2026, 2090, 8.87),
     (8, '08.08.', 'Madonna di Campiglio', 'Torbole (Gardasee)', 64.2, 1160, 2606, 8.17),
 ]
@@ -59,7 +59,7 @@ UNTERKUENFTE = [
     dict(tag=2, name='Klostergut Kronburg', ort='bei Landeck', hinweis='Sehr gutes Abendessen und Frühstücksbuffet, komfortables Zimmer'),
     dict(tag=3, name='Bodenalpe', ort='', hinweis='Komfortabel, Wäsche waschen und trocknen möglich'),
     dict(tag=4, name='Al Rom', ort='Tschierv, Münstertal', hinweis='Fahrradfreundlich und komfortabel, Schweizer Preise'),
-    dict(tag=5, name='La Baita', ort='Grosio', hinweis='Entlegen und idyllisch, leidenschaftlicher Hüttenwirt, wenige Gäste; Mirabellen zur Begrüßung, Steinpilzrisotto'),
+    dict(tag=5, name='La Baita', ort='Val di Rezzalo', hinweis='Entlegen und idyllisch, leidenschaftlicher Hüttenwirt, wenige Gäste; Mirabellen zur Begrüßung, Steinpilzrisotto'),
     dict(tag=6, name='Ristorante Da Giusy', ort='Pezzo', hinweis='Einzige Unterkunft im Dorf, sehr herzlich; mittags Pizza, abends lokale traditionelle Gerichte'),
     dict(tag=7, name='Vallesinella', ort='Madonna di Campiglio', hinweis='Modern und komfortabel, Blick auf die Brenta; viel Betrieb, Essen mittelmäßig'),
     dict(tag=8, name='Eco Hotel Garnì Bonapace', ort='Torbole', naechte='Tag 8 und 9'),
@@ -138,7 +138,7 @@ TEXTE = {
         'alle mit dem Mountainbike unterwegs, und es gab Steinpilzrisotto. Nach der langen Etappe genau das Richtige – '
         'unsere erste italienische Hütte.'],
     6: ['Eigentlich war der Tag als Regenerationstag gedacht. Trotzdem ging es früh los, denn es waren Gewitter angesagt. '
-        'Zuerst führte der Weg hinauf zu einer Scharte, danach auf Asphalt zum Passo di Gavia, wo Rennradfahrer an uns '
+        'Zuerst führte der Weg hinauf zum Passo dell’Alpe (2.461 m), danach auf Asphalt zum Passo di Gavia, wo Rennradfahrer an uns '
         'vorbeizogen. Oben gab es Espresso und Kuchen.',
         'Hinunter nach Pezzo nahmen wir den Gallo Trail: sehr anspruchsvoll und an vielen Stellen verblockt. Hier war volle '
         'Konzentration gefragt.',
@@ -193,7 +193,6 @@ FAZIT = 'Eine tolle Tour und Erfahrung mit schönen Trails. Ich wäre gerne noch
 
 # Offene Fragen (erscheinen unten in Zahlen & Fakten unter „Noch zu ergänzen“)
 OFFEN = [
-    'Tag 6: Wie heißt die Scharte vor dem Passo di Gavia (laut Track ca. 2.460 m, zwischen Val Grosina und Gavia-Straße)?',
 ]
 
 # --------------------------------------------------------------------------- Fotos
@@ -239,7 +238,7 @@ FOTOS = {
         ('img-4336', 'Im Val Mora', 1),
         ('img-4347', 'Die Serpentinen der Scale di Fraele', 2),
         ('#reihe', 0, None),
-        ('img-4358', 'Almsiedlung im Val Grosina', 3),
+        ('img-4358', 'Almsiedlung im Val di Rezzalo', 3),
         ('img-4368', 'Willkommen an der Hütte La Baita', 4),
         ('img-4378', 'Abendspaziergang an der Hütte La Baita', None),
         ('img-4390', 'Die Hütte La Baita am Abend', None)],
@@ -276,7 +275,7 @@ REIHEN = {
     1: [('Am Plansee', [('img-4152', 'Am Ufer des Plansees'), ('img-4155', 'Rast am Plansee'), ('img-4161', 'Am Plansee')])],
     2: [('Auf dem Blindseetrail', [('img-4225', 'Abfahrt auf dem Blindseetrail'), ('img-4227', None), ('img-4230', None)])],
     4: [('Im Val S-charl', [('img-4299', None), ('img-4301', None)])],
-    5: [('Im Val Grosina', [('img-4357', 'Im Val Grosina'), ('img-4359', 'Weg durchs Val Grosina')])],
+    5: [('Im Val di Rezzalo', [('img-4357', 'Im Val di Rezzalo'), ('img-4359', 'Weg durchs Val di Rezzalo')])],
     6: [('Trail hinunter Richtung Pezzo', [('img-4403', None), ('img-4404', None), ('geteilt-3f14a706', None)])],
     7: [('Abfahrt zum Stausee', [('img-4432', 'Abfahrt mit Blick auf den Stausee'),
                                  ('img-4435', 'Trail hinunter zum Stausee'), ('img-4438', 'Trail im Lärchenwald')])],
