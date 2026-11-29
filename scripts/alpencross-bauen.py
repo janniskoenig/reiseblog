@@ -149,6 +149,10 @@ TEXTE = {
         'gehen lassen.'],
     7: ['Von Pezzo ging es gleich bergauf, vorbei an einer Hütte und hinauf zur Forcellina di Montozzo. Die letzte Rampe '
         'hatte teilweise 30 % Steigung, selbst das Schieben war hier eine Herausforderung.',
+        'Nach der Abfahrt vom Montozzo ging es durch das Val di Peio hinunter nach Cogolo und von dort auf dem gut '
+        'ausgebauten Radweg durch das Val di Sole bis nach Dimaro. Eigentlich leicht bergab, aber wir hatten viel Gegenwind. '
+        'In Dimaro machten wir Pause in einer Bäckerei und kauften im Supermarkt ein, bevor es den zweiten langen Anstieg '
+        'hinauf Richtung Madonna di Campiglio ging.',
         'Am Nachmittag erreichten wir das Rifugio Vallesinella. Es ist sehr modern und komfortabel und Ausgangspunkt für '
         'Wanderungen in die Brenta, entsprechend viel war los, mit vielen Leuten und Bussen. Dafür hatten wir vom Zimmer '
         'und von der Terrasse einen sehr schönen Blick auf die Brenta. Das Essen war eher mittelmäßig.'],
@@ -236,9 +240,9 @@ FOTOS = {
         ('geteilt-ce4ba2a3', 'An der Forcellina di Montozzo', None),
         ('img-4431', 'Steinmänner am Montozzo', None),
         ('#reihe', 0, None),
-        ('img-4442', 'Erster Blick auf die Brenta', None),
+        ('img-4442', 'Erster Blick auf die Brenta', 1),
         ('img-4443', 'Hinweis auf Braunbären', None),
-        ('img-4453', 'Das Rifugio Vallesinella', 1),
+        ('img-4453', 'Das Rifugio Vallesinella', 2),
         ('img-4466', 'Abend am Rifugio Vallesinella', None),
         ('geteilt-1f369e19', 'Feierabendbier am Rifugio Vallesinella', None)],
     8: [('img-4477', 'Wasserfall bei Vallesinella', None),
