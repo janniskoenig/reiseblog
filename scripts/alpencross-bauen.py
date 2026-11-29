@@ -72,6 +72,7 @@ EINKEHR = [
     dict(day='Tag 4', name='Eiscafé und Bäckerei in Scuol', lat=46.79572, lon=10.29581, elev='ca. 1.250 m', info='Mittagspause gegen 12:40 Uhr'),
     dict(day='Tag 5', name='Café am ersten italienischen See (Valle di Fraele)', lat=46.53639, lon=10.25877, elev='ca. 1.970 m', info='Espresso und Dolci zur Mittagszeit'),
     dict(day='Tag 6', name='Passo di Gavia', lat=46.34352, lon=10.48738, elev='ca. 2.620 m', info='Espresso und Kuchen am Pass'),
+    dict(day='Tag 7', name='Bäckerei und Supermarkt in Dimaro (Val di Sole)', lat=46.32590, lon=10.87110, elev='ca. 780 m', info='Pause vor dem Anstieg nach Madonna di Campiglio'),
     dict(day='Tag 8', name='Supermarkt in Ponte Arche (Comano Terme)', lat=46.03318, lon=10.87008, elev='ca. 410 m', info='Kurz vor dem Gardasee'),
 ]
 
