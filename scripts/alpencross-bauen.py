@@ -722,7 +722,7 @@ def fakten():
 <tr><td><strong>Wetter</strong></td><td>Insgesamt gut. An den ersten Tagen etwas Regen, aber nichts Problematisches. Manche Anstiege auf Asphalt waren in der Sonne ohne Schatten heiß und anstrengend.</td></tr>
 <tr><td><strong>Räder</strong></td><td>Zwei Fullys: ich ein Canyon Neuron CF, Kai ein Canyon Spectral (etwas abfahrtslastiger). Wir waren beide zufrieden. Vereinzelt haben wir auch Hardtails gesehen, die auf den Trails aber weniger Spaß hatten – ein Fully war für uns die richtige Wahl.</td></tr>
 <tr><td><strong>Gepäck</strong></td><td>Ich hatte einen leichten Cyclite-Touring-Rucksack (23 l) und eine Cyclite-Lenkerrolle dabei, Kai nur einen Rucksack. Die Lenkerrolle hat für mich gut funktioniert: Sie saß fest und hat Last vom Rücken genommen. Drin waren leichte Hüttenklamotten. Bei Stufen bergab war sie am Anfang etwas gewöhnungsbedürftig, am Ende war es normal.</td></tr>
-<tr><td><strong>Unterkunft</strong></td><td>Jede Nacht woanders, siehe Unterkünfte unten</td></tr>
+<tr><td><strong>Unterkunft</strong></td><td>Jede Nacht woanders, siehe Unterkünfte unten. Alle Unterkünfte waren sehr fahrradfreundlich: Garagen für die Räder, teilweise auch Pumpe, Schläuche und Ähnliches.</td></tr>
 <tr><td><strong>Gruppengröße</strong></td><td>2 Personen</td></tr>
 <tr><td><strong>An- und Abreise</strong></td><td>Mit dem Zug nach Füssen; zurück ab Rovereto mit dem Fernverkehrszug samt Rad</td></tr>
 </tbody></table></div>
