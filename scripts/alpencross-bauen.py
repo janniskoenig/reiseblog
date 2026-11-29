@@ -181,9 +181,14 @@ TEXTE = {
          'Zug hoffnungslos überfüllt war.'],
 }
 GESAMTEINDRUCK = [
-    'Vor einigen Trails gab es Schiebepassagen, und manche Trails waren für mich zu anspruchsvoll. Wir sind '
-    'aber immer auf Nummer sicher gefahren und haben nichts riskiert. Pannen hatte ich keine – bei Kai ging '
+    'Für mich war es das erste Mal hochalpin mit dem Mountainbike, und es hat Spaß gemacht. Die Trails lagen insgesamt '
+    'bei S1–S2, an einzelnen Stellen etwas darüber, und mit Gepäck war es etwas anspruchsvoller als gewohnt. Der Taunus '
+    'und die Trails um Freiburg waren ein gutes Übungsterrain, sodass ich nicht überfordert war.',
+    'Vor einigen Trails gab es Schiebepassagen, und manche Stellen waren für mich zu anspruchsvoll. Wir sind '
+    'aber eher vorsichtig gefahren und haben nichts riskiert. Pannen hatte ich keine – bei Kai ging '
     'auf den letzten Kilometern vor dem Gardasee die Bremse kaputt, zum Glück erst dort und nicht schon in den Bergen.',
+    'Mit dem Wetter hatten wir Glück: An den ersten Tagen gab es etwas Regen, aber nichts Problematisches, und auch '
+    'sonst hat alles gepasst. Anstrengend waren eher manche Anstiege auf Asphalt in der Sonne, wenn es keinen Schatten gab.',
     'Die Regeneration war super: Dank der Vorbereitung konnte ich alles gut genießen, war nie so richtig k.o. '
     'und hatte auch nach langen Fahrtagen noch Kraftpuffer.',
     'Zum Gepäck: Die Kombination aus einem Cyclite-Touring-Rucksack (23 l) und der Cyclite-Lenkerrolle war '
@@ -713,6 +718,8 @@ def fakten():
 <tr><td><strong>Strecke</strong></td><td>{esc(route)}</td></tr>
 <tr><td><strong>Distanz / Höhenmeter</strong></td><td>{zahl(km, 0)} km, +{tsd(up)} / −{tsd(dn)} Hm<br><small>ohne Rückfahrt nach Rovereto ({zahl(RUECKFAHRT[4])} km)</small></td></tr>
 <tr><td><strong>Höchster Punkt</strong></td><td>ca. {tsd(max(hoechster(e[0]) for e in ETAPPEN))} m am Passo di Gavia (Tag 6)</td></tr>
+<tr><td><strong>Schwierigkeit</strong></td><td>Trails insgesamt S1–S2, an einzelnen Stellen etwas mehr. Mit Gepäck etwas anspruchsvoller als gewohnt.</td></tr>
+<tr><td><strong>Wetter</strong></td><td>Insgesamt gut. An den ersten Tagen etwas Regen, aber nichts Problematisches. Manche Anstiege auf Asphalt waren in der Sonne ohne Schatten heiß und anstrengend.</td></tr>
 <tr><td><strong>Räder</strong></td><td>Zwei Fullys: ich ein Canyon Neuron CF, Kai ein Canyon Spectral (etwas abfahrtslastiger). Wir waren beide zufrieden. Vereinzelt haben wir auch Hardtails gesehen, die auf den Trails aber weniger Spaß hatten – ein Fully war für uns die richtige Wahl.</td></tr>
 <tr><td><strong>Gepäck</strong></td><td>Ich hatte einen leichten Cyclite-Touring-Rucksack (23 l) und eine Cyclite-Lenkerrolle dabei, Kai nur einen Rucksack. Die Lenkerrolle hat für mich gut funktioniert: Sie saß fest und hat Last vom Rücken genommen. Drin waren leichte Hüttenklamotten. Bei Stufen bergab war sie am Anfang etwas gewöhnungsbedürftig, am Ende war es normal.</td></tr>
 <tr><td><strong>Unterkunft</strong></td><td>Jede Nacht woanders, siehe Unterkünfte unten</td></tr>
