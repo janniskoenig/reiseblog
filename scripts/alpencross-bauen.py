@@ -160,13 +160,14 @@ TEXTE = {
     8: ['Über den Lago di Valagola ging es hinauf zum höchsten Punkt der Etappe, das letzte Stück schiebend. Oben fanden '
         'wir einen angenehmen Platz für Ruhe und eine Pause: ein letztes Mal den Tiefblick aus den Bergen genießen, und '
         'natürlich die Glocke läuten.',
-        'Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer. Das mediterrane Flair war deutlich zu '
-        'spüren, und die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche ging es am Lago di '
+        'Dann kam sehr viel Abfahrt, und mit jedem Höhenmeter wurde es wärmer und mediterraner: erst Apfelplantagen, '
+        'dann Weinreben. Die Vorfreude auf das Eis am Gardasee wuchs. Nach dem Supermarkt in Ponte Arche ging es am Lago di '
         'Tenno vorbei und über versteckte Wege noch einmal hinunter zum See.',
         'Irgendwann auf dem Weg hinunter ging Kais Bremse kaputt, Öl lief aus. Ein Glück, dass das hier passiert ist und '
         'nicht ein paar Stunden zuvor in den Bergen.',
         'Das Eis in Riva hatten wir uns verdient. Geschafft – und wir waren stolz. Zur Abkühlung ging es in den See, '
-        'natürlich mit Siegerfoto. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.',
+        'natürlich mit Siegerfoto. Im Rückblick war die Natur in den vier Ländern sehr unterschiedlich, wir sind durch '
+        'ganz verschiedene Klimazonen gefahren. Und dann der Gedanke: Schon vorbei? Wir wären gerne weitergefahren.',
         'Am Abend haben wir genossen, was wir uns verdient hatten: Aperol, Aperitivo und von der Terrasse der Blick auf '
         'den See.'],
     9: ['Ruhetag am Gardasee: Mittags waren wir am Lago di Ledro. Am Abend war in der Ferne ein Waldbrand zu sehen.'],
