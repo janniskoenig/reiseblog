@@ -188,8 +188,24 @@ def tag_html(nr, d, text):
         out.append(danach_html(d['danach']))
     return '\n'.join(out)
 
+TEXTE = json.loads((ROOT / 'scripts' / 'daten' / 'altavia-texte.json').read_text(encoding='utf-8'))
+
+def texte_einarbeiten(s):
+    """Textüberarbeitung von Jannis (Editor, 30.11.2026): Elemente ersetzen, teilen oder entfernen."""
+    a = s.index(TEXTE['abschnitt_entfernen'])
+    s = s[:a] + s[s.index('</section>', a) + len('</section>'):]
+    for e in TEXTE['ersetzungen']:
+        tag = re.match(r'<(\w+)', e['finde']).group(1)
+        assert s.count(e['finde']) == 1, f"„{e['finde']}“ kommt {s.count(e['finde'])}× vor"
+        a = s.index(e['finde'])
+        ende = s.index(f'</{tag}>', a) + len(f'</{tag}>')
+        s = s[:a] + ''.join(e['neu']) + s[ende:]
+    s = s.replace(TEXTE['titel_alt'], TEXTE['titel_neu'])
+    return einmal(s, TEXTE['packliste_alt'], TEXTE['packliste_neu'])
+
 def main():
     s = SEITE.read_text(encoding='utf-8')
+    s = texte_einarbeiten(s)
     assert 'class="story tagstory"' not in s, 'Fotos sind schon eingebaut – zuerst altavia-uebernehmen.py neu ausführen'
     start = s.index('<div class="story">', s.index('<h2>Der Weg, Tag für Tag</h2>'))
     ende = s.index('<section class="plain sub"><h3>Rückreise</h3>')
@@ -247,7 +263,6 @@ def main():
     s = einmal(s, "      segLatLon.forEach(function(seg){ seg.forEach(function(p){ allPts.push(p); }); });\n",
                "      segLatLon.forEach(function(seg){ seg.forEach(function(p){ allPts.push(p); }); });\n"
                "      (window.__routemapAbstieg || []).forEach(function(p){ allPts.push(p); });\n")
-    s = einmal(s, 'Hütten antippen für Name und Höhe,', 'Hütten antippen für Name, Höhe und Foto,')
     s = einmal(s, '<span><span class="dot"></span> Hütte antippen → Name und Höhe</span>',
                '<span>' + HAUS.replace('width="28" height="28"', 'width="20" height="20"').replace('>N<', '>1<') + ' Übernachtung</span>\n'
                '    <span>' + TASSE.replace('width="18" height="18"', 'width="15" height="15"') + ' Einkehrmöglichkeit</span>\n'
@@ -350,18 +365,13 @@ def main():
     s = s[:g0] + kopf + ''.join(f'<img class="gallery-img lightbox-img" src="{src}" alt="Weitere Impression" loading="lazy">' for src in GALERIE) + s[g1:]
     # Titelbild (Wunsch Jannis 26.11.2026): Kamerafoto statt Handyfoto mit Personen im Fokus
     s = s.replace('/bilder/alta-via-2/titel-2af9ad.jpg', TITELBILD)
-    # „Begegnungen am Weg“: Kamerafoto 133 statt flauem Handyfoto (Jannis 28.11.2026)
-    s = einmal(s, '<img loading="lazy" class="inline-img lightbox-img" src="/bilder/alta-via-2/bild-1f9f89.jpg" alt="Begegnungen am Weg">',
-               '<img loading="lazy" class="inline-img lightbox-img" src="/bilder/alta-via-2/kamera-133.jpg" alt="Begegnungen am Weg">')
-    # Persönliche Verbindung zum Traumpfad (Jannis 28.11.2026)
-    s = einmal(s, 'unter die Füße nahmen – ein Weg, der offensichtlich viele Menschen zusammenbringt.', 'unter die Füße nahmen – ein Weg, der offensichtlich viele Menschen zusammenbringt. Spannend für uns: Im Vorjahr waren wir mit derselben Gruppe schon im Karwendel auf einem Abschnitt des Traumpfads unterwegs.')
-    # Praktisches gehört nach Zahlen & Fakten, nicht in den Bericht (Jannis 27.11.2026)
-    s = einmal(s, ' (Bus und Einzelfahrt mit der Seilbahn zusammen 26 € pro Person)', '')
-    s = einmal(s, ' Wer am Vortag mehr Strecke schafft und es bis zum Rifugio Boè schafft – es wirkte übrigens sehr modern und gepflegt – kann früh losgehen und noch vor der ersten Gondel oben sein; das lohnt sich definitiv.', '')
     SEITE.write_text(s, encoding='utf-8')
     print('✓ Fotos eingebaut:', SEITE.relative_to(ROOT))
     # Zahlen & Fakten: Abstieg am 29.08. gehört noch zur Tour (Wunsch Jannis, 26.11.2026)
     fakten = SEITE.parent / 'zahlen-fakten' / 'index.html'
+    f = fakten.read_text(encoding='utf-8')
+    if TEXTE['titel_alt'] in f:
+        fakten.write_text(f.replace(TEXTE['titel_alt'], TEXTE['titel_neu']), encoding='utf-8')
     f = fakten.read_text(encoding='utf-8')
     if '22.–29. August 2026' not in f:
         f = einmal(f, '<td>22.–28. August 2026</td>', '<td>22.–29. August 2026</td>')
