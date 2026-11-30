@@ -39,12 +39,15 @@ TAGE = {
     1: [('text', k(3)), ('text', f'{ALT}s1-1-a928bf.jpg')],
     # Hochformat vom Peitlerkofel raus (Jannis 28.11.: das Panorama zeigt dasselbe)
     2: [('text', k(12)), ('text', None), ('pano', k(66)), ('text', k(88)), ('bild', k(90))],
-    3: [('text', k(102)), ('text', k(128)), ('pano', k(137)), ('text', k(146))],
-    # Alle drei Fotos vom selben Abend an der Pisciadùhütte; Panorama nicht vor die Tagesüberschrift
-    4: [('text', k(189)), ('pano', k(177)), ('text', k(201))],
-    5: [('text', k(216)), ('bild', k(257)), ('reihe', [f'{ALT}handy-piz-boe-gipfel.jpg', k(282)]), ('bild', k(284)), ('bild', k(291))],
+    # Texte ab 30.11.: Nebel/Panorama-Spots · Roascharte + Klettersteig · Abend an der Puezhütte
+    3: [('text', k(102)), ('bild', k(128)), ('pano', k(137)), ('text', k(146)), ('text', None)],
+    # Alle drei Fotos vom selben Abend an der Pisciadùhütte; 201 (Blick ins Tal) zum Hütten-Absatz
+    4: [('text', k(189)), ('text', None), ('pano', k(177)), ('text', k(201))],
+    # Piz Boè · Forcella Pordoi und Bindelweg · Rifugio Castiglioni
+    5: [('text', k(216)), ('bild', k(257)), ('reihe', [f'{ALT}handy-piz-boe-gipfel.jpg', k(282)]), ('text', k(284)), ('bild', k(291)), ('text', None)],
     6: [('text', k(304)), ('text', k(311)), ('text', None)],
-    7: [('text', k(320)), ('bild', k(326)), ('gross', k(327)), ('text', f'{ALT}handy-gulasch-selle.jpg'), ('text', k(353)), ('text', k(356))],
+    # Contrin · Umweg über San Nicolò (333 aus der Galerie hierher) · Rifugio Passo delle Selle · Punta Alochet
+    7: [('text', k(320)), ('bild', k(326)), ('gross', k(327)), ('text', k(333)), ('text', f'{ALT}handy-gulasch-selle.jpg'), ('text', k(353)), ('bild', k(356))],
 }
 TITELBILD = f'{ALT}kamera-251.jpg'
 # Bildunterschriften (Wunsch Jannis 28.11.2026: knapp, was man sieht). Nach Ansicht der Fotos formuliert;
@@ -90,7 +93,7 @@ BU = {
     k(365): 'Kuh am Passo delle Selle am letzten Morgen',
 }
 # „Weitere Eindrücke“: nur Kamerafotos (Jannis 26.11.: Handyfotos wirken daneben flau), entlastet die Bildreihen
-GALERIE = [k(219), k(229), k(297), k(333), k(354), k(365)]
+GALERIE = [k(219), k(229), k(297), k(354), k(365)]  # 333 steht seit 30.11. bei Tag 7
 HUETTEN = {  # Kartenmarker → Foto
     'Schlüterhütte': (k(92), 'Die Schlüterhütte am Morgen'),
     'Pisciadùhütte': (k(186), 'Die Pisciadùhütte am Abend'),
@@ -306,8 +309,24 @@ def tag_html(nr, folge, text):
     story_schliessen()
     return '\n'.join(out)
 
+TEXTE = json.loads((ROOT / 'scripts' / 'daten' / 'altavia-texte.json').read_text(encoding='utf-8'))
+
+def texte_einarbeiten(s):
+    """Textüberarbeitung von Jannis (Editor, 30.11.2026): Elemente ersetzen, teilen oder entfernen."""
+    a = s.index(TEXTE['abschnitt_entfernen'])
+    s = s[:a] + s[s.index('</section>', a) + len('</section>'):]
+    for e in TEXTE['ersetzungen']:
+        tag = re.match(r'<(\w+)', e['finde']).group(1)
+        assert s.count(e['finde']) == 1, f"„{e['finde']}“ kommt {s.count(e['finde'])}× vor"
+        a = s.index(e['finde'])
+        ende = s.index(f'</{tag}>', a) + len(f'</{tag}>')
+        s = s[:a] + ''.join(e['neu']) + s[ende:]
+    s = s.replace(TEXTE['titel_alt'], TEXTE['titel_neu'])
+    return einmal(s, TEXTE['packliste_alt'], TEXTE['packliste_neu'])
+
 def main():
     s = SEITE.read_text(encoding='utf-8')
+    s = texte_einarbeiten(s)
     assert 'class="story tagstory"' not in s, 'Fotos sind schon eingebaut – zuerst altavia-uebernehmen.py neu ausführen'
     start = s.index('<div class="story">', s.index('<h2>Der Weg, Tag für Tag</h2>'))
     ende = s.index('<section class="plain sub"><h3>Rückreise</h3>')
@@ -363,7 +382,6 @@ def main():
     s = einmal(s, "      segLatLon.forEach(function(seg){ seg.forEach(function(p){ allPts.push(p); }); });\n",
                "      segLatLon.forEach(function(seg){ seg.forEach(function(p){ allPts.push(p); }); });\n"
                "      (window.__routemapAbstieg || []).forEach(function(p){ allPts.push(p); });\n")
-    s = einmal(s, 'Hütten antippen für Name und Höhe,', 'Hütten antippen für Name, Höhe und Foto,')
     s = einmal(s, '<span><span class="dot"></span> Hütte antippen → Name und Höhe</span>',
                '<span>' + HAUS.replace('width="28" height="28"', 'width="20" height="20"').replace('>N<', '>1<') + ' Übernachtung</span>\n'
                '    <span>' + TASSE.replace('width="18" height="18"', 'width="15" height="15"') + ' Einkehrmöglichkeit</span>\n'
@@ -467,12 +485,12 @@ def main():
                                 f'<figcaption class="bu-unter">{BU[src]}</figcaption></figure>' for src in GALERIE) + s[g1:]
     # Titelbild (Wunsch Jannis 26.11.2026): Kamerafoto statt Handyfoto mit Personen im Fokus
     s = s.replace('/bilder/alta-via-2/titel-2af9ad.jpg', TITELBILD)
-    s = einmal(s, f'<img class="hero-img lightbox-img" src="{TITELBILD}" alt="Alta Via 2 in den Dolomiten: 7 Tage über Klettersteige und einen Gletscher">',
+    s = einmal(s, f'<img class="hero-img lightbox-img" src="{TITELBILD}" alt="{TEXTE['titel_neu']}">',
                f'<figure class="foto"><img class="hero-img lightbox-img" src="{TITELBILD}" alt="{BU[TITELBILD]}">'
                f'<figcaption class="bu-unter">{BU[TITELBILD]}</figcaption></figure>')
-    # „Begegnungen am Weg“: Kamerafoto 133 statt flauem Handyfoto (Jannis 28.11.2026)
+    # Kamerafoto 133 im Gesamteindruck (kommt über altavia-texte.json)
     b = f'{ALT}kamera-133.jpg'
-    s = einmal(s, f'<img loading="lazy" class="inline-img lightbox-img" src="{ALT}bild-1f9f89.jpg" alt="Begegnungen am Weg">',
+    s = einmal(s, f'<img loading="lazy" class="inline-img lightbox-img" src="{b}" alt="Begegnungen am Weg">',
                f'<figure class="foto"><img loading="lazy" class="inline-img lightbox-img" src="{b}" alt="{BU[b]}">'
                f'<figcaption class="bu-unter">{BU[b]}</figcaption></figure>')
     # Story-Skript: am Handy bleibt bei Hochformat-Abschnitten das Querformat im Streifen (data-unit-mobil)
@@ -489,15 +507,13 @@ def main():
                "      overlay.querySelector(\".lightbox-bu\").textContent = img.getAttribute(\"alt\") || \"\";\n")
     s = einmal(s, "      if (best) { full.src = best.src; overlay.classList.add(\"open\"); }",
                "      if (best) { full.src = best.src; overlay.querySelector(\".lightbox-bu\").textContent = best.getAttribute(\"alt\") || \"\"; overlay.classList.add(\"open\"); }")
-    # Persönliche Verbindung zum Traumpfad (Jannis 28.11.2026)
-    s = einmal(s, 'unter die Füße nahmen – ein Weg, der offensichtlich viele Menschen zusammenbringt.', 'unter die Füße nahmen – ein Weg, der offensichtlich viele Menschen zusammenbringt. Spannend für uns: Im Vorjahr waren wir mit derselben Gruppe schon im Karwendel auf einem Abschnitt des Traumpfads unterwegs.')
-    # Praktisches gehört nach Zahlen & Fakten, nicht in den Bericht (Jannis 27.11.2026)
-    s = einmal(s, ' (Bus und Einzelfahrt mit der Seilbahn zusammen 26 € pro Person)', '')
-    s = einmal(s, ' Wer am Vortag mehr Strecke schafft und es bis zum Rifugio Boè schafft – es wirkte übrigens sehr modern und gepflegt – kann früh losgehen und noch vor der ersten Gondel oben sein; das lohnt sich definitiv.', '')
     SEITE.write_text(s, encoding='utf-8')
     print('✓ Fotos eingebaut:', SEITE.relative_to(ROOT))
     # Zahlen & Fakten: Abstieg am 29.08. gehört noch zur Tour (Wunsch Jannis, 26.11.2026)
     fakten = SEITE.parent / 'zahlen-fakten' / 'index.html'
+    f = fakten.read_text(encoding='utf-8')
+    if TEXTE['titel_alt'] in f:
+        fakten.write_text(f.replace(TEXTE['titel_alt'], TEXTE['titel_neu']), encoding='utf-8')
     f = fakten.read_text(encoding='utf-8')
     if '22.–29. August 2026' not in f:
         f = einmal(f, '<td>22.–28. August 2026</td>', '<td>22.–29. August 2026</td>')
