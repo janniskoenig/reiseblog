@@ -276,7 +276,13 @@ figure.foto { margin: 0; }
 .clip { margin: 0; background: #000; text-align: center; padding-top: .4rem; }
 .clip video { display: inline-block; max-width: 100%; max-height: 80vh; max-height: 80svh; height: auto; }
 .leaflet-popup-content .huette-img { display: block; width: 100%; height: 110px; object-fit: cover; border-radius: 6px; margin-bottom: .4rem; }
-</style><script src="/vendor/leaflet-1.9.4.js"></script>
+</style><style data-steckbrief="1">
+dl.steckbrief { display: grid; grid-template-columns: minmax(8rem, 12rem) 1fr; gap: .55rem 1.2rem; margin: 1rem 0; line-height: 1.5; }
+dl.steckbrief dt { font-weight: 600; } dl.steckbrief dd { margin: 0; min-width: 0; }
+dl.steckbrief .meta { color: var(--muted, #6b6b66); }
+@media (max-width: 560px) { dl.steckbrief { grid-template-columns: 1fr; gap: .1rem; } dl.steckbrief dd { margin-bottom: .7rem; } }
+</style>
+<script src="/vendor/leaflet-1.9.4.js"></script>
 </head>
 <body>
 

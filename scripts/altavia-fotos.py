@@ -560,6 +560,9 @@ def main():
         fakten.write_text(f, encoding='utf-8')
     fakten.write_text(komoot_spalte(fakten.read_text(encoding='utf-8')), encoding='utf-8')
     print('✓ Zeitraum 22.–29. August:', fakten.relative_to(ROOT))
+    # Textlastige Tabellen („Auf einen Blick“) als Textabschnitte (Jannis 30.11.2026)
+    import tabellen_als_text
+    tabellen_als_text.datei(fakten, 'steckbrief')
 
 if __name__ == '__main__':
     main()

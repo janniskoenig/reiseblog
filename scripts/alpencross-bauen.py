@@ -372,6 +372,8 @@ STORY_JS = _ersetze(STORY_JS, '      full.src = img.tagName === "IMG" ? img.src 
 STORY_JS = _ersetze(STORY_JS, '      if (best) { full.src = best.src; overlay.classList.add("open"); }',
     '      if (best) { full.src = best.src; overlay.querySelector(".lightbox-bu").textContent = best.getAttribute("alt") || ""; overlay.classList.add("open"); }')
 
+from tabellen_als_text import CSS as STECKBRIEF_CSS  # <dl class="steckbrief"> (Zahlen & Fakten)
+
 ZUSATZ_CSS = """<style>
 .luecke{border:1.5px dashed #c98a4b;background:rgba(217,72,15,.05);color:inherit;padding:.7rem .9rem;border-radius:8px;font-size:.93rem;margin:.8rem 0}
 .luecke strong{color:#b5651d}
@@ -474,7 +476,7 @@ def kopf(titel, beschreibung, pfad, mit_karte):
 <meta property="og:description" content="{d}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>{KOPF_CSS}</style>
-{''.join(STILE)}{ZUSATZ_CSS}{leaflet}
+{''.join(STILE)}{ZUSATZ_CSS}{STECKBRIEF_CSS}{leaflet}
 </head>
 <body>
 
@@ -758,22 +760,21 @@ def fakten():
     s += f'<h1 class="posttitle">{esc(t)}</h1>\n<p class="crosslink-back"><a href="{PFAD_BERICHT}">← Zurück zum Bericht</a></p>\n'
     km = sum(e[4] for e in ETAPPEN); up = sum(e[5] for e in ETAPPEN); dn = sum(e[6] for e in ETAPPEN)
     route = ' → '.join([ETAPPEN[0][2]] + [e[3] for e in ETAPPEN])
-    s += f"""<section class="plain"><h2>Auf einen Blick</h2><div class="table-scroll"><table class="factstable">
-<thead><tr><th></th><th></th></tr></thead>
-<tbody>
-<tr><td><strong>Zeitraum</strong></td><td>1.–10. August 2026</td></tr>
-<tr><td><strong>Dauer</strong></td><td>8 Etappen, dazu ein Ruhetag am Gardasee und die Rückfahrt zum Bahnhof Rovereto</td></tr>
-<tr><td><strong>Strecke</strong></td><td>{esc(route)}</td></tr>
-<tr><td><strong>Distanz / Höhenmeter</strong></td><td>{zahl(km, 0)} km, +{tsd(up)} / −{tsd(dn)} Hm<br><small>ohne Rückfahrt nach Rovereto ({zahl(RUECKFAHRT[4])} km)</small></td></tr>
-<tr><td><strong>Höchster Punkt</strong></td><td>ca. {tsd(max(hoechster(e[0]) for e in ETAPPEN))} m am Passo di Gavia (Tag 6)</td></tr>
-<tr><td><strong>Schwierigkeit</strong></td><td>Trails insgesamt S1–S2, an einzelnen Stellen etwas mehr. Mit Gepäck etwas anspruchsvoller als gewohnt.</td></tr>
-<tr><td><strong>Wetter</strong></td><td>Insgesamt gut. An den ersten Tagen etwas Regen, aber nichts Problematisches. Manche Anstiege auf Asphalt waren in der Sonne ohne Schatten heiß und anstrengend.</td></tr>
-<tr><td><strong>Räder</strong></td><td>Zwei Fullys: ich ein Canyon Neuron CF, Kai ein Canyon Spectral (etwas abfahrtslastiger). Wir waren beide zufrieden. Vereinzelt haben wir auch Hardtails gesehen, die auf den Trails aber weniger Spaß hatten – ein Fully war für uns die richtige Wahl.</td></tr>
-<tr><td><strong>Gepäck</strong></td><td>Ich hatte einen leichten Cyclite-Touring-Rucksack (23 l) und eine Cyclite-Lenkerrolle dabei, Kai nur einen Rucksack. Die Lenkerrolle hat für mich gut funktioniert: Sie saß fest und hat Last vom Rücken genommen. Drin waren leichte Hüttenklamotten. Bei Stufen bergab war sie am Anfang etwas gewöhnungsbedürftig, am Ende war es normal.</td></tr>
-<tr><td><strong>Unterkunft</strong></td><td>Jede Nacht woanders, siehe Unterkünfte unten. Alle Unterkünfte waren sehr fahrradfreundlich: Garagen für die Räder, teilweise auch Pumpe, Schläuche und Ähnliches.</td></tr>
-<tr><td><strong>Gruppengröße</strong></td><td>2 Personen</td></tr>
-<tr><td><strong>An- und Abreise</strong></td><td>Mit dem Zug nach Füssen; zurück ab Rovereto mit dem Fernverkehrszug samt Rad</td></tr>
-</tbody></table></div>
+    # Steckbrief als Textabschnitte statt Tabelle (Jannis 30.11.2026: kein weites Scrollen bei viel Text)
+    s += f"""<section class="plain"><h2>Auf einen Blick</h2><dl class="steckbrief">
+  <dt>Zeitraum</dt><dd>1.–10. August 2026</dd>
+  <dt>Dauer</dt><dd>8 Etappen, dazu ein Ruhetag am Gardasee und die Rückfahrt zum Bahnhof Rovereto</dd>
+  <dt>Strecke</dt><dd>{esc(route)}</dd>
+  <dt>Distanz / Höhenmeter</dt><dd>{zahl(km, 0)} km, +{tsd(up)} / −{tsd(dn)} Hm<br><small>ohne Rückfahrt nach Rovereto ({zahl(RUECKFAHRT[4])} km)</small></dd>
+  <dt>Höchster Punkt</dt><dd>ca. {tsd(max(hoechster(e[0]) for e in ETAPPEN))} m am Passo di Gavia (Tag 6)</dd>
+  <dt>Schwierigkeit</dt><dd>Trails insgesamt S1–S2, an einzelnen Stellen etwas mehr. Mit Gepäck etwas anspruchsvoller als gewohnt.</dd>
+  <dt>Wetter</dt><dd>Insgesamt gut. An den ersten Tagen etwas Regen, aber nichts Problematisches. Manche Anstiege auf Asphalt waren in der Sonne ohne Schatten heiß und anstrengend.</dd>
+  <dt>Räder</dt><dd>Zwei Fullys: ich ein Canyon Neuron CF, Kai ein Canyon Spectral (etwas abfahrtslastiger). Wir waren beide zufrieden. Vereinzelt haben wir auch Hardtails gesehen, die auf den Trails aber weniger Spaß hatten – ein Fully war für uns die richtige Wahl.</dd>
+  <dt>Gepäck</dt><dd>Ich hatte einen leichten Cyclite-Touring-Rucksack (23 l) und eine Cyclite-Lenkerrolle dabei, Kai nur einen Rucksack. Die Lenkerrolle hat für mich gut funktioniert: Sie saß fest und hat Last vom Rücken genommen. Drin waren leichte Hüttenklamotten. Bei Stufen bergab war sie am Anfang etwas gewöhnungsbedürftig, am Ende war es normal.</dd>
+  <dt>Unterkunft</dt><dd>Jede Nacht woanders, siehe Unterkünfte unten. Alle Unterkünfte waren sehr fahrradfreundlich: Garagen für die Räder, teilweise auch Pumpe, Schläuche und Ähnliches.</dd>
+  <dt>Gruppengröße</dt><dd>2 Personen</dd>
+  <dt>An- und Abreise</dt><dd>Mit dem Zug nach Füssen; zurück ab Rovereto mit dem Fernverkehrszug samt Rad</dd>
+</dl>
 {luecke('Bewertung (Ausdauer, Schwierigkeit, Landschaft jeweils 1–5) wie bei der Alta Via?')}</section>
 """
     s += """<section class="plain"><h2>Die Etappen, Tag für Tag</h2><div class="table-scroll"><table class="factstable">
@@ -798,16 +799,16 @@ def fakten():
           '</tfoot>')
     s += ('</table></div>\n<p class="tabnote"><small>Distanz, Höhenmeter und Fahrzeit aus den Aufzeichnungen, '
           'höchster Punkt aus den GPS-Tracks (gerundet). Für Tag 4 und 7 gibt es keine Komoot-Tour, dafür den Track als GPX-Datei.</small></p></section>\n')
-    s += """<section class="plain"><h2>Unterkünfte</h2><div class="table-scroll"><table class="factstable">
-<thead><tr><th>Nacht</th><th>Unterkunft</th><th>Ort</th><th>Höhe</th><th>Hinweise</th></tr></thead>
-<tbody>
+    # Unterkünfte als Textabschnitte: Name, darunter Nacht · Ort · Höhe, dann der Hinweis
+    s += """<section class="plain"><h2>Unterkünfte</h2><dl class="steckbrief">
 """
     for u in UNTERKUENFTE:
         name = luecke('Name?') if u.get('offen') else esc(u['name'])
-        ort = esc(u['ort']) if u['ort'] else '–'
-        s += (f"<tr><td>{u.get('naechte', 'Tag ' + str(u['tag']))}</td><td>{name}</td><td>{ort}</td>"
-              f"<td>ca. {tsd(ende_hoehe(u['tag']))} m</td><td>{esc(u.get('hinweis', '–'))}</td></tr>\n")
-    s += ('</tbody></table></div>\n'
+        meta = ' · '.join([u.get('naechte', 'Tag ' + str(u['tag']))] + ([esc(u['ort'])] if u['ort'] else [])
+                          + [f"ca. {tsd(ende_hoehe(u['tag']))} m"])
+        hinweis = f"<br>{esc(u['hinweis'])}" if u.get('hinweis') else ''
+        s += f'  <dt>{name}</dt><dd><span class="meta">{meta}</span>{hinweis}</dd>\n'
+    s += ('</dl>\n'
           + luecke('Hinweise je Unterkunft: Lage, Zimmer, Essen, Radkeller, was gut oder weniger gut war.')
           + '</section>\n')
     s += ('<section class="plain"><h2>Einkehr unterwegs</h2><p>Unterwegs gab es meist genug Möglichkeiten zum Einkehren. '
