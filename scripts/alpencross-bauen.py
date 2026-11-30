@@ -54,6 +54,8 @@ ETAPPEN = [
 # Komoot-Aufzeichnungen je Tag (Tour-IDs aus dem Artifact „Meine Touren“); Tag 4 und 7 dort ohne ID
 KOMOOT = {1: '3161285163', 2: '3164153571', 3: '3166969400', 5: '3173497292', 6: '3175135411',
           8: '3181782049', 10: '3187322933'}
+# Tage ohne Komoot-Tour: GPX zum Download (ohne Zeitstempel, auf ~10 m ausgedünnt; Wunsch Jannis 30.11.2026)
+GPX_DOWNLOAD = {4: '/downloads/mtb-alpencross/mtb-alpencross-tag4.gpx', 7: '/downloads/mtb-alpencross/mtb-alpencross-tag7.gpx'}
 def komoot_url(tag):
     return f'https://www.komoot.com/tour/{KOMOOT[tag]}' if tag in KOMOOT else ''
 RUECKFAHRT = (10, '10.08.', 'Torbole', 'Bahnhof Rovereto', 22.2, 271, 146, 2.57)
@@ -520,7 +522,8 @@ KARTE_JS = r"""
       '<div class="segstat"><span class="ic">↔</span>' + s.km + '</div>' +
       '<div class="segstat">' + HM + s.hm + '</div>' +
       '<a href="#tag' + s.tag + '">Tagesbeschreibung lesen →</a>' +
-      (s.komoot ? '<br><a href="' + s.komoot + '" target="_blank" rel="noopener">Track in Komoot öffnen ↗</a>' : ''), { maxWidth: 220 });
+      (s.komoot ? '<br><a href="' + s.komoot + '" target="_blank" rel="noopener">Track in Komoot öffnen ↗</a>' : '') +
+      (s.gpx ? '<br><a href="' + s.gpx + '" download>Track als GPX herunterladen ↓</a>' : ''), { maxWidth: 220 });
     line.on("mouseover", function(){ line.setStyle({ weight: 6 }); });
     line.on("mouseout", function(){ line.setStyle({ weight: 4.5 }); });
   });
@@ -553,7 +556,7 @@ def karten_daten():
     for i, e in enumerate(ETAPPEN + [RUECKFAHRT]):
         tag, datum, von, nach, km, up, dn, h = e
         sg.append(dict(tag=tag, titel=f'Tag {tag}: {von} → {nach}', km=f'{zahl(km)} km',
-                       hm=f'+{tsd(up)} / −{tsd(dn)} m', komoot=komoot_url(tag), pts=TRACK[i]))
+                       hm=f'+{tsd(up)} / −{tsd(dn)} m', komoot=komoot_url(tag), gpx=GPX_DOWNLOAD.get(tag, ''), pts=TRACK[i]))
     return dict(segs=sg, stops=stops(), einkehr=EINKEHR, geplant=[],
                 ziel=dict(pt=TRACK[8][-1], titel='Bahnhof Rovereto', text='Ende der Tour, Rückreise mit dem Zug'))
 
@@ -744,7 +747,9 @@ def bericht():
 
 def komoot_link(tag):
     u = komoot_url(tag)
-    return f'<a href="{u}" target="_blank" rel="noopener">Komoot ↗</a>' if u else '–'
+    if u:
+        return f'<a href="{u}" target="_blank" rel="noopener">Komoot ↗</a>'
+    return f'<a href="{GPX_DOWNLOAD[tag]}" download>GPX ↓</a>' if tag in GPX_DOWNLOAD else '–'
 
 def fakten():
     t = TITEL + ' – Zahlen & Fakten'
@@ -792,7 +797,7 @@ def fakten():
           f'<td><strong>{fahrzeit(sum(e[7] for e in alle))}</strong></td><td></td><td></td></tr>'
           '</tfoot>')
     s += ('</table></div>\n<p class="tabnote"><small>Distanz, Höhenmeter und Fahrzeit aus den Aufzeichnungen, '
-          'höchster Punkt aus den GPS-Tracks (gerundet). Für Tag 4 und 7 ist noch kein Komoot-Link hinterlegt.</small></p></section>\n')
+          'höchster Punkt aus den GPS-Tracks (gerundet). Für Tag 4 und 7 gibt es keine Komoot-Tour, dafür den Track als GPX-Datei.</small></p></section>\n')
     s += """<section class="plain"><h2>Unterkünfte</h2><div class="table-scroll"><table class="factstable">
 <thead><tr><th>Nacht</th><th>Unterkunft</th><th>Ort</th><th>Höhe</th><th>Hinweise</th></tr></thead>
 <tbody>
