@@ -1,6 +1,6 @@
 ---
 // Touren-Dashboard für die Startseite (Vorbild: Artifact „Meine Touren“).
-// Kennzahlen, Filter (Art, Region, Jahr, nur mit Bericht), Leaflet-Karte mit allen Touren und Zeitleiste.
+// Filter (Art, Region, Jahr, nur mit Bericht), Leaflet-Karte mit allen Touren und Zeitleiste.
 // Daten: src/data/touren.json und public/touren/spuren.json, erzeugt mit scripts/touren-dashboard.py.
 // Elemente außerhalb der Komponente mit data-tour="<id>" (z. B. Berichtskarten) werden mitgefiltert.
 import daten from '../data/touren.json';
@@ -40,13 +40,6 @@ const datum = (t: Tour) => {
 const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), bericht: t.bericht ? url(t.bericht) : null }));
 ---
 <section class="td" data-touren={JSON.stringify(clientTouren)} data-arten={JSON.stringify(arten)} data-regionen={JSON.stringify(regionen)} data-spuren={url('/touren/spuren.json')}>
-  <div class="td-kpis" aria-live="polite">
-    <div><b data-k="touren">–</b><span>Touren</span></div>
-    <div><b data-k="tage">–</b><span>Tage unterwegs</span></div>
-    <div><b data-k="km">–</b><span>Kilometer</span></div>
-    <div><b data-k="hm">–</b><span>Höhenmeter</span></div>
-  </div>
-
   <div class="td-filter" role="group" aria-label="Touren filtern">
     <div class="fg"><span class="fl">Art</span>
       <button class="chip" data-f="art" data-v="alle" aria-pressed="true">Alle</button>
@@ -184,12 +177,6 @@ const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), 
       document.querySelectorAll<HTMLElement>('[data-tour]:not(.tl-tour)').forEach((x) => x.hidden = !ids.has(x.dataset.tour!));
       const leer = document.querySelector<HTMLElement>('[data-tour-leer]');
       if (leer) leer.hidden = [...document.querySelectorAll<HTMLElement>('[data-tour]:not(.tl-tour)')].some((x) => !x.hidden);
-      // Kennzahlen
-      const k = (n: string, v: string) => el.querySelector(`[data-k="${n}"]`)!.textContent = v;
-      k('touren', nf(sicht.length));
-      k('tage', nf(sicht.reduce((s, t) => s + t.tage, 0)));
-      k('km', nf(sicht.reduce((s, t) => s + (t.km || 0), 0)));
-      k('hm', nf(sicht.reduce((s, t) => s + (t.hm || 0), 0)));
       el.querySelector('.td-count')!.textContent = `${sicht.length} von ${touren.length} Touren`;
       zeigeDetail();
       if (zoom) zoomeAuf(st.sel ? [st.sel] : [...ids]);
@@ -245,11 +232,6 @@ const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), 
   .td .a-wandern { --c: var(--wandern); } .td .a-rad { --c: var(--rad); } .td .a-schnee { --c: var(--schnee); } .td .a-reise { --c: var(--reise); }
   .td .dot { display: inline-block; width: .6rem; height: .6rem; border-radius: 2px; background: var(--c); margin-right: .35rem; vertical-align: 0; }
 
-  .td-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
-  .td-kpis div { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .6rem .8rem; min-width: 0; }
-  .td-kpis b { display: block; font-size: 1.5rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
-  .td-kpis span { color: var(--muted); font-size: .8rem; }
-  @media (max-width: 520px) { .td-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
   .td-filter { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .6rem .8rem; }
   @media (min-width: 761px) { .td-filter { position: sticky; top: .5rem; z-index: 1100; box-shadow: var(--shadow); } }
