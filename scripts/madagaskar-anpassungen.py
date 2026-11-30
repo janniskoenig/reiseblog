@@ -13,6 +13,8 @@ erneuten Import überleben, stehen sie hier und werden danach ausgeführt:
 3. Prolog-Animation der Übersicht, Nordosten: Der Abstecher zu den Tsingy Rouge
    wird gezeichnet, bevor die Route bis Diego weiterläuft (vorher: erst Diego,
    dann der Abstecher). Die Scroll-Karte im SAVA-Bericht macht das bereits so.
+4. Textlastige Tabellen in den Reiseinfos werden zu Textabschnitten
+   (scripts/tabellen_als_text.py).
 
 Das Skript ist idempotent (mehrfach ausführbar).
 Aufruf: python3 scripts/madagaskar-anpassungen.py
@@ -115,3 +117,7 @@ def uebersicht():
 
 if __name__ == '__main__':
     uebersicht()
+    # 4. Textlastige Tabellen (Strecke/Hinweise u. a.) als Textabschnitte (Jannis 30.11.2026)
+    import tabellen_als_text
+    for p in sorted((ROOT / 'public' / 'madagaskar').glob('**/index.html')):
+        tabellen_als_text.datei(p)
