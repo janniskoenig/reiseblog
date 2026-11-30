@@ -1,0 +1,118 @@
+---
+// Kurzsteckbrief für Touren ohne eigenen Bericht: Eckdaten, Stichpunkte, Karte und Etappen mit Komoot- und GPX-Links.
+// Daten: src/data/touren.json (scripts/touren-dashboard.py) und src/data/touren-steckbriefe.json (scripts/touren-steckbriefe.py).
+import Basis from '../../layouts/Basis.astro';
+import daten from '../../data/touren.json';
+import details from '../../data/touren-steckbriefe.json';
+import { url } from '../../lib';
+
+export function getStaticPaths() {
+  const d = details as Record<string, unknown>;
+  return daten.touren.filter((t) => t.steckbrief && d[t.id]).map((t) => ({ params: { id: t.id } }));
+}
+
+const { id } = Astro.params;
+const tour = daten.touren.find((t) => t.id === id)!;
+const info = (details as Record<string, { stichpunkte: string[]; etappen: any[] }>)[id!];
+const arten = daten.arten as Record<string, string>;
+const regionen = daten.regionen as Record<string, string>;
+const nf = (n: number | null | undefined, stellen = 0) =>
+  n == null ? '–' : n.toLocaleString('de-DE', { minimumFractionDigits: stellen, maximumFractionDigits: stellen });
+const d = (iso: string) => { const x = new Date(iso); return `${x.getUTCDate()}.${x.getUTCMonth() + 1}.${x.getUTCFullYear()}`; };
+const kurz = (iso: string) => { const x = new Date(iso); return `${x.getUTCDate()}.${x.getUTCMonth() + 1}.`; };
+const tage = Math.round((Date.parse(tour.ende) - Date.parse(tour.start)) / 864e5) + 1;
+const zeit = (h: number | null) => (h == null ? '–' : `${Math.floor(h)}:${String(Math.round((h % 1) * 60)).padStart(2, '0')} h`);
+const mitArt = new Set(info.etappen.map((e) => e.art)).size > 1;
+const zeitraum = tour.start === tour.ende ? d(tour.start) : `${kurz(tour.start)} – ${d(tour.ende)}`;
+---
+<Basis titel={tour.name} beschreibung={`${tour.name}: ${arten[tour.art]} in ${tour.gebiet}, ${zeitraum}. Steckbrief mit Etappen, Karte und GPX.`}>
+  <div class="wrap steckbrief">
+    <p class="muted"><a href={url('/')}>Alle Touren</a> · {arten[tour.art]}</p>
+    <h1>{tour.name}</h1>
+    <p class="muted">{tour.gebiet} · {regionen[tour.region]} · {zeitraum}</p>
+
+    <p class="hinweis">Diese Tour war vor dem Start des Blogs. Deshalb gibt es hier nur einen kurzen Steckbrief mit den wichtigsten Infos und keinen ausführlichen Bericht.</p>
+
+    <div class="facts">
+      <div><b>{nf(tour.km)}</b><span>km</span></div>
+      <div><b>{nf(tour.hm)}</b><span>Hm hoch</span></div>
+      <div><b>{tage}</b><span>{tage === 1 ? 'Tag' : 'Tage'}</span></div>
+      <div><b>{info.etappen.length}</b><span>{info.etappen.length === 1 ? 'Etappe' : 'Etappen'}</span></div>
+    </div>
+
+    {info.stichpunkte.length > 0 && (
+      <section>
+        <h2>Das Wichtigste</h2>
+        <ul class="punkte">{info.stichpunkte.map((s) => <li>{s}</li>)}</ul>
+      </section>
+    )}
+
+    <section>
+      <h2>Karte</h2>
+      <div class="map" data-id={tour.id} data-art={tour.art} data-spuren={url('/touren/spuren.json')}></div>
+    </section>
+
+    <section>
+      <h2>Etappen</h2>
+      <ol class="etappen">
+        {info.etappen.map((e) => (
+          <li>
+            <div class="e-kopf"><span class="muted">{kurz(e.datum)}{mitArt && e.art ? ` · ${e.art}` : ''}</span> <strong>{e.name}</strong></div>
+            <div class="e-zahlen muted">{nf(e.km, 1)} km · ↑ {nf(e.auf)} Hm · ↓ {nf(e.ab)} Hm · {zeit(e.stunden)}</div>
+            {(e.komoot || e.gpx) && (
+              <div class="e-links">
+                {e.komoot && <a href={e.komoot} rel="noopener" target="_blank">Komoot</a>}
+                {e.gpx && <a href={url(e.gpx)} download>GPX</a>}
+              </div>
+            )}
+          </li>
+        ))}
+      </ol>
+      <p class="muted klein">Zahlen aus den eigenen Komoot-Aufzeichnungen, gerundet. Die GPX-Dateien sind vereinfachte Spuren (etwa 70 Punkte je Etappe) zur Orientierung und nicht zur Navigation geeignet; die genaue Spur gibt es über den Komoot-Link. Bei Etappen, die an einem Übernachtungsplatz im Zelt enden, fehlen die Links bewusst.</p>
+    </section>
+  </div>
+</Basis>
+
+<script>
+  import L from 'leaflet';
+  import 'leaflet/dist/leaflet.css';
+  import { karte } from '../../config';
+
+  document.querySelectorAll<HTMLElement>('.steckbrief .map').forEach(async (el) => {
+    const map = L.map(el, { scrollWheelZoom: false });
+    L.tileLayer(`https://tile.thunderforest.com/${karte.stil}/{z}/{x}/{y}{r}.png?apikey=${karte.schluessel}`, {
+      maxZoom: 18,
+      attribution: 'Karten: © <a href="https://www.thunderforest.com">Thunderforest</a>, Daten: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende',
+    }).addTo(map);
+    L.control.scale({ imperial: false }).addTo(map);
+    map.setView([47.5, 11], 6);
+    const spuren: Record<string, [number, number][][]> = await (await fetch(el.dataset.spuren!)).json();
+    const teile = spuren[el.dataset.id!] || [];
+    const grenzen = L.latLngBounds([]);
+    teile.forEach((l) => L.polyline(l, { color: '#fff', weight: 8, opacity: .95, interactive: false }).addTo(map));
+    teile.forEach((l) => grenzen.extend(L.polyline(l, { color: karte.trackFarbe, weight: 4, opacity: 1, interactive: false }).addTo(map).getBounds()));
+    if (grenzen.isValid()) map.fitBounds(grenzen, { padding: [24, 24], maxZoom: 14 });
+  });
+</script>
+
+<style>
+  .steckbrief h1 { margin-bottom: .2rem; }
+  .steckbrief h2 { margin-top: 2rem; }
+  .hinweis { margin: 1.2rem 0; padding: .8rem 1rem; border-left: 3px solid var(--akzent, #d9480f); background: rgba(217, 72, 15, .06); border-radius: 0 8px 8px 0; }
+  .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; margin: 1rem 0; }
+  .facts div { border: 1px solid var(--border, rgba(120,120,110,.22)); border-radius: 10px; padding: .6rem .8rem; }
+  .facts b { display: block; font-size: 1.3rem; }
+  .facts span { font-size: .85rem; opacity: .75; }
+  @media (max-width: 520px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .punkte { padding-left: 1.2rem; }
+  .punkte li { margin: .3rem 0; }
+  .map { height: 55vh; min-height: 300px; border-radius: 12px; }
+  .etappen { list-style: none; padding: 0; margin: 0; counter-reset: e; }
+  .etappen li { padding: .7rem 0; border-bottom: 1px solid var(--border, rgba(120,120,110,.22)); counter-increment: e; }
+  .etappen li::before { content: counter(e) '. '; font-weight: 600; opacity: .6; }
+  .e-kopf { display: inline; }
+  .e-zahlen { font-size: .9rem; margin-top: .15rem; }
+  .e-links { display: flex; gap: .5rem; margin-top: .35rem; }
+  .e-links a { font-size: .85rem; padding: .15rem .65rem; border: 1px solid var(--border, rgba(120,120,110,.35)); border-radius: 999px; text-decoration: none; }
+  .klein { font-size: .85rem; margin-top: 1rem; }
+</style>

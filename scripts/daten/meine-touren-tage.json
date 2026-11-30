@@ -1,0 +1,1466 @@
+{
+"gr20": [
+{
+"l": "Calenzana → Ortu di u Piobbu",
+"d": "2024-09-09",
+"id": "1854178246",
+"km": 12.7,
+"up": 1390,
+"dn": 110,
+"h": 5.32,
+"s": "h"
+},
+{
+"l": "Ortu di u Piobbu → Carrozzu",
+"d": "2024-09-10",
+"id": "1854178856",
+"km": 10.5,
+"up": 625,
+"dn": 890,
+"h": 7.68,
+"s": "h"
+},
+{
+"l": "Carrozzu → Haut Asco",
+"d": "2024-09-11",
+"id": "1854179268",
+"km": 7.3,
+"up": 800,
+"dn": 600,
+"h": 5.47,
+"s": "h"
+},
+{
+"l": "Alternative: Bus nach Calacuccia, Aufstieg nach Tighjettu",
+"d": "2024-09-12",
+"id": "",
+"km": 9.9,
+"up": 640,
+"dn": 60,
+"h": 3.45,
+"s": "h"
+},
+{
+"l": "Tighjettu → Ciottulu di i Mori",
+"d": "2024-09-13",
+"id": "",
+"km": 13,
+"up": 670,
+"dn": 350,
+"h": 6.15,
+"s": "h"
+},
+{
+"l": "Ciottulu di i Mori → Manganu",
+"d": "2024-09-14",
+"id": "",
+"km": 28.2,
+"up": 680,
+"dn": 1090,
+"h": 9.3,
+"s": "h"
+},
+{
+"l": "Manganu → Petra Piana",
+"d": "2024-09-15",
+"id": "",
+"km": 12.3,
+"up": 810,
+"dn": 500,
+"h": 6.48,
+"s": "h"
+},
+{
+"l": "Petra Piana → Onda",
+"d": "2024-09-16",
+"id": "",
+"km": 9.4,
+"up": 320,
+"dn": 740,
+"h": 4.93,
+"s": "h"
+},
+{
+"l": "Onda → Vizzavona",
+"d": "2024-09-17",
+"id": "",
+"km": 23.8,
+"up": null,
+"dn": null,
+"h": 6.73,
+"s": "h"
+}
+],
+"allgaeu": [
+{
+"l": "Fellhorn → Fiderepasshütte (2.067 m)",
+"d": "2024-08-10",
+"id": "1777323295",
+"km": 5.3,
+"up": 585,
+"dn": 457,
+"h": 3.5,
+"s": "h"
+},
+{
+"l": "Fiderepasshütte → Mindelheimer Hütte über den Mindelheimer Klettersteig",
+"d": "2024-08-11",
+"id": "1780175828",
+"km": 6.8,
+"up": 588,
+"dn": 626,
+"h": 6.6,
+"s": "h"
+},
+{
+"l": "Mindelheimer Hütte → Rappenseehütte (2.091 m) durchs Rappenalptal",
+"d": "2024-08-12",
+"id": "1783028117",
+"km": 11.1,
+"up": 836,
+"dn": 760,
+"h": 5.1,
+"s": "h"
+},
+{
+"l": "Rappenseehütte → Heilbronner Weg bis Bockkarscharte → Waltenberger Haus (2.084 m)",
+"d": "2024-08-13",
+"id": "1785314618",
+"km": 8.8,
+"up": 930,
+"dn": 923,
+"h": 5.9,
+"s": "h"
+},
+{
+"l": "Waltenberger Haus → Abstieg ins Tal (Birgsau oder Spielmannsau)",
+"d": "2024-08-14",
+"id": "1787423753",
+"km": 7.3,
+"up": 18,
+"dn": 1120,
+"h": 3.1,
+"s": "h"
+}
+],
+"zugspitz": [
+{
+"l": "Hammersbach → Höllentalangerhütte (1.387 m)",
+"d": "2024-10-03",
+"id": "1895734293",
+"km": 9.1,
+"up": 674,
+"dn": 18,
+"h": 2.3,
+"s": "s"
+},
+{
+"l": "Umkehr: Abstieg von der Höllentalangerhütte nach Hammersbach",
+"d": "2024-10-04",
+"id": "1895346201",
+"km": 11.9,
+"up": 0,
+"dn": 0,
+"h": 3.1,
+"s": "s"
+}
+],
+"schl25": [
+{
+"l": "Spitzingsattel → Schönfeldhütte (ca. 1.400 m)",
+"d": "2025-01-30",
+"id": "2039940969",
+"km": 3.4,
+"up": 306,
+"dn": 14,
+"h": 3,
+"s": "s"
+},
+{
+"l": "Schneeschuhtour ab der Schönfeldhütte (1.675 m)",
+"d": "2025-01-31",
+"id": "2039941883",
+"km": 4.4,
+"up": 359,
+"dn": 356,
+"h": 3.7,
+"s": "s"
+},
+{
+"l": "Lange Schneeschuhtour ab der Hütte (1.787 m)",
+"d": "2025-02-01",
+"id": "2039943593",
+"km": 10.4,
+"up": 789,
+"dn": 787,
+"h": 8.5,
+"s": "s"
+},
+{
+"l": "Schneeschuhtour ab der Hütte (1.732 m)",
+"d": "2025-02-02",
+"id": "2039944778",
+"km": 4.4,
+"up": 361,
+"dn": 366,
+"h": 4.4,
+"s": "s"
+},
+{
+"l": "Abstieg zum Spitzingsattel",
+"d": "2025-02-02",
+"id": "2039945134",
+"km": 1.5,
+"up": 4,
+"dn": 299,
+"h": 0.8,
+"s": "s"
+}
+],
+"rhoen": [
+{
+"l": "Bad Hersfeld → Rhön, Raum Öchsenberg",
+"d": "2025-05-29",
+"id": "2284523067",
+"km": 53.7,
+"up": 1224,
+"dn": 969,
+"h": 4.4,
+"s": "r"
+},
+{
+"l": "Öchsenberg → Wasserkuppe- und Pferdskopf-Gegend",
+"d": "2025-05-30",
+"id": "2284524178",
+"km": 64.6,
+"up": 1568,
+"dn": 1112,
+"h": 11.2,
+"s": "r"
+},
+{
+"l": "Wasserkuppe-Gegend → Thulba/Hammelburg (Campingplatz)",
+"d": "2025-05-31",
+"id": "2287099540",
+"km": 86.6,
+"up": 1341,
+"dn": 1957,
+"h": 8.3,
+"s": "r"
+},
+{
+"l": "Hammelburg → Karlstadt am Main (Zug nach Frankfurt)",
+"d": "2025-06-01",
+"id": "2289621792",
+"km": 50.5,
+"up": 178,
+"dn": 258,
+"h": 2.7,
+"s": "r"
+},
+{
+"l": "Endstück bei Karlstadt (überfüllte Regionalbahn)",
+"d": "2025-06-01",
+"id": "2289897524",
+"km": 10.1,
+"up": 44,
+"dn": 35,
+"h": 0.5,
+"s": "r"
+}
+],
+"karwendel": [
+{
+"l": "Rißtal (Leckbach) → Tölzer Hütte (1.825 m)",
+"d": "2025-06-27",
+"id": "2361481183",
+"km": 5.8,
+"up": 926,
+"dn": 2,
+"h": 2.4,
+"s": "h"
+},
+{
+"l": "Tölzer Hütte → Grasbergkamm → Plumsjoch → Hagelhütten, Bus zum Alpengasthof Eng",
+"d": "2025-06-28",
+"id": "2363183008",
+"km": 20.3,
+"up": 1011,
+"dn": 1757,
+"h": 8.1,
+"s": "h"
+},
+{
+"l": "Eng → Falkenhütte (1.848 m) → Karwendelhaus (1.765 m)",
+"d": "2025-06-29",
+"id": "2372745001",
+"km": 17.2,
+"up": 1198,
+"dn": 635,
+"h": 6.9,
+"s": "h"
+},
+{
+"l": "Karwendelhaus → Schlauchkarsattel → Kastenalm → Hallerangerhaus (1.768 m)",
+"d": "2025-06-30",
+"id": "2372746452",
+"km": 17.4,
+"up": 1489,
+"dn": 1493,
+"h": 9.8,
+"s": "h"
+},
+{
+"l": "Hallerangerhaus → Lafatscher Joch → Pfeishütte (1.922 m)",
+"d": "2025-07-01",
+"id": "2372747184",
+"km": 9.1,
+"up": 747,
+"dn": 591,
+"h": 5,
+"s": "h"
+},
+{
+"l": "Pfeishütte → Goetheweg → Hafelekar, Nordkettenbahn nach Innsbruck",
+"d": "2025-07-02",
+"id": "2372748130",
+"km": 7.8,
+"up": 785,
+"dn": 449,
+"h": 4,
+"s": "h"
+}
+],
+"hersfeld": [
+{
+"l": "Bad Hersfeld → Vogelsberg (Zeltplatz im Wald, ca. 570 m)",
+"d": "2025-09-06",
+"id": "2559532967",
+"km": 129.5,
+"up": 1153,
+"dn": 782,
+"h": 8.7,
+"s": "r"
+},
+{
+"l": "Vogelsberg → Frankfurt",
+"d": "2025-09-07",
+"id": "2559533563",
+"km": 79.5,
+"up": 463,
+"dn": 919,
+"h": 5.4,
+"s": "r"
+}
+],
+"vogesen": [
+{
+"l": "Offenburg → Straßburg → Weinstraße (Molsheim, Barr) → Raum Lièpvre",
+"d": "2025-09-27",
+"id": "2602718413",
+"km": 101.4,
+"up": 635,
+"dn": 522,
+"h": 6.4,
+"s": "r"
+},
+{
+"l": "Lièpvre → Col du Bonhomme → Xonrupt-Longemer (Camping)",
+"d": "2025-09-28",
+"id": "2605598748",
+"km": 82.2,
+"up": 1662,
+"dn": 1198,
+"h": 8.3,
+"s": "r"
+},
+{
+"l": "Route des Crêtes mit Grand Ballon, Rundtour ohne Gepäck",
+"d": "2025-09-29",
+"id": "2607067093",
+"km": 88,
+"up": 1733,
+"dn": 1708,
+"h": 6.7,
+"s": "r"
+},
+{
+"l": "Xonrupt-Longemer → Remiremont → Raum Saint-Maurice-sur-Moselle (Regentag)",
+"d": "2025-09-30",
+"id": "2608763831",
+"km": 94.2,
+"up": 735,
+"dn": 1029,
+"h": 6.5,
+"s": "r"
+},
+{
+"l": "Südliche Vogesen → Thann → Neuf-Brisach",
+"d": "2025-10-01",
+"id": "2610537869",
+"km": 120.7,
+"up": 1123,
+"dn": 1312,
+"h": 8,
+"s": "r"
+},
+{
+"l": "Neuf-Brisach → Breisach → Freiburg",
+"d": "2025-10-02",
+"id": "2611698637",
+"km": 32.7,
+"up": 224,
+"dn": 140,
+"h": 1.6,
+"s": "r"
+}
+],
+"schl26": [
+{
+"l": "Neuhaus/Schliersee → Schönfeldhütte (ca. 1.400 m)",
+"d": "2026-01-31",
+"id": "2770576323",
+"km": 15.7,
+"up": 1314,
+"dn": 683,
+"h": 7.9,
+"s": "s"
+},
+{
+"l": "Schönfeldhütte → Abstieg nach Neuhaus/Schliersee",
+"d": "2026-02-01",
+"id": "2770577769",
+"km": 14.8,
+"up": 586,
+"dn": 1216,
+"h": 6.5,
+"s": "s"
+}
+],
+"innsbruck": [
+{
+"l": "Langlauf, Raum Seefeld in Tirol",
+"d": "2026-02-06",
+"id": "2775646153",
+"km": 11.8,
+"up": 71,
+"dn": 107,
+"h": 3.7,
+"s": "s"
+},
+{
+"l": "Langlauf, Raum Seefeld in Tirol",
+"d": "2026-02-07",
+"id": "2776890252",
+"km": 13.6,
+"up": 127,
+"dn": 186,
+"h": 4.4,
+"s": "s"
+},
+{
+"l": "Axams → Potsdamer Hütte (2.012 m)",
+"d": "2026-02-08",
+"id": "2779846942",
+"km": 9.9,
+"up": 921,
+"dn": 24,
+"h": 5.4,
+"s": "s"
+},
+{
+"l": "Roter Kogel (ca. 2.830 m) → Abstieg nach Axams",
+"d": "2026-02-09",
+"id": "2779847412",
+"km": 18.9,
+"up": 867,
+"dn": 1783,
+"h": 8.3,
+"s": "s"
+}
+],
+"odenwald": [
+{
+"l": "Neckargerach → Camp Sonnenberg (Elztal)",
+"d": "2026-05-23",
+"id": "2976755133",
+"km": 26.3,
+"up": 546,
+"dn": 413,
+"h": 7,
+"s": "h"
+},
+{
+"l": "Camp Sonnenberg → Camp Zapfenglück (Buchen)",
+"d": "2026-05-24",
+"id": "2982368472",
+"km": 25.6,
+"up": 398,
+"dn": 399,
+"h": 7.8,
+"s": "h"
+},
+{
+"l": "Camp Zapfenglück → Walldürn",
+"d": "2026-05-25",
+"id": "2984682163",
+"km": 16.5,
+"up": 348,
+"dn": 219,
+"h": 5.2,
+"s": "h"
+}
+],
+"spessart": [
+{
+"l": "Karlstadt am Main → Trekkingplatz Irtenberger Wald",
+"d": "2026-06-04",
+"id": "3012538981",
+"km": 65.1,
+"up": 853,
+"dn": 778,
+"h": 3.8,
+"s": "r"
+},
+{
+"l": "Irtenberger Wald → Spessart → Trekkingplatz Jagdpfad",
+"d": "2026-06-05",
+"id": "3015131089",
+"km": 134.8,
+"up": 1355,
+"dn": 1339,
+"h": 9.4,
+"s": "r"
+},
+{
+"l": "Jagdpfad → Spessart → Hanau",
+"d": "2026-06-06",
+"id": "3017976310",
+"km": 76.9,
+"up": 568,
+"dn": 810,
+"h": 8.1,
+"s": "r"
+}
+],
+"wildspitze": [
+{
+"l": "Mittelberg → Taschachhaus (2.434 m)",
+"d": "2026-07-15",
+"id": "3113126953",
+"km": 8.2,
+"up": 726,
+"dn": 28,
+"h": 2.5,
+"s": "s"
+},
+{
+"l": "Taschachhaus → Wildspitze (3.768 m) → Taschachhaus",
+"d": "2026-07-16",
+"id": "3115412512",
+"km": 18.8,
+"up": 1456,
+"dn": 1459,
+"h": 11,
+"s": "s"
+},
+{
+"l": "Gletscher- und Spaltenbergungsübung, kleine Tour ab dem Taschachhaus",
+"d": "2026-07-17",
+"id": "3118131526",
+"km": 8.9,
+"up": 698,
+"dn": 704,
+"h": 6.2,
+"s": "s"
+},
+{
+"l": "Zusätzliche kurze Wanderung (Aufnahme ohne Trackpunkte)",
+"d": "2026-07-17",
+"id": "3118226431",
+"km": 5.2,
+"up": 977,
+"dn": 36,
+"h": 0,
+"s": "s"
+},
+{
+"l": "Weitere kleine Tour ab dem Taschachhaus (kein Gipfel)",
+"d": "2026-07-18",
+"id": "3119771612",
+"km": 8.3,
+"up": 667,
+"dn": 665,
+"h": 5.4,
+"s": "s"
+},
+{
+"l": "Taschachhaus → Mittelberg (Abstieg)",
+"d": "2026-07-19",
+"id": "3123341898",
+"km": 8.2,
+"up": 31,
+"dn": 736,
+"h": 2,
+"s": "s"
+}
+],
+"alpencross": [
+{
+"l": "Start Allgäu → Ehrwald/Fernpass (Heiterwang, Pension Posthansel)",
+"d": "2026-08-01",
+"id": "3161285163",
+"km": 33.8,
+"up": 712,
+"dn": 525,
+"h": 3.73,
+"s": "r"
+},
+{
+"l": "→ Landeck (Klostergut Kronburg)",
+"d": "2026-08-02",
+"id": "3164153571",
+"km": 64.4,
+"up": 1266,
+"dn": 1331,
+"h": 6.28,
+"s": "r"
+},
+{
+"l": "Landeck → Bodenalpe",
+"d": "2026-08-03",
+"id": "3166969400",
+"km": 45.6,
+"up": 1516,
+"dn": 636,
+"h": 5.77,
+"s": "r"
+},
+{
+"l": "Bodenalpe → Münstertal/Tschierv (Al Rom)",
+"d": "2026-08-04",
+"id": "",
+"km": 64.5,
+"up": 1991,
+"dn": 2130,
+"h": 9.35,
+"s": "r"
+},
+{
+"l": "Münstertal → Grosio (La Baita)",
+"d": "2026-08-05",
+"id": "3173497292",
+"km": 73.4,
+"up": 1726,
+"dn": 1543,
+"h": 7.95,
+"s": "r"
+},
+{
+"l": "Grosio → Pezzo (Ristorante Da Giusy)",
+"d": "2026-08-06",
+"id": "3175135411",
+"km": 25.8,
+"up": 929,
+"dn": 1237,
+"h": 4.38,
+"s": "r"
+},
+{
+"l": "Pezzo → Madonna di Campiglio/Vallesinella",
+"d": "2026-08-07",
+"id": "",
+"km": 65.5,
+"up": 2026,
+"dn": 2090,
+"h": 8.87,
+"s": "r"
+},
+{
+"l": "Madonna di Campiglio → Riva del Garda (Gardasee)",
+"d": "2026-08-08",
+"id": "3181782049",
+"km": 64.2,
+"up": 1160,
+"dn": 2606,
+"h": 8.17,
+"s": "r"
+},
+{
+"l": "Rückfahrt Gardasee → Bahnhof Rovereto",
+"d": "2026-08-10",
+"id": "3187322933",
+"km": 22.2,
+"up": 271,
+"dn": 146,
+"h": 2.57,
+"s": "r"
+}
+],
+"dolomiten": [
+{
+"l": "Anreise → Plosehütte",
+"d": "2026-08-22",
+"id": "3221386379",
+"km": 2.7,
+"up": 370,
+"dn": 0,
+"h": 1.13,
+"s": "h"
+},
+{
+"l": "Plosehütte → Schlüterhütte (Rifugio Genova)",
+"d": "2026-08-23",
+"id": "3225180987",
+"km": 20.7,
+"up": 1029,
+"dn": 1141,
+"h": 8.18,
+"s": "h"
+},
+{
+"l": "Schlüterhütte → Puezhütte (Alternativroute)",
+"d": "2026-08-24",
+"id": "3227885842",
+"km": 14.7,
+"up": 866,
+"dn": 705,
+"h": 6.12,
+"s": "h"
+},
+{
+"l": "Puezhütte → Pisciadùhütte",
+"d": "2026-08-25",
+"id": "3229954653",
+"km": 18.1,
+"up": 936,
+"dn": 866,
+"h": 6.82,
+"s": "h"
+},
+{
+"l": "Pisciadùhütte → Rifugio Castiglioni Marmolada",
+"d": "2026-08-26",
+"id": "3232866268",
+"km": 18.5,
+"up": 945,
+"dn": 1444,
+"h": 9.28,
+"s": "h"
+},
+{
+"l": "Castiglioni Marmolada → Rifugio Contrin (Gletscherquerung)",
+"d": "2026-08-27",
+"id": "",
+"km": 13.3,
+"up": 870,
+"dn": 871,
+"h": 7.27,
+"s": "h"
+},
+{
+"l": "Contrin → Rifugio Passo delle Selle",
+"d": "2026-08-28",
+"id": "3237794101",
+"km": 15.7,
+"up": 1196,
+"dn": 647,
+"h": 8.7,
+"s": "h"
+}
+],
+"venediger": [
+{
+"l": "Eingehtour ab der Johannishütte (2.121 m)",
+"d": "2023-08-14",
+"id": "1261310271",
+"km": 5.7,
+"up": 530,
+"dn": 542,
+"h": 4.3,
+"s": "s"
+},
+{
+"l": "Gipfeltour westlich der Hütte (3.037 m, Türmljoch)",
+"d": "2023-08-15",
+"id": "1263652181",
+"km": 8.7,
+"up": 946,
+"dn": 941,
+"h": 6.7,
+"s": "s"
+},
+{
+"l": "Gipfeltour Richtung Weißspitze",
+"d": "2023-08-16",
+"id": "1263654116",
+"km": 10.7,
+"up": 786,
+"dn": 787,
+"h": 7.8,
+"s": "s"
+},
+{
+"l": "Großvenediger (3.657 m)",
+"d": "2023-08-17",
+"id": "1265500986",
+"km": 17.3,
+"up": 1602,
+"dn": 1574,
+"h": 9.8,
+"s": "s"
+},
+{
+"l": "Hinterer Sajatkopf (3.092 m)",
+"d": "2023-08-18",
+"id": "1267544212",
+"km": 9,
+"up": 1052,
+"dn": 1040,
+"h": 5.1,
+"s": "s"
+}
+],
+"innsbrucksommer": [
+{
+"l": "MTB: Innsbruck → Bodensteinalm",
+"d": "2023-08-20",
+"id": "1270068662",
+"km": 24,
+"up": 901,
+"dn": 902,
+"h": 3.7,
+"s": "r"
+},
+{
+"l": "Goetheweg: Hafelekar → Mandlspitze/Mühlkarscharte",
+"d": "2023-08-21",
+"id": "1272187076",
+"km": 13.8,
+"up": 919,
+"dn": 947,
+"h": 6.7,
+"s": "h"
+},
+{
+"l": "Igls → Lanser Alm (Patscherkofel-Gebiet)",
+"d": "2023-08-22",
+"id": "1273668561",
+"km": 10.5,
+"up": 717,
+"dn": 699,
+"h": 4.9,
+"s": "h"
+}
+],
+"alpspitze": [
+{
+"l": "Eibsee/Grainau → Höllentalangerhütte",
+"d": "2023-09-29",
+"id": "1329498166",
+"km": 10.7,
+"up": 574,
+"dn": 242,
+"h": 3.3,
+"s": "h"
+},
+{
+"l": "Höllentalangerhütte → Alpspitze (2.628 m) → Kreuzeck, Bahn ins Tal",
+"d": "2023-09-30",
+"id": "1330561024",
+"km": 14.8,
+"up": 1527,
+"dn": 1250,
+"h": 10.1,
+"s": "h"
+}
+],
+"slowenien": [
+{
+"l": "Kranjska Gora: Jasna-See",
+"d": "2023-05-19",
+"id": "1125517778",
+"km": 5.3,
+"up": 55,
+"dn": 49,
+"h": 1.8,
+"s": "h"
+},
+{
+"l": "Bled: Mala Osojnica",
+"d": "2023-05-20",
+"id": "1126947306",
+"km": 10.3,
+"up": 409,
+"dn": 371,
+"h": 4,
+"s": "h"
+},
+{
+"l": "Bled/Zasip: Blick auf Burg Bled",
+"d": "2023-05-20",
+"id": "1127408517",
+"km": 8.3,
+"up": 209,
+"dn": 180,
+"h": 2.6,
+"s": "h"
+},
+{
+"l": "Bohinj → Mostnica-Schlucht → Koča pri Slapu Mostnica",
+"d": "2023-05-21",
+"id": "1129433072",
+"km": 22.2,
+"up": 438,
+"dn": 418,
+"h": 6.8,
+"s": "h"
+},
+{
+"l": "Bohinj → Dom na Komni (1.520 m)",
+"d": "2023-05-22",
+"id": "1130847132",
+"km": 20.1,
+"up": 1191,
+"dn": 1164,
+"h": 9.1,
+"s": "h"
+},
+{
+"l": "Tolmin: Tolminschlucht, Pr Jakču",
+"d": "2023-05-26",
+"id": "1135646966",
+"km": 6.4,
+"up": 346,
+"dn": 352,
+"h": 3.6,
+"s": "h"
+},
+{
+"l": "Kobarid: Soča-Weg, Wasserfälle",
+"d": "2023-05-26",
+"id": "1136060753",
+"km": 5.3,
+"up": 150,
+"dn": 140,
+"h": 1.8,
+"s": "h"
+},
+{
+"l": "Soča-Tal bei Bovec: Runde ab Avtocamp Klin",
+"d": "2023-05-28",
+"id": "1140450786",
+"km": 7.6,
+"up": 166,
+"dn": 164,
+"h": 2.5,
+"s": "h"
+},
+{
+"l": "Soča-Tal: zweite Runde ab Avtocamp Klin",
+"d": "2023-05-28",
+"id": "1140451232",
+"km": 9.4,
+"up": 184,
+"dn": 183,
+"h": 4,
+"s": "h"
+}
+],
+"italien2023": [
+{
+"l": "Monterosso al Mare → Manarola (Cinque Terre)",
+"d": "2023-10-08",
+"id": "1342396174",
+"km": 20.1,
+"up": 1011,
+"dn": 1001,
+"h": 10.1,
+"s": "h"
+},
+{
+"l": "Castelnuovo di Garfagnana: Fortezza di Mont Alfonso",
+"d": "2023-10-10",
+"id": "1343911814",
+"km": 10.7,
+"up": 328,
+"dn": 269,
+"h": 3.6,
+"s": "h"
+},
+{
+"l": "Val d Orcia: Wanderung bei Montefollonico und Montepulciano",
+"d": "2023-10-13",
+"id": "1347533652",
+"km": 18.2,
+"up": 509,
+"dn": 515,
+"h": 5.9,
+"s": "h"
+},
+{
+"l": "Rennrad: Sant Albino → Torrenieri",
+"d": "2023-10-14",
+"id": "1348474450",
+"km": 36.5,
+"up": 848,
+"dn": 1089,
+"h": 5.3,
+"s": "r"
+},
+{
+"l": "Wanderung bei Torrenieri",
+"d": "2023-10-14",
+"id": "1348760960",
+"km": 5.7,
+"up": 110,
+"dn": 110,
+"h": 1.8,
+"s": "h"
+},
+{
+"l": "Rennrad: Torrenieri → Sant Albino",
+"d": "2023-10-15",
+"id": "1349870303",
+"km": 32.9,
+"up": 1008,
+"dn": 756,
+"h": 6.9,
+"s": "r"
+}
+],
+"suedtirol": [
+{
+"l": "Völs am Schlern: Blick auf den Schlern",
+"d": "2025-04-27",
+"id": "2194192270",
+"km": 3.5,
+"up": 137,
+"dn": 129,
+"h": 0.9,
+"s": "h"
+},
+{
+"l": "Bozen: Rentsch, Weingut Padscheiderhof",
+"d": "2025-04-27",
+"id": "2195496504",
+"km": 10.8,
+"up": 577,
+"dn": 588,
+"h": 3.7,
+"s": "h"
+},
+{
+"l": "Monte Baldo: Navene → ca. 1.900 m (Gardasee-Blick)",
+"d": "2025-04-29",
+"id": "2200381398",
+"km": 9.8,
+"up": 565,
+"dn": 565,
+"h": 4.7,
+"s": "h"
+},
+{
+"l": "Pregasina, Sentiero attrezzato delle Laste (Gardasee)",
+"d": "2025-04-30",
+"id": "2203210091",
+"km": 10.6,
+"up": 302,
+"dn": 303,
+"h": 2.8,
+"s": "h"
+}
+],
+"galtuer": [
+{
+"l": "Galtür → Berglisee (2.082 m)",
+"d": "2025-04-20",
+"id": "2175894933",
+"km": 15.4,
+"up": 925,
+"dn": 854,
+"h": 5.4,
+"s": "h"
+},
+{
+"l": "Galtür → Jamtal (2.329 m, Jamtalgletscher)",
+"d": "2025-04-21",
+"id": "2179325473",
+"km": 9.6,
+"up": 804,
+"dn": 801,
+"h": 4.4,
+"s": "h"
+}
+],
+"portugal": [
+{
+"l": "Folgosinho (Serra da Estrela): Kopf des Pharao",
+"d": "2024-05-28",
+"id": "1613402446",
+"km": 13.4,
+"up": 560,
+"dn": 565,
+"h": 4.7,
+"s": "h"
+},
+{
+"l": "Poiares/Estrada (Raum Vila Real, Douro)",
+"d": "2024-05-30",
+"id": "1617145684",
+"km": 2.5,
+"up": 44,
+"dn": 46,
+"h": 0.8,
+"s": "h"
+},
+{
+"l": "Nariz do Mundo (Raum Terras de Bouro)",
+"d": "2024-06-01",
+"id": "1621137463",
+"km": 7.9,
+"up": 366,
+"dn": 383,
+"h": 2.7,
+"s": "h"
+},
+{
+"l": "Gerês: Poço Azul, Wasserfall, Gipfelaussicht",
+"d": "2024-06-02",
+"id": "1623510870",
+"km": 15.7,
+"up": 695,
+"dn": 697,
+"h": 6,
+"s": "h"
+},
+{
+"l": "Entre Ambos-os-Rios: Badestelle",
+"d": "2024-06-03",
+"id": "1629174145",
+"km": 5.6,
+"up": 271,
+"dn": 320,
+"h": 2,
+"s": "h"
+},
+{
+"l": "Carreço (Viana do Castelo): Montedor-Kliff, Atlantik",
+"d": "2024-06-04",
+"id": "1629174289",
+"km": 7.5,
+"up": 166,
+"dn": 161,
+"h": 3,
+"s": "h"
+},
+{
+"l": "Porto: Stadtwanderung",
+"d": "2024-06-06",
+"id": "1631469412",
+"km": 17.1,
+"up": 304,
+"dn": 371,
+"h": 9.6,
+"s": "h"
+},
+{
+"l": "Fragas de São Simão (Leiria)",
+"d": "2024-06-08",
+"id": "1638749667",
+"km": 7.4,
+"up": 376,
+"dn": 374,
+"h": 3,
+"s": "h"
+}
+],
+"norwegen": [
+{
+"l": "Dänemark: Almind Sø bei Silkeborg",
+"d": "2025-07-20",
+"id": "2421583314",
+"km": 5.7,
+"up": 120,
+"dn": 116,
+"h": 2.1,
+"s": "h"
+},
+{
+"l": "Gjendehalsen/Beitostølen (Jotunheimen)",
+"d": "2025-07-23",
+"id": "2430265294",
+"km": 3,
+"up": 128,
+"dn": 130,
+"h": 1.2,
+"s": "h"
+},
+{
+"l": "Besseggen-Grat (Gjendesheim, Veslfjellet)",
+"d": "2025-07-24",
+"id": "2433106448",
+"km": 28.8,
+"up": 1564,
+"dn": 1561,
+"h": 11.5,
+"s": "h"
+},
+{
+"l": "Bessvatnet-Gebiet",
+"d": "2025-07-25",
+"id": "2434842096",
+"km": 12,
+"up": 598,
+"dn": 605,
+"h": 4.3,
+"s": "h"
+},
+{
+"l": "Gjendesheim (DNT-Hütte)",
+"d": "2025-07-25",
+"id": "2435346197",
+"km": 3,
+"up": 142,
+"dn": 142,
+"h": 1.2,
+"s": "h"
+},
+{
+"l": "Geiranger: Aussicht, Kaiser-Wilhelm-Blick",
+"d": "2025-07-26",
+"id": "2438715184",
+"km": 3.3,
+"up": 197,
+"dn": 199,
+"h": 1.6,
+"s": "h"
+},
+{
+"l": "Geirangerfjord: Sieben Schwestern",
+"d": "2025-07-27",
+"id": "2440962071",
+"km": 9.9,
+"up": 741,
+"dn": 639,
+"h": 4.4,
+"s": "h"
+},
+{
+"l": "Geiranger: Storsæterfossen",
+"d": "2025-07-27",
+"id": "2441905627",
+"km": 7.6,
+"up": 529,
+"dn": 524,
+"h": 2.6,
+"s": "h"
+},
+{
+"l": "Kjenndalsbreen (Gletscher, Stryn)",
+"d": "2025-07-28",
+"id": "2444630984",
+"km": 1.1,
+"up": 20,
+"dn": 18,
+"h": 0.3,
+"s": "h"
+},
+{
+"l": "Spaziergang bei Yri (Stryn, Oldedalen)",
+"d": "2025-07-28",
+"id": "2444631316",
+"km": 3.3,
+"up": 1,
+"dn": 1,
+"h": 0.8,
+"s": "h"
+},
+{
+"l": "Briksdalsbreen (Gletscher)",
+"d": "2025-07-29",
+"id": "2445744198",
+"km": 5.8,
+"up": 227,
+"dn": 208,
+"h": 1.7,
+"s": "h"
+},
+{
+"l": "Sognefjellshytta (Gletscher-Panorama)",
+"d": "2025-07-30",
+"id": "2450889082",
+"km": 3.4,
+"up": 72,
+"dn": 71,
+"h": 0.8,
+"s": "h"
+},
+{
+"l": "Molden: Lustrafjord und Sognefjord",
+"d": "2025-07-31",
+"id": "2451333024",
+"km": 5.4,
+"up": 370,
+"dn": 366,
+"h": 1.5,
+"s": "h"
+},
+{
+"l": "Aurlandsdalen: Østerbø → Berekvam",
+"d": "2025-08-01",
+"id": "2456467193",
+"km": 10.1,
+"up": 242,
+"dn": 368,
+"h": 5.1,
+"s": "h"
+},
+{
+"l": "Aurlandsdalen: Berekvam → Heimrebø (27 km)",
+"d": "2025-08-02",
+"id": "2456467954",
+"km": 27,
+"up": 979,
+"dn": 878,
+"h": 5.2,
+"s": "h"
+},
+{
+"l": "Bitihorn-Gebiet (Valdres)",
+"d": "2025-08-04",
+"id": "2462191347",
+"km": 4,
+"up": 175,
+"dn": 167,
+"h": 1.5,
+"s": "h"
+},
+{
+"l": "Lifjell: Øysteinnatten (ca. 1.157 m)",
+"d": "2025-08-06",
+"id": "2469019188",
+"km": 11.3,
+"up": 812,
+"dn": 563,
+"h": 4.9,
+"s": "h"
+},
+{
+"l": "Lifjell: Skåråfjellholmen-See",
+"d": "2025-08-07",
+"id": "2470434960",
+"km": 2.7,
+"up": 14,
+"dn": 269,
+"h": 0.9,
+"s": "h"
+},
+{
+"l": "Gygrestolen-Naturreservat (Telemark)",
+"d": "2025-08-07",
+"id": "2471094342",
+"km": 7,
+"up": 444,
+"dn": 442,
+"h": 2.6,
+"s": "h"
+}
+],
+"chiemgau": [
+{
+"l": "Kraimoos (Samerberg) → Mietenkam",
+"d": "2024-05-09",
+"id": "1566863173",
+"km": 28.2,
+"up": 1347,
+"dn": 1065,
+"h": 5.5,
+"s": "r"
+},
+{
+"l": "Mietenkam → Bergen",
+"d": "2024-05-10",
+"id": "1570260927",
+"km": 64.4,
+"up": 1685,
+"dn": 1571,
+"h": 9.4,
+"s": "r"
+},
+{
+"l": "Bergen → Aschau im Chiemgau",
+"d": "2024-05-11",
+"id": "1572986895",
+"km": 45.9,
+"up": 967,
+"dn": 1089,
+"h": 6.7,
+"s": "r"
+}
+],
+"main": [
+{
+"l": "Schweinfurt → Astheim (Volkach) → Kitzingen",
+"d": "2024-07-13",
+"id": "1705276986",
+"km": 60.1,
+"up": 206,
+"dn": 214,
+"h": 4.1,
+"s": "r"
+},
+{
+"l": "Kitzingen → Würzburg",
+"d": "2024-07-14",
+"id": "1708739049",
+"km": 37.1,
+"up": 95,
+"dn": 103,
+"h": 4.7,
+"s": "r"
+}
+],
+"freiburg": [
+{
+"l": "Hinterzarten → Freiburg",
+"d": "2026-05-14",
+"id": "2954425507",
+"km": 37,
+"up": 917,
+"dn": 1363,
+"h": 6.5,
+"s": "r"
+},
+{
+"l": "Freiburg, Schwarzwald-Runde (bis ca. 1.245 m)",
+"d": "2026-05-15",
+"id": "2956451540",
+"km": 52.6,
+"up": 1560,
+"dn": 1325,
+"h": 7.6,
+"s": "r"
+},
+{
+"l": "Schauinsland-Gebiet → Freiburg (Abfahrt)",
+"d": "2026-05-16",
+"id": "2958808422",
+"km": 28.5,
+"up": 827,
+"dn": 1748,
+"h": 5.8,
+"s": "r"
+},
+{
+"l": "Freiburg, Runde (bis 640 m)",
+"d": "2026-05-17",
+"id": "2961273466",
+"km": 25.2,
+"up": 856,
+"dn": 858,
+"h": 4.3,
+"s": "r"
+}
+]
+}

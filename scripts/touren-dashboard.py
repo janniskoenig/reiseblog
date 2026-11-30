@@ -77,6 +77,8 @@ for t in meta['T']:
         'hm': t['up'],
         'bericht': BERICHTE.get(tid, {}).get('link'),
         'entwurf': BERICHTE.get(tid, {}).get('entwurf', False),
+        # Kurzsteckbrief (scripts/touren-steckbriefe.py) für Touren ohne eigenen Bericht
+        'steckbrief': None if tid in BERICHTE else f'/touren/{tid}/',
     })
 
 touren.sort(key=lambda t: t['start'])
