@@ -148,9 +148,7 @@ table.factstable td, table.factstable th { border: 1px solid var(--border); padd
 .tagstory .story-section.pic { min-height: 55vh; }
 .tagstory .story-section:last-child { padding-bottom: 8vh; }
 .bildreihe { display: flex; flex-wrap: wrap; gap: .4rem; padding: .4rem; background: #000; }
-.bildreihe img { display: block; height: auto; min-width: 0; cursor: zoom-in; object-fit: cover;
-  flex-grow: var(--ar); flex-basis: calc(var(--ar) * 9rem); aspect-ratio: var(--ar); }
-@media (min-width: 800px) { .bildreihe img { flex-basis: calc(var(--ar) * 15rem); } }
+.bildreihe img { display: block; height: auto; min-width: 0; cursor: zoom-in; object-fit: cover; aspect-ratio: var(--ar); }
 .uebergang { background: #000; }
 .uebergang img { display: block; width: 100%; max-height: 90vh; object-fit: cover; cursor: zoom-in; }
 .pano { background: #000; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
@@ -159,6 +157,48 @@ table.factstable td, table.factstable th { border: 1px solid var(--border); padd
 @media (max-width: 799px) {
   .pano img { width: auto; height: 62vh; max-width: none; }
   .pano .wisch { display: block; position: sticky; left: 0; color: #ddd; font-size: .78rem; padding: .4rem 1rem .6rem; }
+}
+/* Bildunterschriften */
+.bu-unter { margin: .45rem 0 0; font-size: .82rem; line-height: 1.45; color: var(--muted); text-align: left; }
+figure.foto { margin: 0; }
+.hero figure.foto { margin-bottom: 1.5rem; }
+.hero figure.foto .hero-img { margin-bottom: 0; }
+.plain figure.foto { margin: 1rem 0; }
+.plain figure.foto .inline-img { margin: 0; }
+.gallery-grid figure.foto .bu-unter { font-size: .76rem; margin-top: .3rem; }
+.bildreihe figure { position: relative; margin: 0; min-width: 0;
+  flex-grow: var(--ar); flex-basis: calc(var(--ar) * 9rem); }
+@media (min-width: 800px) { .bildreihe figure { flex-basis: calc(var(--ar) * 15rem); } }
+.bildreihe figure img { width: 100%; }
+.bu-drauf { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem .8rem .55rem; color: #fff;
+  font-size: .78rem; line-height: 1.4; background: linear-gradient(transparent, rgba(0,0,0,.6));
+  text-shadow: 0 1px 3px rgba(0,0,0,.6); pointer-events: none; }
+.uebergang { position: relative; }
+.pano figcaption { color: #ddd; font-size: .78rem; padding: .45rem 1rem .6rem; }
+.lightbox-overlay { flex-direction: column; gap: .6rem; }
+.lightbox-full { max-height: calc(100% - 3rem); }
+.lightbox-bu { color: #ddd; font-size: .85rem; text-align: center; max-width: 40rem; }
+/* Hochformat (Wunsch Jannis 28.11.2026): am Handy nicht im Sticky-Streifen, sondern als Vollbild –
+   mit Text darüber oder (ohne Text) als Atempause. Am Desktop bleibt es in der linken Spalte. */
+.vollbild, .vollbild-luft { display: none; }
+@media (max-width: 799px) {
+  .tagstory .story-img.hoch { display: none; }
+  /* Bild läuft einmal allein herein, bleibt dann stehen (sticky) und nur der Textkasten scrollt darüber.
+     Der Text beginnt erst unterhalb des Bildes, damit Bild und Kasten nie zusammen hochfahren.
+     Bewusst nur position: sticky (kein fixed/clip-path, kein background-attachment) – läuft so auch in iOS Safari. */
+  .tagstory .story-section.hochbild { position: relative; z-index: 4; padding: 0; background: #000; min-height: 0; }
+  .hochbild .vollbild { display: block; position: -webkit-sticky; position: sticky; top: 0; height: 100vh; height: 100svh; margin: 0; }
+  .hochbild .vollbild img { display: block; width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
+  .hochbild .vollbild .bu-drauf { padding-bottom: max(.8rem, env(safe-area-inset-bottom, 0px)); }
+  .story-section.pic.hochbild .vollbild-luft { height: 35vh; height: 35svh; }
+  .hochbild .vollbild-text { position: relative; margin: 0 1rem; padding: 1.1rem 1.25rem 1.2rem;
+    background: rgba(18,17,15,.78); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+    border-radius: 12px; color: #f3f1ec; }
+  .hochbild .vollbild-luft { display: block; height: 55vh; height: 55svh; }
+  .hochbild .vollbild-text h3 { color: #f2b47a; }
+  .hochbild .vollbild-text p { color: #f3f1ec; }
+  .hochbild .vollbild-text blockquote { color: #d8d4cc; }
+  .hochbild .vollbild-text > :last-child { margin-bottom: 0; }
 }
 .leaflet-popup-content .huette-img { display: block; width: 100%; height: 110px; object-fit: cover; border-radius: 6px; margin-bottom: .4rem; }
 .mk-haus svg,.mk-einkehr svg{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}
