@@ -324,6 +324,21 @@ def texte_einarbeiten(s):
     s = s.replace(TEXTE['titel_alt'], TEXTE['titel_neu'])
     return einmal(s, TEXTE['packliste_alt'], TEXTE['packliste_neu'])
 
+# Komoot-Touren je Tag (IDs aus dem Artifact „Meine Touren“; Tag 6 dort ohne ID, Tag 8 nicht aufgezeichnet). Wunsch Jannis 30.11.2026
+KOMOOT = {1: '3221386379', 2: '3225180987', 3: '3227885842', 4: '3229954653', 5: '3232866268', 7: '3237794101'}
+
+def komoot_spalte(f):
+    """Ergänzt in „Der Weg, Tag für Tag“ eine Spalte mit Links zu den Komoot-Touren."""
+    if '<th>Komoot</th>' in f:
+        return f
+    f = einmal(f, '<th>Gehzeit</th></tr></thead>', '<th>Gehzeit</th><th>Komoot</th></tr></thead>')
+    for tag in range(1, 9):
+        m = re.search(r'(<tr><td>%d</td><td>\d\d\.08\.</td>.*?)</tr>' % tag, f)
+        zelle = (f'<td><a href="https://www.komoot.com/tour/{KOMOOT[tag]}" target="_blank" rel="noopener">Tour ↗</a></td>'
+                 if tag in KOMOOT else '<td>–</td>')
+        f = f[:m.start()] + m.group(1) + zelle + '</tr>' + f[m.end():]
+    return f
+
 def main():
     s = SEITE.read_text(encoding='utf-8')
     s = texte_einarbeiten(s)
@@ -543,6 +558,7 @@ def main():
         f = einmal(f, '<td>8:42 h</td></tr>\n', '<td>8:42 h</td></tr>\n<tr><td>8</td><td>29.08.</td><td>Rifugio Passo delle Selle → Bushaltestelle Passo San Pellegrino (Abstieg)</td><td>ca. 3,8 km**</td><td>ca. −610</td><td>–</td></tr>\n')
         f = einmal(f, 'aus dem Track abgeleitet.</small></p>', 'aus dem Track abgeleitet.<br>** Abstieg nicht aufgezeichnet; Distanz und Höhenmeter aus der Wanderkarte abgeleitet, daher ohne Gehzeit.</small></p>')
         fakten.write_text(f, encoding='utf-8')
+    fakten.write_text(komoot_spalte(fakten.read_text(encoding='utf-8')), encoding='utf-8')
     print('✓ Zeitraum 22.–29. August:', fakten.relative_to(ROOT))
 
 if __name__ == '__main__':
