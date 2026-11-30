@@ -6,3 +6,4 @@ dist/
 # Originalfotos (groß, mit GPS-Daten) nicht hochladen:
 bilder-original/*
 !bilder-original/LIESMICH.md
+__pycache__/
