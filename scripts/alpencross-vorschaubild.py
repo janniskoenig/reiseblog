@@ -1,5 +1,5 @@
 """Vorschaubild für die Startseiten-Karte: Foto (3:2) mit Verlauf und überlagertem Track der 8 Etappen.
-Aufruf: python3 scripts/alpencross-vorschaubild.py img-4292 public/bilder/mtb-alpencross/vorschau-karte.jpg links"""
+Aufruf: python3 scripts/alpencross-vorschaubild.py img-4432 public/bilder/mtb-alpencross/vorschau-karte.jpg rechts"""
 import json, math, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from pathlib import Path
@@ -37,10 +37,11 @@ F=lambda s,n:ImageFont.truetype(f'/usr/share/fonts/opentype/inter/Inter-{s}.otf'
 for p,txt,anc in [(tr[0][0],'Füssen','ls'),(tr[-1][-1],'Gardasee','lt')]:
     x,y=P(p); r=8*S
     d.ellipse([x-r,y-r,x+r,y+r],fill=(217,72,15),outline=(255,255,255),width=3*S)
-    dx=14*S
-    yy=y-10*S if anc=='ls' else y+10*S
+    dx=14*S if seite=='links' else -14*S
+    if seite=='rechts': anc='rs' if anc=='ls' else 'rt'
+    yy=y-10*S if anc[1]=='s' else y+10*S
     d.text((x+dx,yy),txt,font=F('SemiBold',26),fill=(255,255,255),anchor=anc,stroke_width=3*S//2,stroke_fill=(0,0,0,))
 # Kennzahl unten
 xg,yg=P(tr[-1][-1])
-d.text((xg+14*S,yg+46*S),'8 Etappen · 437 km · 11.300 Hm',font=F('Medium',19),fill=(235,235,235),anchor='lt',stroke_width=3*S//2,stroke_fill=(0,0,0))
+d.text((xg+(14*S if seite=='links' else -14*S),yg+46*S),'8 Etappen · 437 km · 11.300 Hm',font=F('Medium',19),fill=(235,235,235),anchor='lt' if seite=='links' else 'rt',stroke_width=3*S//2,stroke_fill=(0,0,0))
 im.resize((W,H),Image.LANCZOS).save(out,quality=86,optimize=True,progressive=True)
