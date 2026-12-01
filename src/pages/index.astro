@@ -12,7 +12,7 @@ const arten = daten.arten as Record<string, string>;
 // Kurztexte für Touren, deren Seite nicht aus einem Bericht-Steckbrief (.mdx) kommt
 const EXTRA: Record<string, { titel: string; text: string; bild?: string; planung?: string }> = {
   madagaskar: { titel: reisen[0].name, text: reisen[0].text, bild: reisen[0].bild, planung: reisen[0].planung },
-  alpencross: { titel: 'MTB-Alpencross', text: 'In acht Etappen mit dem Mountainbike von Füssen über Landeck, das Münstertal und Madonna di Campiglio bis an den Gardasee.' },
+  alpencross: { titel: 'MTB-Alpencross', text: 'In acht Etappen mit dem Mountainbike von Füssen über Landeck, das Münstertal und Madonna di Campiglio bis an den Gardasee.', bild: '/bilder/mtb-alpencross/vorschau-karte.jpg' },
 };
 
 const artikel = daten.touren.filter((t) => t.bericht && (zeigeEntwuerfe || !t.entwurf)).map((t) => {
