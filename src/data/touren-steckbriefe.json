@@ -1,0 +1,1647 @@
+{
+ "venediger": {
+  "stichpunkte": [
+   "Stützpunkt: Johannishütte (2.121 m) in den Hohen Tauern",
+   "Gipfel: Großvenediger (3.657 m) und Hinterer Sajatkopf (3.092 m)",
+   "Weitere Gipfeltouren rund um die Hütte, u. a. Richtung Weißspitze und Türmljoch",
+   "Geführte Tour mit dem DAV Summit Club, Gletscherausrüstung wurde gestellt",
+   "Anreise mit dem Zug",
+   "Gipfeltag Großvenediger: Start gegen 4:30 Uhr, über den Obersulzbachkees mit Leiter über eine Spalte",
+   "Essen auf der Johannishütte: 3-Gänge-Menü, sehr gut"
+  ],
+  "etappen": [
+   {
+    "datum": "2023-08-14",
+    "name": "Eingehtour ab der Johannishütte (2.121 m)",
+    "art": "Schnee",
+    "km": 5.7,
+    "auf": 530,
+    "ab": 542,
+    "stunden": 4.3,
+    "komoot": "https://www.komoot.com/tour/1261310271",
+    "gpx": null
+   },
+   {
+    "datum": "2023-08-15",
+    "name": "Gipfeltour westlich der Hütte (3.037 m, Türmljoch)",
+    "art": "Schnee",
+    "km": 8.7,
+    "auf": 946,
+    "ab": 941,
+    "stunden": 6.7,
+    "komoot": "https://www.komoot.com/tour/1263652181",
+    "gpx": null
+   },
+   {
+    "datum": "2023-08-16",
+    "name": "Gipfeltour Richtung Weißspitze",
+    "art": "Schnee",
+    "km": 10.7,
+    "auf": 786,
+    "ab": 787,
+    "stunden": 7.8,
+    "komoot": "https://www.komoot.com/tour/1263654116",
+    "gpx": null
+   },
+   {
+    "datum": "2023-08-17",
+    "name": "Großvenediger (3.657 m)",
+    "art": "Schnee",
+    "km": 17.3,
+    "auf": 1602,
+    "ab": 1574,
+    "stunden": 9.8,
+    "komoot": "https://www.komoot.com/tour/1265500986",
+    "gpx": null
+   },
+   {
+    "datum": "2023-08-18",
+    "name": "Hinterer Sajatkopf (3.092 m)",
+    "art": "Schnee",
+    "km": 9,
+    "auf": 1052,
+    "ab": 1040,
+    "stunden": 5.1,
+    "komoot": "https://www.komoot.com/tour/1267544212",
+    "gpx": null
+   }
+  ]
+ },
+ "innsbrucksommer": {
+  "stichpunkte": [
+   "Anschluss an die Großvenediger-Hochtour",
+   "MTB-Tour von Innsbruck zur Bodensteinalm",
+   "Goetheweg vom Hafelekar Richtung Mandlspitze",
+   "Wanderung von Igls zur Lanser Alm (Patscherkofel-Gebiet)"
+  ],
+  "etappen": [
+   {
+    "datum": "2023-08-20",
+    "name": "MTB: Innsbruck → Bodensteinalm",
+    "art": "Rad",
+    "km": 24,
+    "auf": 901,
+    "ab": 902,
+    "stunden": 3.7,
+    "komoot": "https://www.komoot.com/tour/1270068662",
+    "gpx": null
+   },
+   {
+    "datum": "2023-08-21",
+    "name": "Goetheweg: Hafelekar → Mandlspitze/Mühlkarscharte",
+    "art": "Wandern",
+    "km": 13.8,
+    "auf": 919,
+    "ab": 947,
+    "stunden": 6.7,
+    "komoot": "https://www.komoot.com/tour/1272187076",
+    "gpx": null
+   },
+   {
+    "datum": "2023-08-22",
+    "name": "Igls → Lanser Alm (Patscherkofel-Gebiet)",
+    "art": "Wandern",
+    "km": 10.5,
+    "auf": 717,
+    "ab": 699,
+    "stunden": 4.9,
+    "komoot": "https://www.komoot.com/tour/1273668561",
+    "gpx": null
+   }
+  ]
+ },
+ "alpspitze": {
+  "stichpunkte": [
+   "Zustieg vom Eibsee/Grainau zur Höllentalangerhütte",
+   "Alpspitze (2.628 m) über Alpspitzgrat und Klettersteig",
+   "Abstieg zum Kreuzeck und wegen Magenproblemen mit der Kreuzeckbahn ins Tal",
+   "Anreise mit dem Zug, eine Nacht auf der Höllentalangerhütte"
+  ],
+  "etappen": [
+   {
+    "datum": "2023-09-29",
+    "name": "Eibsee/Grainau → Höllentalangerhütte",
+    "art": "Wandern",
+    "km": 10.7,
+    "auf": 574,
+    "ab": 242,
+    "stunden": 3.3,
+    "komoot": "https://www.komoot.com/tour/1329498166",
+    "gpx": null
+   },
+   {
+    "datum": "2023-09-30",
+    "name": "Höllentalangerhütte → Alpspitze (2.628 m) → Kreuzeck, Bahn ins Tal",
+    "art": "Wandern",
+    "km": 14.8,
+    "auf": 1527,
+    "ab": 1250,
+    "stunden": 10.1,
+    "komoot": "https://www.komoot.com/tour/1330561024",
+    "gpx": null
+   }
+  ]
+ },
+ "slowenien": {
+  "stichpunkte": [
+   "Orte: Kranjska Gora, Bled, Bohinj, Soča-Tal (Tolmin, Kobarid, Bovec)",
+   "Wanderung von Bohinj zum Dom na Komni (1.520 m)",
+   "Mostnica-Schlucht und Tolminschlucht",
+   "Übernachtung auf Campingplätzen in Bohinj und an der Soča",
+   "Unterwegs mit einem geliehenen VW T4",
+   "Größter Tag: Dom na Komni mit knapp 1.200 Hm"
+  ],
+  "etappen": [
+   {
+    "datum": "2023-05-19",
+    "name": "Kranjska Gora: Jasna-See",
+    "art": "Wandern",
+    "km": 5.3,
+    "auf": 55,
+    "ab": 49,
+    "stunden": 1.8,
+    "komoot": "https://www.komoot.com/tour/1125517778",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-20",
+    "name": "Bled: Mala Osojnica",
+    "art": "Wandern",
+    "km": 10.3,
+    "auf": 409,
+    "ab": 371,
+    "stunden": 4,
+    "komoot": "https://www.komoot.com/tour/1126947306",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-20",
+    "name": "Bled/Zasip: Blick auf Burg Bled",
+    "art": "Wandern",
+    "km": 8.3,
+    "auf": 209,
+    "ab": 180,
+    "stunden": 2.6,
+    "komoot": "https://www.komoot.com/tour/1127408517",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-21",
+    "name": "Bohinj → Mostnica-Schlucht → Koča pri Slapu Mostnica",
+    "art": "Wandern",
+    "km": 22.2,
+    "auf": 438,
+    "ab": 418,
+    "stunden": 6.8,
+    "komoot": "https://www.komoot.com/tour/1129433072",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-22",
+    "name": "Bohinj → Dom na Komni (1.520 m)",
+    "art": "Wandern",
+    "km": 20.1,
+    "auf": 1191,
+    "ab": 1164,
+    "stunden": 9.1,
+    "komoot": "https://www.komoot.com/tour/1130847132",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-26",
+    "name": "Tolmin: Tolminschlucht, Pr Jakču",
+    "art": "Wandern",
+    "km": 6.4,
+    "auf": 346,
+    "ab": 352,
+    "stunden": 3.6,
+    "komoot": "https://www.komoot.com/tour/1135646966",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-26",
+    "name": "Kobarid: Soča-Weg, Wasserfälle",
+    "art": "Wandern",
+    "km": 5.3,
+    "auf": 150,
+    "ab": 140,
+    "stunden": 1.8,
+    "komoot": "https://www.komoot.com/tour/1136060753",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-28",
+    "name": "Soča-Tal bei Bovec: Runde ab Avtocamp Klin",
+    "art": "Wandern",
+    "km": 7.6,
+    "auf": 166,
+    "ab": 164,
+    "stunden": 2.5,
+    "komoot": "https://www.komoot.com/tour/1140450786",
+    "gpx": null
+   },
+   {
+    "datum": "2023-05-28",
+    "name": "Soča-Tal: zweite Runde ab Avtocamp Klin",
+    "art": "Wandern",
+    "km": 9.4,
+    "auf": 184,
+    "ab": 183,
+    "stunden": 4,
+    "komoot": "https://www.komoot.com/tour/1140451232",
+    "gpx": null
+   }
+  ]
+ },
+ "norwegen": {
+  "stichpunkte": [
+   "Rundreise mit vielen Tageswanderungen",
+   "Besseggen-Grat im Jotunheimen",
+   "Geiranger und Geirangerfjord (Sieben Schwestern)",
+   "Gletscher Briksdalsbreen und Kjenndalsbreen, Sognefjell",
+   "Aurlandsdalen in zwei Etappen, zum Schluss Lifjell in der Telemark",
+   "Größter Tag: Besseggen mit knapp 29 km und rund 1.560 Hm in 11,5 Stunden"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-07-20",
+    "name": "Dänemark: Almind Sø bei Silkeborg",
+    "art": "Wandern",
+    "km": 5.7,
+    "auf": 120,
+    "ab": 116,
+    "stunden": 2.1,
+    "komoot": "https://www.komoot.com/tour/2421583314",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-23",
+    "name": "Gjendehalsen/Beitostølen (Jotunheimen)",
+    "art": "Wandern",
+    "km": 3,
+    "auf": 128,
+    "ab": 130,
+    "stunden": 1.2,
+    "komoot": "https://www.komoot.com/tour/2430265294",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-24",
+    "name": "Besseggen-Grat (Gjendesheim, Veslfjellet)",
+    "art": "Wandern",
+    "km": 28.8,
+    "auf": 1564,
+    "ab": 1561,
+    "stunden": 11.5,
+    "komoot": "https://www.komoot.com/tour/2433106448",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-25",
+    "name": "Bessvatnet-Gebiet",
+    "art": "Wandern",
+    "km": 12,
+    "auf": 598,
+    "ab": 605,
+    "stunden": 4.3,
+    "komoot": "https://www.komoot.com/tour/2434842096",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-25",
+    "name": "Gjendesheim (DNT-Hütte)",
+    "art": "Wandern",
+    "km": 3,
+    "auf": 142,
+    "ab": 142,
+    "stunden": 1.2,
+    "komoot": "https://www.komoot.com/tour/2435346197",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-26",
+    "name": "Geiranger: Aussicht, Kaiser-Wilhelm-Blick",
+    "art": "Wandern",
+    "km": 3.3,
+    "auf": 197,
+    "ab": 199,
+    "stunden": 1.6,
+    "komoot": "https://www.komoot.com/tour/2438715184",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-27",
+    "name": "Geirangerfjord: Sieben Schwestern",
+    "art": "Wandern",
+    "km": 9.9,
+    "auf": 741,
+    "ab": 639,
+    "stunden": 4.4,
+    "komoot": "https://www.komoot.com/tour/2440962071",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-27",
+    "name": "Geiranger: Storsæterfossen",
+    "art": "Wandern",
+    "km": 7.6,
+    "auf": 529,
+    "ab": 524,
+    "stunden": 2.6,
+    "komoot": "https://www.komoot.com/tour/2441905627",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-28",
+    "name": "Kjenndalsbreen (Gletscher, Stryn)",
+    "art": "Wandern",
+    "km": 1.1,
+    "auf": 20,
+    "ab": 18,
+    "stunden": 0.3,
+    "komoot": "https://www.komoot.com/tour/2444630984",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-28",
+    "name": "Spaziergang bei Yri (Stryn, Oldedalen)",
+    "art": "Wandern",
+    "km": 3.3,
+    "auf": 1,
+    "ab": 1,
+    "stunden": 0.8,
+    "komoot": "https://www.komoot.com/tour/2444631316",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-29",
+    "name": "Briksdalsbreen (Gletscher)",
+    "art": "Wandern",
+    "km": 5.8,
+    "auf": 227,
+    "ab": 208,
+    "stunden": 1.7,
+    "komoot": "https://www.komoot.com/tour/2445744198",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-30",
+    "name": "Sognefjellshytta (Gletscher-Panorama)",
+    "art": "Wandern",
+    "km": 3.4,
+    "auf": 72,
+    "ab": 71,
+    "stunden": 0.8,
+    "komoot": "https://www.komoot.com/tour/2450889082",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-31",
+    "name": "Molden: Lustrafjord und Sognefjord",
+    "art": "Wandern",
+    "km": 5.4,
+    "auf": 370,
+    "ab": 366,
+    "stunden": 1.5,
+    "komoot": "https://www.komoot.com/tour/2451333024",
+    "gpx": null
+   },
+   {
+    "datum": "2025-08-01",
+    "name": "Aurlandsdalen: Østerbø → Berekvam",
+    "art": "Wandern",
+    "km": 10.1,
+    "auf": 242,
+    "ab": 368,
+    "stunden": 5.1,
+    "komoot": "https://www.komoot.com/tour/2456467193",
+    "gpx": null
+   },
+   {
+    "datum": "2025-08-02",
+    "name": "Aurlandsdalen: Berekvam → Heimrebø (27 km)",
+    "art": "Wandern",
+    "km": 27,
+    "auf": 979,
+    "ab": 878,
+    "stunden": 5.2,
+    "komoot": "https://www.komoot.com/tour/2456467954",
+    "gpx": null
+   },
+   {
+    "datum": "2025-08-04",
+    "name": "Bitihorn-Gebiet (Valdres)",
+    "art": "Wandern",
+    "km": 4,
+    "auf": 175,
+    "ab": 167,
+    "stunden": 1.5,
+    "komoot": "https://www.komoot.com/tour/2462191347",
+    "gpx": null
+   },
+   {
+    "datum": "2025-08-06",
+    "name": "Lifjell: Øysteinnatten (ca. 1.157 m)",
+    "art": "Wandern",
+    "km": 11.3,
+    "auf": 812,
+    "ab": 563,
+    "stunden": 4.9,
+    "komoot": "https://www.komoot.com/tour/2469019188",
+    "gpx": null
+   },
+   {
+    "datum": "2025-08-07",
+    "name": "Lifjell: Skåråfjellholmen-See",
+    "art": "Wandern",
+    "km": 2.7,
+    "auf": 14,
+    "ab": 269,
+    "stunden": 0.9,
+    "komoot": "https://www.komoot.com/tour/2470434960",
+    "gpx": null
+   },
+   {
+    "datum": "2025-08-07",
+    "name": "Gygrestolen-Naturreservat (Telemark)",
+    "art": "Wandern",
+    "km": 7,
+    "auf": 444,
+    "ab": 442,
+    "stunden": 2.6,
+    "komoot": "https://www.komoot.com/tour/2471094342",
+    "gpx": null
+   }
+  ]
+ },
+ "portugal": {
+  "stichpunkte": [
+   "Rundreise mit Tageswanderungen",
+   "Serra da Estrela und Nationalpark Peneda-Gerês",
+   "Küste bei Viana do Castelo (Montedor-Kliff)",
+   "Stadtwanderung in Porto"
+  ],
+  "etappen": [
+   {
+    "datum": "2024-05-28",
+    "name": "Folgosinho (Serra da Estrela): Kopf des Pharao",
+    "art": "Wandern",
+    "km": 13.4,
+    "auf": 560,
+    "ab": 565,
+    "stunden": 4.7,
+    "komoot": "https://www.komoot.com/tour/1613402446",
+    "gpx": null
+   },
+   {
+    "datum": "2024-05-30",
+    "name": "Poiares/Estrada (Raum Vila Real, Douro)",
+    "art": "Wandern",
+    "km": 2.5,
+    "auf": 44,
+    "ab": 46,
+    "stunden": 0.8,
+    "komoot": "https://www.komoot.com/tour/1617145684",
+    "gpx": null
+   },
+   {
+    "datum": "2024-06-01",
+    "name": "Nariz do Mundo (Raum Terras de Bouro)",
+    "art": "Wandern",
+    "km": 7.9,
+    "auf": 366,
+    "ab": 383,
+    "stunden": 2.7,
+    "komoot": "https://www.komoot.com/tour/1621137463",
+    "gpx": null
+   },
+   {
+    "datum": "2024-06-02",
+    "name": "Gerês: Poço Azul, Wasserfall, Gipfelaussicht",
+    "art": "Wandern",
+    "km": 15.7,
+    "auf": 695,
+    "ab": 697,
+    "stunden": 6,
+    "komoot": "https://www.komoot.com/tour/1623510870",
+    "gpx": null
+   },
+   {
+    "datum": "2024-06-03",
+    "name": "Entre Ambos-os-Rios: Badestelle",
+    "art": "Wandern",
+    "km": 5.6,
+    "auf": 271,
+    "ab": 320,
+    "stunden": 2,
+    "komoot": "https://www.komoot.com/tour/1629174145",
+    "gpx": null
+   },
+   {
+    "datum": "2024-06-04",
+    "name": "Carreço (Viana do Castelo): Montedor-Kliff, Atlantik",
+    "art": "Wandern",
+    "km": 7.5,
+    "auf": 166,
+    "ab": 161,
+    "stunden": 3,
+    "komoot": "https://www.komoot.com/tour/1629174289",
+    "gpx": null
+   },
+   {
+    "datum": "2024-06-06",
+    "name": "Porto: Stadtwanderung",
+    "art": "Wandern",
+    "km": 17.1,
+    "auf": 304,
+    "ab": 371,
+    "stunden": 9.6,
+    "komoot": "https://www.komoot.com/tour/1631469412",
+    "gpx": null
+   },
+   {
+    "datum": "2024-06-08",
+    "name": "Fragas de São Simão (Leiria)",
+    "art": "Wandern",
+    "km": 7.4,
+    "auf": 376,
+    "ab": 374,
+    "stunden": 3,
+    "komoot": "https://www.komoot.com/tour/1638749667",
+    "gpx": null
+   }
+  ]
+ },
+ "italien2023": {
+  "stichpunkte": [
+   "Küstenwanderung Monterosso al Mare bis Manarola (Cinque Terre)",
+   "Garfagnana: Fortezza di Mont Alfonso",
+   "Val d’Orcia: Wanderung bei Montepulciano und zwei Rennradtouren",
+   "Cinque Terre: gut 20 km mit rund 1.000 Hm"
+  ],
+  "etappen": [
+   {
+    "datum": "2023-10-08",
+    "name": "Monterosso al Mare → Manarola (Cinque Terre)",
+    "art": "Wandern",
+    "km": 20.1,
+    "auf": 1011,
+    "ab": 1001,
+    "stunden": 10.1,
+    "komoot": "https://www.komoot.com/tour/1342396174",
+    "gpx": null
+   },
+   {
+    "datum": "2023-10-10",
+    "name": "Castelnuovo di Garfagnana: Fortezza di Mont Alfonso",
+    "art": "Wandern",
+    "km": 10.7,
+    "auf": 328,
+    "ab": 269,
+    "stunden": 3.6,
+    "komoot": "https://www.komoot.com/tour/1343911814",
+    "gpx": null
+   },
+   {
+    "datum": "2023-10-13",
+    "name": "Val d Orcia: Wanderung bei Montefollonico und Montepulciano",
+    "art": "Wandern",
+    "km": 18.2,
+    "auf": 509,
+    "ab": 515,
+    "stunden": 5.9,
+    "komoot": "https://www.komoot.com/tour/1347533652",
+    "gpx": null
+   },
+   {
+    "datum": "2023-10-14",
+    "name": "Rennrad: Sant Albino → Torrenieri",
+    "art": "Rad",
+    "km": 36.5,
+    "auf": 848,
+    "ab": 1089,
+    "stunden": 5.3,
+    "komoot": "https://www.komoot.com/tour/1348474450",
+    "gpx": null
+   },
+   {
+    "datum": "2023-10-14",
+    "name": "Wanderung bei Torrenieri",
+    "art": "Wandern",
+    "km": 5.7,
+    "auf": 110,
+    "ab": 110,
+    "stunden": 1.8,
+    "komoot": "https://www.komoot.com/tour/1348760960",
+    "gpx": null
+   },
+   {
+    "datum": "2023-10-15",
+    "name": "Rennrad: Torrenieri → Sant Albino",
+    "art": "Rad",
+    "km": 32.9,
+    "auf": 1008,
+    "ab": 756,
+    "stunden": 6.9,
+    "komoot": "https://www.komoot.com/tour/1349870303",
+    "gpx": null
+   }
+  ]
+ },
+ "suedtirol": {
+  "stichpunkte": [
+   "Kurze Wanderungen am Schlern und bei Bozen",
+   "Monte Baldo mit Blick auf den Gardasee",
+   "Pregasina: Sentiero attrezzato delle Laste"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-04-27",
+    "name": "Völs am Schlern: Blick auf den Schlern",
+    "art": "Wandern",
+    "km": 3.5,
+    "auf": 137,
+    "ab": 129,
+    "stunden": 0.9,
+    "komoot": "https://www.komoot.com/tour/2194192270",
+    "gpx": null
+   },
+   {
+    "datum": "2025-04-27",
+    "name": "Bozen: Rentsch, Weingut Padscheiderhof",
+    "art": "Wandern",
+    "km": 10.8,
+    "auf": 577,
+    "ab": 588,
+    "stunden": 3.7,
+    "komoot": "https://www.komoot.com/tour/2195496504",
+    "gpx": null
+   },
+   {
+    "datum": "2025-04-29",
+    "name": "Monte Baldo: Navene → ca. 1.900 m (Gardasee-Blick)",
+    "art": "Wandern",
+    "km": 9.8,
+    "auf": 565,
+    "ab": 565,
+    "stunden": 4.7,
+    "komoot": "https://www.komoot.com/tour/2200381398",
+    "gpx": null
+   },
+   {
+    "datum": "2025-04-30",
+    "name": "Pregasina, Sentiero attrezzato delle Laste (Gardasee)",
+    "art": "Wandern",
+    "km": 10.6,
+    "auf": 302,
+    "ab": 303,
+    "stunden": 2.8,
+    "komoot": "https://www.komoot.com/tour/2203210091",
+    "gpx": null
+   }
+  ]
+ },
+ "galtuer": {
+  "stichpunkte": [
+   "Paznaun, Silvretta-Umgebung",
+   "Galtür zum Berglisee (2.082 m)",
+   "Ins Jamtal bis ca. 2.330 m"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-04-20",
+    "name": "Galtür → Berglisee (2.082 m)",
+    "art": "Wandern",
+    "km": 15.4,
+    "auf": 925,
+    "ab": 854,
+    "stunden": 5.4,
+    "komoot": "https://www.komoot.com/tour/2175894933",
+    "gpx": null
+   },
+   {
+    "datum": "2025-04-21",
+    "name": "Galtür → Jamtal (2.329 m, Jamtalgletscher)",
+    "art": "Wandern",
+    "km": 9.6,
+    "auf": 804,
+    "ab": 801,
+    "stunden": 4.4,
+    "komoot": "https://www.komoot.com/tour/2179325473",
+    "gpx": null
+   }
+  ]
+ },
+ "chiemgau": {
+  "stichpunkte": [
+   "Drei MTB-Etappen, angelehnt an den Chiemgau King",
+   "Von Samerberg über Bergen nach Aschau im Chiemgau",
+   "Anreise mit dem Zug"
+  ],
+  "etappen": [
+   {
+    "datum": "2024-05-09",
+    "name": "Kraimoos (Samerberg) → Mietenkam",
+    "art": "Rad",
+    "km": 28.2,
+    "auf": 1347,
+    "ab": 1065,
+    "stunden": 5.5,
+    "komoot": "https://www.komoot.com/tour/1566863173",
+    "gpx": null
+   },
+   {
+    "datum": "2024-05-10",
+    "name": "Mietenkam → Bergen",
+    "art": "Rad",
+    "km": 64.4,
+    "auf": 1685,
+    "ab": 1571,
+    "stunden": 9.4,
+    "komoot": "https://www.komoot.com/tour/1570260927",
+    "gpx": null
+   },
+   {
+    "datum": "2024-05-11",
+    "name": "Bergen → Aschau im Chiemgau",
+    "art": "Rad",
+    "km": 45.9,
+    "auf": 967,
+    "ab": 1089,
+    "stunden": 6.7,
+    "komoot": "https://www.komoot.com/tour/1572986895",
+    "gpx": null
+   }
+  ]
+ },
+ "main": {
+  "stichpunkte": [
+   "Zwei Tage auf dem Main-Radweg",
+   "Schweinfurt über Volkach und Kitzingen nach Würzburg",
+   "Im Freundeskreis unterwegs",
+   "Sehr flach: rund 300 Hm auf knapp 100 km"
+  ],
+  "etappen": [
+   {
+    "datum": "2024-07-13",
+    "name": "Schweinfurt → Astheim (Volkach) → Kitzingen",
+    "art": "Rad",
+    "km": 60.1,
+    "auf": 206,
+    "ab": 214,
+    "stunden": 4.1,
+    "komoot": "https://www.komoot.com/tour/1705276986",
+    "gpx": null
+   },
+   {
+    "datum": "2024-07-14",
+    "name": "Kitzingen → Würzburg",
+    "art": "Rad",
+    "km": 37.1,
+    "auf": 95,
+    "ab": 103,
+    "stunden": 4.7,
+    "komoot": "https://www.komoot.com/tour/1708739049",
+    "gpx": null
+   }
+  ]
+ },
+ "freiburg": {
+  "stichpunkte": [
+   "Start in Hinterzarten, Abfahrt nach Freiburg",
+   "Schwarzwald-Runden ab Freiburg, u. a. im Schauinsland-Gebiet",
+   "Geführtes MTB-Wochenende der DAV-Sektion Dortmund über Himmelfahrt"
+  ],
+  "etappen": [
+   {
+    "datum": "2026-05-14",
+    "name": "Hinterzarten → Freiburg",
+    "art": "Rad",
+    "km": 37,
+    "auf": 917,
+    "ab": 1363,
+    "stunden": 6.5,
+    "komoot": "https://www.komoot.com/tour/2954425507",
+    "gpx": null
+   },
+   {
+    "datum": "2026-05-15",
+    "name": "Freiburg, Schwarzwald-Runde (bis ca. 1.245 m)",
+    "art": "Rad",
+    "km": 52.6,
+    "auf": 1560,
+    "ab": 1325,
+    "stunden": 7.6,
+    "komoot": "https://www.komoot.com/tour/2956451540",
+    "gpx": null
+   },
+   {
+    "datum": "2026-05-16",
+    "name": "Schauinsland-Gebiet → Freiburg (Abfahrt)",
+    "art": "Rad",
+    "km": 28.5,
+    "auf": 827,
+    "ab": 1748,
+    "stunden": 5.8,
+    "komoot": "https://www.komoot.com/tour/2958808422",
+    "gpx": null
+   },
+   {
+    "datum": "2026-05-17",
+    "name": "Freiburg, Runde (bis 640 m)",
+    "art": "Rad",
+    "km": 25.2,
+    "auf": 856,
+    "ab": 858,
+    "stunden": 4.3,
+    "komoot": "https://www.komoot.com/tour/2961273466",
+    "gpx": null
+   }
+  ]
+ },
+ "gr20": {
+  "stichpunkte": [
+   "Nordhälfte des GR20 von Calenzana bis Vizzavona",
+   "Übernachtung in gemieteten Zelten an den Refuges",
+   "Etappe 4 wegen des Wetters mit dem Bus umgangen (über Calacuccia)",
+   "Anreise per Flug nach Bastia bzw. Calvi, weiter mit Bus und Zug",
+   "Zeltplätze vorab online reserviert; zweimal auf die Hütte ausgewichen, weil Schnee Zelte zerstört hatte",
+   "Verpflegung an den Refuges: Abendessen ca. 20 €, Frühstück und Lunchpaket je ca. 10 €, Anmeldung bis 16/17 Uhr",
+   "Seife und Toilettenpapier selbst mitbringen; der Poncho war Gold wert",
+   "Rucksack ca. 10 kg, mit Wasser und Proviant ca. 15 kg",
+   "Nach dem Trekking ein paar Tage Erholung in Piana an der Westküste"
+  ],
+  "etappen": [
+   {
+    "datum": "2024-09-09",
+    "name": "Calenzana → Ortu di u Piobbu",
+    "art": "Wandern",
+    "km": 12.7,
+    "auf": 1390,
+    "ab": 110,
+    "stunden": 5.32,
+    "komoot": "https://www.komoot.com/tour/1854178246",
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-10",
+    "name": "Ortu di u Piobbu → Carrozzu",
+    "art": "Wandern",
+    "km": 10.5,
+    "auf": 625,
+    "ab": 890,
+    "stunden": 7.68,
+    "komoot": "https://www.komoot.com/tour/1854178856",
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-11",
+    "name": "Carrozzu → Haut Asco",
+    "art": "Wandern",
+    "km": 7.3,
+    "auf": 800,
+    "ab": 600,
+    "stunden": 5.47,
+    "komoot": "https://www.komoot.com/tour/1854179268",
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-12",
+    "name": "Alternative: Bus nach Calacuccia, Aufstieg nach Tighjettu",
+    "art": "Wandern",
+    "km": 9.9,
+    "auf": 640,
+    "ab": 60,
+    "stunden": 3.45,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-13",
+    "name": "Tighjettu → Ciottulu di i Mori",
+    "art": "Wandern",
+    "km": 13,
+    "auf": 670,
+    "ab": 350,
+    "stunden": 6.15,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-14",
+    "name": "Ciottulu di i Mori → Manganu",
+    "art": "Wandern",
+    "km": 28.2,
+    "auf": 680,
+    "ab": 1090,
+    "stunden": 9.3,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-15",
+    "name": "Manganu → Petra Piana",
+    "art": "Wandern",
+    "km": 12.3,
+    "auf": 810,
+    "ab": 500,
+    "stunden": 6.48,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-16",
+    "name": "Petra Piana → Onda",
+    "art": "Wandern",
+    "km": 9.4,
+    "auf": 320,
+    "ab": 740,
+    "stunden": 4.93,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2024-09-17",
+    "name": "Onda → Vizzavona",
+    "art": "Wandern",
+    "km": 23.8,
+    "auf": null,
+    "ab": null,
+    "stunden": 6.73,
+    "komoot": null,
+    "gpx": null
+   }
+  ]
+ },
+ "allgaeu": {
+  "stichpunkte": [
+   "Hüttentour von der Fiderepasshütte bis zum Waltenberger Haus",
+   "Mindelheimer Klettersteig",
+   "Heilbronner Weg bis zur Bockkarscharte",
+   "An- und Abreise mit dem Bus, ganz ohne Auto machbar",
+   "Klettersteigset und Helm nötig; mit Trittsicherheit und Schwindelfreiheit gut machbar",
+   "Die Kemptner Hütte war ausgebucht, daher Abstieg von der Bockkarscharte zum Waltenberger Haus: Hütten früh buchen",
+   "Badepause am Rappensee; Waltenberger Haus modern renoviert und besonders schön",
+   "Wetter durchgehend gut, Hüttenfrühstück oft recht teuer"
+  ],
+  "etappen": [
+   {
+    "datum": "2024-08-10",
+    "name": "Fellhorn → Fiderepasshütte (2.067 m)",
+    "art": "Wandern",
+    "km": 5.3,
+    "auf": 585,
+    "ab": 457,
+    "stunden": 3.5,
+    "komoot": "https://www.komoot.com/tour/1777323295",
+    "gpx": null
+   },
+   {
+    "datum": "2024-08-11",
+    "name": "Fiderepasshütte → Mindelheimer Hütte über den Mindelheimer Klettersteig",
+    "art": "Wandern",
+    "km": 6.8,
+    "auf": 588,
+    "ab": 626,
+    "stunden": 6.6,
+    "komoot": "https://www.komoot.com/tour/1780175828",
+    "gpx": null
+   },
+   {
+    "datum": "2024-08-12",
+    "name": "Mindelheimer Hütte → Rappenseehütte (2.091 m) durchs Rappenalptal",
+    "art": "Wandern",
+    "km": 11.1,
+    "auf": 836,
+    "ab": 760,
+    "stunden": 5.1,
+    "komoot": "https://www.komoot.com/tour/1783028117",
+    "gpx": null
+   },
+   {
+    "datum": "2024-08-13",
+    "name": "Rappenseehütte → Heilbronner Weg bis Bockkarscharte → Waltenberger Haus (2.084 m)",
+    "art": "Wandern",
+    "km": 8.8,
+    "auf": 930,
+    "ab": 923,
+    "stunden": 5.9,
+    "komoot": "https://www.komoot.com/tour/1785314618",
+    "gpx": null
+   },
+   {
+    "datum": "2024-08-14",
+    "name": "Waltenberger Haus → Abstieg ins Tal (Birgsau oder Spielmannsau)",
+    "art": "Wandern",
+    "km": 7.3,
+    "auf": 18,
+    "ab": 1120,
+    "stunden": 3.1,
+    "komoot": "https://www.komoot.com/tour/1787423753",
+    "gpx": null
+   }
+  ]
+ },
+ "zugspitz": {
+  "stichpunkte": [
+   "Geplant: Zugspitze durchs Höllental",
+   "Wegen Neuschnee und Lawinengefahr an der Höllentalangerhütte umgekehrt",
+   "Anreise mit dem Auto; Knorrhütte und Coburger Hütte waren reserviert",
+   "Wetter mit dem Hüttenwirt besprochen; oben Whiteout-Gefahr und keine Spuren",
+   "Enttäuschend, aber die richtige Entscheidung; Poncho hat gefehlt"
+  ],
+  "etappen": [
+   {
+    "datum": "2024-10-03",
+    "name": "Hammersbach → Höllentalangerhütte (1.387 m)",
+    "art": "Schnee",
+    "km": 9.1,
+    "auf": 674,
+    "ab": 18,
+    "stunden": 2.3,
+    "komoot": "https://www.komoot.com/tour/1895734293",
+    "gpx": null
+   },
+   {
+    "datum": "2024-10-04",
+    "name": "Umkehr: Abstieg von der Höllentalangerhütte nach Hammersbach",
+    "art": "Schnee",
+    "km": 11.9,
+    "auf": 0,
+    "ab": 0,
+    "stunden": 3.1,
+    "komoot": "https://www.komoot.com/tour/1895346201",
+    "gpx": null
+   }
+  ]
+ },
+ "schl25": {
+  "stichpunkte": [
+   "DAV-Ausbildungstour auf Schneeschuhen",
+   "Stützpunkt Schönfeldhütte am Spitzingsee",
+   "Schwerpunkt Lawinenkunde",
+   "Drei Nächte, Anreise mit der Bahn nach München und weiter in DAV-Fahrgemeinschaft"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-01-30",
+    "name": "Spitzingsattel → Schönfeldhütte (ca. 1.400 m)",
+    "art": "Schnee",
+    "km": 3.4,
+    "auf": 306,
+    "ab": 14,
+    "stunden": 3,
+    "komoot": "https://www.komoot.com/tour/2039940969",
+    "gpx": null
+   },
+   {
+    "datum": "2025-01-31",
+    "name": "Schneeschuhtour ab der Schönfeldhütte (1.675 m)",
+    "art": "Schnee",
+    "km": 4.4,
+    "auf": 359,
+    "ab": 356,
+    "stunden": 3.7,
+    "komoot": "https://www.komoot.com/tour/2039941883",
+    "gpx": null
+   },
+   {
+    "datum": "2025-02-01",
+    "name": "Lange Schneeschuhtour ab der Hütte (1.787 m)",
+    "art": "Schnee",
+    "km": 10.4,
+    "auf": 789,
+    "ab": 787,
+    "stunden": 8.5,
+    "komoot": "https://www.komoot.com/tour/2039943593",
+    "gpx": null
+   },
+   {
+    "datum": "2025-02-02",
+    "name": "Schneeschuhtour ab der Hütte (1.732 m)",
+    "art": "Schnee",
+    "km": 4.4,
+    "auf": 361,
+    "ab": 366,
+    "stunden": 4.4,
+    "komoot": "https://www.komoot.com/tour/2039944778",
+    "gpx": null
+   },
+   {
+    "datum": "2025-02-02",
+    "name": "Abstieg zum Spitzingsattel",
+    "art": "Schnee",
+    "km": 1.5,
+    "auf": 4,
+    "ab": 299,
+    "stunden": 0.8,
+    "komoot": "https://www.komoot.com/tour/2039945134",
+    "gpx": null
+   }
+  ]
+ },
+ "rhoen": {
+  "stichpunkte": [
+   "Erste Bikepacking-Tour, angelehnt an die Rhön Divide",
+   "Von Bad Hersfeld über die Wasserkuppe nach Karlstadt am Main",
+   "Übernachtung im Zelt, einmal auf einem Campingplatz",
+   "Allein unterwegs, An- und Abreise mit dem Zug",
+   "Viele geplante Wege gab es nicht mehr, das Rad musste oft getragen werden",
+   "Rad mit Gepäck ca. 28 kg: zu schwer gepackt",
+   "Campingplatz 20 €, Einkäufe ca. 20–25 € pro Tag, zwei Platten"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-05-29",
+    "name": "Bad Hersfeld → Rhön, Raum Öchsenberg",
+    "art": "Rad",
+    "km": 53.7,
+    "auf": 1224,
+    "ab": 969,
+    "stunden": 4.4,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2025-05-30",
+    "name": "Öchsenberg → Wasserkuppe- und Pferdskopf-Gegend",
+    "art": "Rad",
+    "km": 64.6,
+    "auf": 1568,
+    "ab": 1112,
+    "stunden": 11.2,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2025-05-31",
+    "name": "Wasserkuppe-Gegend → Thulba/Hammelburg (Campingplatz)",
+    "art": "Rad",
+    "km": 86.6,
+    "auf": 1341,
+    "ab": 1957,
+    "stunden": 8.3,
+    "komoot": "https://www.komoot.com/tour/2287099540",
+    "gpx": null
+   },
+   {
+    "datum": "2025-06-01",
+    "name": "Hammelburg → Karlstadt am Main (Zug nach Frankfurt)",
+    "art": "Rad",
+    "km": 50.5,
+    "auf": 178,
+    "ab": 258,
+    "stunden": 2.7,
+    "komoot": "https://www.komoot.com/tour/2289621792",
+    "gpx": null
+   },
+   {
+    "datum": "2025-06-01",
+    "name": "Endstück bei Karlstadt (überfüllte Regionalbahn)",
+    "art": "Rad",
+    "km": 10.1,
+    "auf": 44,
+    "ab": 35,
+    "stunden": 0.5,
+    "komoot": "https://www.komoot.com/tour/2289897524",
+    "gpx": null
+   }
+  ]
+ },
+ "karwendel": {
+  "stichpunkte": [
+   "Hüttentour von Hinterriß bis Innsbruck",
+   "Hütten: Tölzer Hütte, Falkenhütte, Karwendelhaus, Hallerangerhaus, Pfeishütte",
+   "Königsetappe über den Schlauchkarsattel",
+   "Abschluss über den Goetheweg und mit der Nordkettenbahn nach Innsbruck",
+   "Anreise mit dem Zug bis Lenggries, dann Bus ins Rißtal; Bergsteigerbus von den Hagelhütten in die Eng",
+   "Bestes Essen (vegetarisch) auf der Tölzer Hütte, die Eng eher touristisch",
+   "Schlauchkarsattel Ende Juni komplett schneefrei, Grödel nicht nötig (hängt stark vom Jahr ab)",
+   "Einkehr auf der Kastenalm im Hinterautal; der lange Schotterabstieg geht in die Knie",
+   "Wetter durchgehend gut, je nach Hütte Zimmer oder Lager"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-06-27",
+    "name": "Rißtal (Leckbach) → Tölzer Hütte (1.825 m)",
+    "art": "Wandern",
+    "km": 5.8,
+    "auf": 926,
+    "ab": 2,
+    "stunden": 2.4,
+    "komoot": "https://www.komoot.com/tour/2361481183",
+    "gpx": null
+   },
+   {
+    "datum": "2025-06-28",
+    "name": "Tölzer Hütte → Grasbergkamm → Plumsjoch → Hagelhütten, Bus zum Alpengasthof Eng",
+    "art": "Wandern",
+    "km": 20.3,
+    "auf": 1011,
+    "ab": 1757,
+    "stunden": 8.1,
+    "komoot": "https://www.komoot.com/tour/2363183008",
+    "gpx": null
+   },
+   {
+    "datum": "2025-06-29",
+    "name": "Eng → Falkenhütte (1.848 m) → Karwendelhaus (1.765 m)",
+    "art": "Wandern",
+    "km": 17.2,
+    "auf": 1198,
+    "ab": 635,
+    "stunden": 6.9,
+    "komoot": "https://www.komoot.com/tour/2372745001",
+    "gpx": null
+   },
+   {
+    "datum": "2025-06-30",
+    "name": "Karwendelhaus → Schlauchkarsattel → Kastenalm → Hallerangerhaus (1.768 m)",
+    "art": "Wandern",
+    "km": 17.4,
+    "auf": 1489,
+    "ab": 1493,
+    "stunden": 9.8,
+    "komoot": "https://www.komoot.com/tour/2372746452",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-01",
+    "name": "Hallerangerhaus → Lafatscher Joch → Pfeishütte (1.922 m)",
+    "art": "Wandern",
+    "km": 9.1,
+    "auf": 747,
+    "ab": 591,
+    "stunden": 5,
+    "komoot": "https://www.komoot.com/tour/2372747184",
+    "gpx": null
+   },
+   {
+    "datum": "2025-07-02",
+    "name": "Pfeishütte → Goetheweg → Hafelekar, Nordkettenbahn nach Innsbruck",
+    "art": "Wandern",
+    "km": 7.8,
+    "auf": 785,
+    "ab": 449,
+    "stunden": 4,
+    "komoot": "https://www.komoot.com/tour/2372748130",
+    "gpx": null
+   }
+  ]
+ },
+ "hersfeld": {
+  "stichpunkte": [
+   "Bikepacking von Bad Hersfeld über den Vogelsberg nach Frankfurt",
+   "Eine Nacht im Zelt",
+   "Bessere Wege als bei der Rhön-Tour",
+   "Mit dem Zug nach Bad Hersfeld, mit dem Rad zurück nach Frankfurt",
+   "Erster Tag rund 130 km"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-09-06",
+    "name": "Bad Hersfeld → Vogelsberg",
+    "art": "Rad",
+    "km": 129.5,
+    "auf": 1153,
+    "ab": 782,
+    "stunden": 8.7,
+    "komoot": null,
+    "gpx": null
+   },
+   {
+    "datum": "2025-09-07",
+    "name": "Vogelsberg → Frankfurt",
+    "art": "Rad",
+    "km": 79.5,
+    "auf": 463,
+    "ab": 919,
+    "stunden": 5.4,
+    "komoot": "https://www.komoot.com/tour/2559533563",
+    "gpx": null
+   }
+  ]
+ },
+ "vogesen": {
+  "stichpunkte": [
+   "Bikepacking von Offenburg über Straßburg bis Freiburg",
+   "Elsässer Weinstraße und Route des Crêtes mit Grand Ballon",
+   "Übernachtung auf Campingplätzen",
+   "Allein mit dem Gravelbike, Ortlieb-Taschen an Gabel und Gepäckträger",
+   "Anreise mit dem Zug nach Offenburg, zurück mit dem ICE ab Freiburg",
+   "Tag ohne Gepäck: zwei Nächte auf demselben Campingplatz",
+   "Ende September viele Campingplätze schon geschlossen, ein Regentag",
+   "Route des Crêtes mit wenig Verkehr; Kettenblatt mit 40 Zähnen war mit Gepäck an steilen Anstiegen knapp"
+  ],
+  "etappen": [
+   {
+    "datum": "2025-09-27",
+    "name": "Offenburg → Straßburg → Weinstraße (Molsheim, Barr) → Raum Lièpvre",
+    "art": "Rad",
+    "km": 101.4,
+    "auf": 635,
+    "ab": 522,
+    "stunden": 6.4,
+    "komoot": "https://www.komoot.com/tour/2602718413",
+    "gpx": null
+   },
+   {
+    "datum": "2025-09-28",
+    "name": "Lièpvre → Col du Bonhomme → Xonrupt-Longemer (Camping)",
+    "art": "Rad",
+    "km": 82.2,
+    "auf": 1662,
+    "ab": 1198,
+    "stunden": 8.3,
+    "komoot": "https://www.komoot.com/tour/2605598748",
+    "gpx": null
+   },
+   {
+    "datum": "2025-09-29",
+    "name": "Route des Crêtes mit Grand Ballon, Rundtour ohne Gepäck",
+    "art": "Rad",
+    "km": 88,
+    "auf": 1733,
+    "ab": 1708,
+    "stunden": 6.7,
+    "komoot": "https://www.komoot.com/tour/2607067093",
+    "gpx": null
+   },
+   {
+    "datum": "2025-09-30",
+    "name": "Xonrupt-Longemer → Remiremont → Raum Saint-Maurice-sur-Moselle (Regentag)",
+    "art": "Rad",
+    "km": 94.2,
+    "auf": 735,
+    "ab": 1029,
+    "stunden": 6.5,
+    "komoot": "https://www.komoot.com/tour/2608763831",
+    "gpx": null
+   },
+   {
+    "datum": "2025-10-01",
+    "name": "Südliche Vogesen → Thann → Neuf-Brisach",
+    "art": "Rad",
+    "km": 120.7,
+    "auf": 1123,
+    "ab": 1312,
+    "stunden": 8,
+    "komoot": "https://www.komoot.com/tour/2610537869",
+    "gpx": null
+   },
+   {
+    "datum": "2025-10-02",
+    "name": "Neuf-Brisach → Breisach → Freiburg",
+    "art": "Rad",
+    "km": 32.7,
+    "auf": 224,
+    "ab": 140,
+    "stunden": 1.6,
+    "komoot": "https://www.komoot.com/tour/2611698637",
+    "gpx": null
+   }
+  ]
+ },
+ "schl26": {
+  "stichpunkte": [
+   "Geführte DAV-Schneeschuhtour",
+   "Eine Nacht auf der Schönfeldhütte",
+   "Anreise mit dem Auto, lange Fahrt für eine Nacht",
+   "Rund 300 € insgesamt: recht teuer für ein Wochenende, aber wieder tolle Natur"
+  ],
+  "etappen": [
+   {
+    "datum": "2026-01-31",
+    "name": "Neuhaus/Schliersee → Schönfeldhütte (ca. 1.400 m)",
+    "art": "Schnee",
+    "km": 15.7,
+    "auf": 1314,
+    "ab": 683,
+    "stunden": 7.9,
+    "komoot": "https://www.komoot.com/tour/2770576323",
+    "gpx": null
+   },
+   {
+    "datum": "2026-02-01",
+    "name": "Schönfeldhütte → Abstieg nach Neuhaus/Schliersee",
+    "art": "Schnee",
+    "km": 14.8,
+    "auf": 586,
+    "ab": 1216,
+    "stunden": 6.5,
+    "komoot": "https://www.komoot.com/tour/2770577769",
+    "gpx": null
+   }
+  ]
+ },
+ "innsbruck": {
+  "stichpunkte": [
+   "Zwei Tage Langlauf in Seefeld",
+   "Schneeschuhtour zur Potsdamer Hütte (2.012 m)",
+   "Roter Kogel und Abstieg nach Axams",
+   "Übernachtung in Innsbruck, nach Seefeld mit dem Zug",
+   "Eine Nacht auf der Potsdamer Hütte"
+  ],
+  "etappen": [
+   {
+    "datum": "2026-02-06",
+    "name": "Langlauf, Raum Seefeld in Tirol",
+    "art": "Schnee",
+    "km": 11.8,
+    "auf": 71,
+    "ab": 107,
+    "stunden": 3.7,
+    "komoot": "https://www.komoot.com/tour/2775646153",
+    "gpx": null
+   },
+   {
+    "datum": "2026-02-07",
+    "name": "Langlauf, Raum Seefeld in Tirol",
+    "art": "Schnee",
+    "km": 13.6,
+    "auf": 127,
+    "ab": 186,
+    "stunden": 4.4,
+    "komoot": "https://www.komoot.com/tour/2776890252",
+    "gpx": null
+   },
+   {
+    "datum": "2026-02-08",
+    "name": "Axams → Potsdamer Hütte (2.012 m)",
+    "art": "Schnee",
+    "km": 9.9,
+    "auf": 921,
+    "ab": 24,
+    "stunden": 5.4,
+    "komoot": "https://www.komoot.com/tour/2779846942",
+    "gpx": null
+   },
+   {
+    "datum": "2026-02-09",
+    "name": "Roter Kogel (ca. 2.830 m) → Abstieg nach Axams",
+    "art": "Schnee",
+    "km": 18.9,
+    "auf": 867,
+    "ab": 1783,
+    "stunden": 8.3,
+    "komoot": "https://www.komoot.com/tour/2779847412",
+    "gpx": null
+   }
+  ]
+ },
+ "odenwald": {
+  "stichpunkte": [
+   "Trekking von Neckargerach nach Walldürn",
+   "Übernachtung auf den Trekking-Camps Sonnenberg und Zapfenglück",
+   "Offizielle 3-Tages-Tour von Trekking Odenwald, An- und Abreise mit dem Zug",
+   "Camp 15 € pro Zelt und Nacht, kein Trinkwasser am Camp",
+   "Trockennahrung zu Hause vorbereitet, Wetter durchgehend gut"
+  ],
+  "etappen": [
+   {
+    "datum": "2026-05-23",
+    "name": "Neckargerach → Camp Sonnenberg (Elztal)",
+    "art": "Wandern",
+    "km": 26.3,
+    "auf": 546,
+    "ab": 413,
+    "stunden": 7,
+    "komoot": "https://www.komoot.com/tour/2976755133",
+    "gpx": null
+   },
+   {
+    "datum": "2026-05-24",
+    "name": "Camp Sonnenberg → Camp Zapfenglück (Buchen)",
+    "art": "Wandern",
+    "km": 25.6,
+    "auf": 398,
+    "ab": 399,
+    "stunden": 7.8,
+    "komoot": "https://www.komoot.com/tour/2982368472",
+    "gpx": null
+   },
+   {
+    "datum": "2026-05-25",
+    "name": "Camp Zapfenglück → Walldürn",
+    "art": "Wandern",
+    "km": 16.5,
+    "auf": 348,
+    "ab": 219,
+    "stunden": 5.2,
+    "komoot": "https://www.komoot.com/tour/2984682163",
+    "gpx": null
+   }
+  ]
+ },
+ "spessart": {
+  "stichpunkte": [
+   "Bikepacking von Karlstadt am Main nach Hanau",
+   "Übernachtung auf den Trekkingplätzen Irtenberger Wald und Jagdpfad",
+   "Plätze vorab gebucht, Trockennahrung dabei",
+   "Erster Tag im Regen; zweiter Tag mit 135 km sehr erschöpfend"
+  ],
+  "etappen": [
+   {
+    "datum": "2026-06-04",
+    "name": "Karlstadt am Main → Trekkingplatz Irtenberger Wald",
+    "art": "Rad",
+    "km": 65.1,
+    "auf": 853,
+    "ab": 778,
+    "stunden": 3.8,
+    "komoot": "https://www.komoot.com/tour/3012538981",
+    "gpx": null
+   },
+   {
+    "datum": "2026-06-05",
+    "name": "Irtenberger Wald → Spessart → Trekkingplatz Jagdpfad",
+    "art": "Rad",
+    "km": 134.8,
+    "auf": 1355,
+    "ab": 1339,
+    "stunden": 9.4,
+    "komoot": "https://www.komoot.com/tour/3015131089",
+    "gpx": null
+   },
+   {
+    "datum": "2026-06-06",
+    "name": "Jagdpfad → Spessart → Hanau",
+    "art": "Rad",
+    "km": 76.9,
+    "auf": 568,
+    "ab": 810,
+    "stunden": 8.1,
+    "komoot": "https://www.komoot.com/tour/3017976310",
+    "gpx": null
+   }
+  ]
+ },
+ "wildspitze": {
+  "stichpunkte": [
+   "Stützpunkt Taschachhaus (2.434 m)",
+   "Gipfel der Wildspitze (3.768 m) erreicht",
+   "Übung zur Gletscher- und Spaltenbergung",
+   "DAV-Hochtourenkurs mit vier Nächten am Taschachhaus",
+   "Anreise mit Bahn und Bus über Imst nach Mittelberg",
+   "Gipfeltag: Start 4:45 Uhr, wechselhaftes Wetter, am Gipfel sehr windig, viele Gruppen unterwegs",
+   "Danach wegen Spalten und Nebel kein weiterer Gipfel"
+  ],
+  "etappen": [
+   {
+    "datum": "2026-07-15",
+    "name": "Mittelberg → Taschachhaus (2.434 m)",
+    "art": "Schnee",
+    "km": 8.2,
+    "auf": 726,
+    "ab": 28,
+    "stunden": 2.5,
+    "komoot": "https://www.komoot.com/tour/3113126953",
+    "gpx": null
+   },
+   {
+    "datum": "2026-07-16",
+    "name": "Taschachhaus → Wildspitze (3.768 m) → Taschachhaus",
+    "art": "Schnee",
+    "km": 18.8,
+    "auf": 1456,
+    "ab": 1459,
+    "stunden": 11,
+    "komoot": "https://www.komoot.com/tour/3115412512",
+    "gpx": null
+   },
+   {
+    "datum": "2026-07-17",
+    "name": "Gletscher- und Spaltenbergungsübung, kleine Tour ab dem Taschachhaus",
+    "art": "Schnee",
+    "km": 8.9,
+    "auf": 698,
+    "ab": 704,
+    "stunden": 6.2,
+    "komoot": "https://www.komoot.com/tour/3118131526",
+    "gpx": null
+   },
+   {
+    "datum": "2026-07-18",
+    "name": "Weitere kleine Tour ab dem Taschachhaus (kein Gipfel)",
+    "art": "Schnee",
+    "km": 8.3,
+    "auf": 667,
+    "ab": 665,
+    "stunden": 5.4,
+    "komoot": "https://www.komoot.com/tour/3119771612",
+    "gpx": null
+   },
+   {
+    "datum": "2026-07-19",
+    "name": "Taschachhaus → Mittelberg (Abstieg)",
+    "art": "Schnee",
+    "km": 8.2,
+    "auf": 31,
+    "ab": 736,
+    "stunden": 2,
+    "komoot": "https://www.komoot.com/tour/3123341898",
+    "gpx": null
+   }
+  ]
+ }
+}

@@ -37,7 +37,7 @@ const datum = (t: Tour) => {
   const [a, b] = [new Date(t.start), new Date(t.ende)];
   return `${a.getUTCDate()}.${a.getUTCMonth() + 1}.–${b.getUTCDate()}.${b.getUTCMonth() + 1}.${b.getUTCFullYear()}`;
 };
-const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), bericht: t.bericht ? url(t.bericht) : null }));
+const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), bericht: t.bericht ? url(t.bericht) : null, steckbrief: t.steckbrief ? url(t.steckbrief) : null }));
 ---
 <section class="td" data-touren={JSON.stringify(clientTouren)} data-arten={JSON.stringify(arten)} data-regionen={JSON.stringify(regionen)} data-spuren={url('/touren/spuren.json')}>
   <div class="td-kpis" aria-live="polite">
@@ -136,7 +136,7 @@ const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), 
     const lagen: Record<string, { rand: L.Polyline[]; linie: L.Polyline[]; punkt?: L.CircleMarker; grenzen: L.LatLngBounds }> = {};
     const popup = (t: any) => `<strong>${t.name}</strong><br>${t.datum}` +
       (t.km ? `<br>${nf(t.km)} km · ${nf(t.hm)} Hm` : '') +
-      (t.bericht ? `<br><a href="${t.bericht}">Zum Bericht →</a>${t.entwurf ? ' <em>(Entwurf)</em>' : ''}` : '');
+      (t.bericht ? `<br><a href="${t.bericht}">Zum Bericht →</a>${t.entwurf ? ' <em>(Entwurf)</em>' : ''}` : t.steckbrief ? `<br><a href="${t.steckbrief}">Zum Steckbrief →</a>` : '');
     for (const t of touren) {
       const teile = spuren[t.id] || [];
       const grenzen = L.latLngBounds([]);
@@ -208,7 +208,7 @@ const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), 
           <div><b>${t.hm ? nf(t.hm) : '–'}</b><span>Hm hoch</span></div>
           <div><b>${t.tage}</b><span>${t.tage === 1 ? 'Tag' : 'Tage'}</span></div>
         </div>
-        ${t.bericht ? `<a class="td-link" href="${t.bericht}">Zum Bericht →</a>${t.entwurf ? '<p class="muted">Entwurf, nur in der Vorschau sichtbar</p>' : ''}` : '<p class="muted">Ein Bericht folgt noch.</p>'}
+        ${t.bericht ? `<a class="td-link" href="${t.bericht}">Zum Bericht →</a>${t.entwurf ? '<p class="muted">Entwurf, nur in der Vorschau sichtbar</p>' : ''}` : t.steckbrief ? `<a class="td-link" href="${t.steckbrief}">Steckbrief und Etappen →</a>` : '<p class="muted">Ein Bericht folgt noch.</p>'}
         <button type="button" class="td-zurueck">Alle Touren zeigen</button>`;
       box.querySelector<HTMLButtonElement>('.td-zurueck')!.onclick = () => { st.sel = null; aktualisiere(); };
     }
