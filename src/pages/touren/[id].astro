@@ -25,7 +25,7 @@ const zeit = (h: number | null) => (h == null ? '–' : `${Math.floor(h)}:${Stri
 const mitArt = new Set(info.etappen.map((e) => e.art)).size > 1;
 const zeitraum = tour.start === tour.ende ? d(tour.start) : `${kurz(tour.start)} – ${d(tour.ende)}`;
 ---
-<Basis titel={tour.name} beschreibung={`${tour.name}: ${arten[tour.art]} in ${tour.gebiet}, ${zeitraum}. Steckbrief mit Etappen, Karte und GPX.`}>
+<Basis titel={tour.name} beschreibung={`${tour.name}: ${arten[tour.art]} in ${tour.gebiet}, ${zeitraum}. Steckbrief mit Etappen und Karte.`}>
   <div class="wrap steckbrief">
     <p class="muted"><a href={url('/')}>Alle Touren</a> · {arten[tour.art]}</p>
     <h1>{tour.name}</h1>
@@ -68,7 +68,7 @@ const zeitraum = tour.start === tour.ende ? d(tour.start) : `${kurz(tour.start)}
           </li>
         ))}
       </ol>
-      <p class="muted klein">Zahlen aus den eigenen Komoot-Aufzeichnungen, gerundet. Die GPX-Dateien sind vereinfachte Spuren (etwa 70 Punkte je Etappe) zur Orientierung und nicht zur Navigation geeignet; die genaue Spur gibt es über den Komoot-Link. Bei Etappen, die an einem Übernachtungsplatz im Zelt enden, fehlen die Links bewusst.</p>
+      <p class="muted klein">Zahlen aus den eigenen Komoot-Aufzeichnungen, gerundet. Die genaue Spur (auch als GPX) gibt es über den Komoot-Link. Bei Etappen, die an einem Übernachtungsplatz im Zelt enden, fehlt der Link bewusst.</p>
     </section>
   </div>
 </Basis>

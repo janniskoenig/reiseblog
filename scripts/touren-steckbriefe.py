@@ -9,7 +9,7 @@ Quellen (Export aus dem Artifact „Meine Touren“):
 
 Ausgabe:
   src/data/touren-steckbriefe.json
-  public/downloads/touren/<id>-tag<n>.gpx  (vereinfachte Spur je Etappe, ohne Zeitstempel)
+  public/downloads/touren/<id>-tag<n>.gpx  (nur wenn GPX_ANBIETEN, vereinfachte Spur je Etappe)
 
 Datenschutz: Für Etappen, die an einem Wildcamping-Platz enden, gibt es weder Komoot-Link noch GPX,
 damit der Übernachtungsplatz nicht ablesbar ist (OHNE_LINKS).
@@ -35,6 +35,10 @@ BEZEICHNUNG = {'hersfeld': {0: 'Bad Hersfeld → Vogelsberg'}}
 # Zeilen ohne verwertbare Aufzeichnung weglassen (Index)
 WEGLASSEN = {'wildspitze': {3}}
 ART = {'h': 'Wandern', 'r': 'Rad', 's': 'Schnee'}
+# GPX-Downloads aus. Die Spuren haben nur ca. 70 Punkte je Etappe und sind dadurch deutlich zu kurz
+# (Jannis, 1.12.2026: ungenauer GPX bringt nichts). Exakte Spur gibt es über den Komoot-Link.
+# Wieder einschalten nur mit Original-GPX aus Komoot.
+GPX_ANBIETEN = False
 
 gpx_dir = ROOT / 'public/downloads/touren'
 gpx_dir.mkdir(parents=True, exist_ok=True)
@@ -63,7 +67,7 @@ for t in meta['T']:
         name = BEZEICHNUNG.get(tid, {}).get(i, e['l'])
         datei = None
         spur = spuren.get(tid, [])[i] if i < len(spuren.get(tid, [])) else []
-        if links and len(spur) > 1:
+        if GPX_ANBIETEN and links and len(spur) > 1:
             datei = f'{tid}-tag{len(etappen) + 1}.gpx'
             (gpx_dir / datei).write_text(gpx(f"{t['name']}: {name}", spur))
         etappen.append({

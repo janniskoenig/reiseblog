@@ -208,7 +208,7 @@ const clientTouren = touren.map((t) => ({ ...t, tage: tage(t), datum: datum(t), 
           <div><b>${t.hm ? nf(t.hm) : '–'}</b><span>Hm hoch</span></div>
           <div><b>${t.tage}</b><span>${t.tage === 1 ? 'Tag' : 'Tage'}</span></div>
         </div>
-        ${t.bericht ? `<a class="td-link" href="${t.bericht}">Zum Bericht →</a>${t.entwurf ? '<p class="muted">Entwurf, nur in der Vorschau sichtbar</p>' : ''}` : t.steckbrief ? `<a class="td-link" href="${t.steckbrief}">Steckbrief, Etappen und GPX →</a>` : '<p class="muted">Ein Bericht folgt noch.</p>'}
+        ${t.bericht ? `<a class="td-link" href="${t.bericht}">Zum Bericht →</a>${t.entwurf ? '<p class="muted">Entwurf, nur in der Vorschau sichtbar</p>' : ''}` : t.steckbrief ? `<a class="td-link" href="${t.steckbrief}">Steckbrief und Etappen →</a>` : '<p class="muted">Ein Bericht folgt noch.</p>'}
         <button type="button" class="td-zurueck">Alle Touren zeigen</button>`;
       box.querySelector<HTMLButtonElement>('.td-zurueck')!.onclick = () => { st.sel = null; aktualisiere(); };
     }

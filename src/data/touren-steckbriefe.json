@@ -15,7 +15,7 @@
     "ab": 542,
     "stunden": 4.3,
     "komoot": "https://www.komoot.com/tour/1261310271",
-    "gpx": "/downloads/touren/venediger-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-08-15",
@@ -26,7 +26,7 @@
     "ab": 941,
     "stunden": 6.7,
     "komoot": "https://www.komoot.com/tour/1263652181",
-    "gpx": "/downloads/touren/venediger-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-08-16",
@@ -37,7 +37,7 @@
     "ab": 787,
     "stunden": 7.8,
     "komoot": "https://www.komoot.com/tour/1263654116",
-    "gpx": "/downloads/touren/venediger-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-08-17",
@@ -48,7 +48,7 @@
     "ab": 1574,
     "stunden": 9.8,
     "komoot": "https://www.komoot.com/tour/1265500986",
-    "gpx": "/downloads/touren/venediger-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-08-18",
@@ -59,7 +59,7 @@
     "ab": 1040,
     "stunden": 5.1,
     "komoot": "https://www.komoot.com/tour/1267544212",
-    "gpx": "/downloads/touren/venediger-tag5.gpx"
+    "gpx": null
    }
   ]
  },
@@ -80,7 +80,7 @@
     "ab": 902,
     "stunden": 3.7,
     "komoot": "https://www.komoot.com/tour/1270068662",
-    "gpx": "/downloads/touren/innsbrucksommer-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-08-21",
@@ -91,7 +91,7 @@
     "ab": 947,
     "stunden": 6.7,
     "komoot": "https://www.komoot.com/tour/1272187076",
-    "gpx": "/downloads/touren/innsbrucksommer-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-08-22",
@@ -102,7 +102,7 @@
     "ab": 699,
     "stunden": 4.9,
     "komoot": "https://www.komoot.com/tour/1273668561",
-    "gpx": "/downloads/touren/innsbrucksommer-tag3.gpx"
+    "gpx": null
    }
   ]
  },
@@ -122,7 +122,7 @@
     "ab": 242,
     "stunden": 3.3,
     "komoot": "https://www.komoot.com/tour/1329498166",
-    "gpx": "/downloads/touren/alpspitze-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-09-30",
@@ -133,7 +133,7 @@
     "ab": 1250,
     "stunden": 10.1,
     "komoot": "https://www.komoot.com/tour/1330561024",
-    "gpx": "/downloads/touren/alpspitze-tag2.gpx"
+    "gpx": null
    }
   ]
  },
@@ -154,7 +154,7 @@
     "ab": 49,
     "stunden": 1.8,
     "komoot": "https://www.komoot.com/tour/1125517778",
-    "gpx": "/downloads/touren/slowenien-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-20",
@@ -165,7 +165,7 @@
     "ab": 371,
     "stunden": 4,
     "komoot": "https://www.komoot.com/tour/1126947306",
-    "gpx": "/downloads/touren/slowenien-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-20",
@@ -176,7 +176,7 @@
     "ab": 180,
     "stunden": 2.6,
     "komoot": "https://www.komoot.com/tour/1127408517",
-    "gpx": "/downloads/touren/slowenien-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-21",
@@ -187,7 +187,7 @@
     "ab": 418,
     "stunden": 6.8,
     "komoot": "https://www.komoot.com/tour/1129433072",
-    "gpx": "/downloads/touren/slowenien-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-22",
@@ -198,7 +198,7 @@
     "ab": 1164,
     "stunden": 9.1,
     "komoot": "https://www.komoot.com/tour/1130847132",
-    "gpx": "/downloads/touren/slowenien-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-26",
@@ -209,7 +209,7 @@
     "ab": 352,
     "stunden": 3.6,
     "komoot": "https://www.komoot.com/tour/1135646966",
-    "gpx": "/downloads/touren/slowenien-tag6.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-26",
@@ -220,7 +220,7 @@
     "ab": 140,
     "stunden": 1.8,
     "komoot": "https://www.komoot.com/tour/1136060753",
-    "gpx": "/downloads/touren/slowenien-tag7.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-28",
@@ -231,7 +231,7 @@
     "ab": 164,
     "stunden": 2.5,
     "komoot": "https://www.komoot.com/tour/1140450786",
-    "gpx": "/downloads/touren/slowenien-tag8.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-05-28",
@@ -242,7 +242,7 @@
     "ab": 183,
     "stunden": 4,
     "komoot": "https://www.komoot.com/tour/1140451232",
-    "gpx": "/downloads/touren/slowenien-tag9.gpx"
+    "gpx": null
    }
   ]
  },
@@ -264,7 +264,7 @@
     "ab": 116,
     "stunden": 2.1,
     "komoot": "https://www.komoot.com/tour/2421583314",
-    "gpx": "/downloads/touren/norwegen-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-23",
@@ -275,7 +275,7 @@
     "ab": 130,
     "stunden": 1.2,
     "komoot": "https://www.komoot.com/tour/2430265294",
-    "gpx": "/downloads/touren/norwegen-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-24",
@@ -286,7 +286,7 @@
     "ab": 1561,
     "stunden": 11.5,
     "komoot": "https://www.komoot.com/tour/2433106448",
-    "gpx": "/downloads/touren/norwegen-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-25",
@@ -297,7 +297,7 @@
     "ab": 605,
     "stunden": 4.3,
     "komoot": "https://www.komoot.com/tour/2434842096",
-    "gpx": "/downloads/touren/norwegen-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-25",
@@ -308,7 +308,7 @@
     "ab": 142,
     "stunden": 1.2,
     "komoot": "https://www.komoot.com/tour/2435346197",
-    "gpx": "/downloads/touren/norwegen-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-26",
@@ -319,7 +319,7 @@
     "ab": 199,
     "stunden": 1.6,
     "komoot": "https://www.komoot.com/tour/2438715184",
-    "gpx": "/downloads/touren/norwegen-tag6.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-27",
@@ -330,7 +330,7 @@
     "ab": 639,
     "stunden": 4.4,
     "komoot": "https://www.komoot.com/tour/2440962071",
-    "gpx": "/downloads/touren/norwegen-tag7.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-27",
@@ -341,7 +341,7 @@
     "ab": 524,
     "stunden": 2.6,
     "komoot": "https://www.komoot.com/tour/2441905627",
-    "gpx": "/downloads/touren/norwegen-tag8.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-28",
@@ -352,7 +352,7 @@
     "ab": 18,
     "stunden": 0.3,
     "komoot": "https://www.komoot.com/tour/2444630984",
-    "gpx": "/downloads/touren/norwegen-tag9.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-28",
@@ -363,7 +363,7 @@
     "ab": 1,
     "stunden": 0.8,
     "komoot": "https://www.komoot.com/tour/2444631316",
-    "gpx": "/downloads/touren/norwegen-tag10.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-29",
@@ -374,7 +374,7 @@
     "ab": 208,
     "stunden": 1.7,
     "komoot": "https://www.komoot.com/tour/2445744198",
-    "gpx": "/downloads/touren/norwegen-tag11.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-30",
@@ -385,7 +385,7 @@
     "ab": 71,
     "stunden": 0.8,
     "komoot": "https://www.komoot.com/tour/2450889082",
-    "gpx": "/downloads/touren/norwegen-tag12.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-31",
@@ -396,7 +396,7 @@
     "ab": 366,
     "stunden": 1.5,
     "komoot": "https://www.komoot.com/tour/2451333024",
-    "gpx": "/downloads/touren/norwegen-tag13.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-08-01",
@@ -407,7 +407,7 @@
     "ab": 368,
     "stunden": 5.1,
     "komoot": "https://www.komoot.com/tour/2456467193",
-    "gpx": "/downloads/touren/norwegen-tag14.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-08-02",
@@ -418,7 +418,7 @@
     "ab": 878,
     "stunden": 5.2,
     "komoot": "https://www.komoot.com/tour/2456467954",
-    "gpx": "/downloads/touren/norwegen-tag15.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-08-04",
@@ -429,7 +429,7 @@
     "ab": 167,
     "stunden": 1.5,
     "komoot": "https://www.komoot.com/tour/2462191347",
-    "gpx": "/downloads/touren/norwegen-tag16.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-08-06",
@@ -440,7 +440,7 @@
     "ab": 563,
     "stunden": 4.9,
     "komoot": "https://www.komoot.com/tour/2469019188",
-    "gpx": "/downloads/touren/norwegen-tag17.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-08-07",
@@ -451,7 +451,7 @@
     "ab": 269,
     "stunden": 0.9,
     "komoot": "https://www.komoot.com/tour/2470434960",
-    "gpx": "/downloads/touren/norwegen-tag18.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-08-07",
@@ -462,7 +462,7 @@
     "ab": 442,
     "stunden": 2.6,
     "komoot": "https://www.komoot.com/tour/2471094342",
-    "gpx": "/downloads/touren/norwegen-tag19.gpx"
+    "gpx": null
    }
   ]
  },
@@ -483,7 +483,7 @@
     "ab": 565,
     "stunden": 4.7,
     "komoot": "https://www.komoot.com/tour/1613402446",
-    "gpx": "/downloads/touren/portugal-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-05-30",
@@ -494,7 +494,7 @@
     "ab": 46,
     "stunden": 0.8,
     "komoot": "https://www.komoot.com/tour/1617145684",
-    "gpx": "/downloads/touren/portugal-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-06-01",
@@ -505,7 +505,7 @@
     "ab": 383,
     "stunden": 2.7,
     "komoot": "https://www.komoot.com/tour/1621137463",
-    "gpx": "/downloads/touren/portugal-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-06-02",
@@ -516,7 +516,7 @@
     "ab": 697,
     "stunden": 6,
     "komoot": "https://www.komoot.com/tour/1623510870",
-    "gpx": "/downloads/touren/portugal-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-06-03",
@@ -527,7 +527,7 @@
     "ab": 320,
     "stunden": 2,
     "komoot": "https://www.komoot.com/tour/1629174145",
-    "gpx": "/downloads/touren/portugal-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-06-04",
@@ -538,7 +538,7 @@
     "ab": 161,
     "stunden": 3,
     "komoot": "https://www.komoot.com/tour/1629174289",
-    "gpx": "/downloads/touren/portugal-tag6.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-06-06",
@@ -549,7 +549,7 @@
     "ab": 371,
     "stunden": 9.6,
     "komoot": "https://www.komoot.com/tour/1631469412",
-    "gpx": "/downloads/touren/portugal-tag7.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-06-08",
@@ -560,7 +560,7 @@
     "ab": 374,
     "stunden": 3,
     "komoot": "https://www.komoot.com/tour/1638749667",
-    "gpx": "/downloads/touren/portugal-tag8.gpx"
+    "gpx": null
    }
   ]
  },
@@ -580,7 +580,7 @@
     "ab": 1001,
     "stunden": 10.1,
     "komoot": "https://www.komoot.com/tour/1342396174",
-    "gpx": "/downloads/touren/italien2023-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-10-10",
@@ -591,7 +591,7 @@
     "ab": 269,
     "stunden": 3.6,
     "komoot": "https://www.komoot.com/tour/1343911814",
-    "gpx": "/downloads/touren/italien2023-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-10-13",
@@ -602,7 +602,7 @@
     "ab": 515,
     "stunden": 5.9,
     "komoot": "https://www.komoot.com/tour/1347533652",
-    "gpx": "/downloads/touren/italien2023-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-10-14",
@@ -613,7 +613,7 @@
     "ab": 1089,
     "stunden": 5.3,
     "komoot": "https://www.komoot.com/tour/1348474450",
-    "gpx": "/downloads/touren/italien2023-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-10-14",
@@ -624,7 +624,7 @@
     "ab": 110,
     "stunden": 1.8,
     "komoot": "https://www.komoot.com/tour/1348760960",
-    "gpx": "/downloads/touren/italien2023-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2023-10-15",
@@ -635,7 +635,7 @@
     "ab": 756,
     "stunden": 6.9,
     "komoot": "https://www.komoot.com/tour/1349870303",
-    "gpx": "/downloads/touren/italien2023-tag6.gpx"
+    "gpx": null
    }
   ]
  },
@@ -655,7 +655,7 @@
     "ab": 129,
     "stunden": 0.9,
     "komoot": "https://www.komoot.com/tour/2194192270",
-    "gpx": "/downloads/touren/suedtirol-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-04-27",
@@ -666,7 +666,7 @@
     "ab": 588,
     "stunden": 3.7,
     "komoot": "https://www.komoot.com/tour/2195496504",
-    "gpx": "/downloads/touren/suedtirol-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-04-29",
@@ -677,7 +677,7 @@
     "ab": 565,
     "stunden": 4.7,
     "komoot": "https://www.komoot.com/tour/2200381398",
-    "gpx": "/downloads/touren/suedtirol-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-04-30",
@@ -688,7 +688,7 @@
     "ab": 303,
     "stunden": 2.8,
     "komoot": "https://www.komoot.com/tour/2203210091",
-    "gpx": "/downloads/touren/suedtirol-tag4.gpx"
+    "gpx": null
    }
   ]
  },
@@ -708,7 +708,7 @@
     "ab": 854,
     "stunden": 5.4,
     "komoot": "https://www.komoot.com/tour/2175894933",
-    "gpx": "/downloads/touren/galtuer-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-04-21",
@@ -719,7 +719,7 @@
     "ab": 801,
     "stunden": 4.4,
     "komoot": "https://www.komoot.com/tour/2179325473",
-    "gpx": "/downloads/touren/galtuer-tag2.gpx"
+    "gpx": null
    }
   ]
  },
@@ -739,7 +739,7 @@
     "ab": 1065,
     "stunden": 5.5,
     "komoot": "https://www.komoot.com/tour/1566863173",
-    "gpx": "/downloads/touren/chiemgau-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-05-10",
@@ -750,7 +750,7 @@
     "ab": 1571,
     "stunden": 9.4,
     "komoot": "https://www.komoot.com/tour/1570260927",
-    "gpx": "/downloads/touren/chiemgau-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-05-11",
@@ -761,7 +761,7 @@
     "ab": 1089,
     "stunden": 6.7,
     "komoot": "https://www.komoot.com/tour/1572986895",
-    "gpx": "/downloads/touren/chiemgau-tag3.gpx"
+    "gpx": null
    }
   ]
  },
@@ -780,7 +780,7 @@
     "ab": 214,
     "stunden": 4.1,
     "komoot": "https://www.komoot.com/tour/1705276986",
-    "gpx": "/downloads/touren/main-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-07-14",
@@ -791,7 +791,7 @@
     "ab": 103,
     "stunden": 4.7,
     "komoot": "https://www.komoot.com/tour/1708739049",
-    "gpx": "/downloads/touren/main-tag2.gpx"
+    "gpx": null
    }
   ]
  },
@@ -810,7 +810,7 @@
     "ab": 1363,
     "stunden": 6.5,
     "komoot": "https://www.komoot.com/tour/2954425507",
-    "gpx": "/downloads/touren/freiburg-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-05-15",
@@ -821,7 +821,7 @@
     "ab": 1325,
     "stunden": 7.6,
     "komoot": "https://www.komoot.com/tour/2956451540",
-    "gpx": "/downloads/touren/freiburg-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-05-16",
@@ -832,7 +832,7 @@
     "ab": 1748,
     "stunden": 5.8,
     "komoot": "https://www.komoot.com/tour/2958808422",
-    "gpx": "/downloads/touren/freiburg-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-05-17",
@@ -843,7 +843,7 @@
     "ab": 858,
     "stunden": 4.3,
     "komoot": "https://www.komoot.com/tour/2961273466",
-    "gpx": "/downloads/touren/freiburg-tag4.gpx"
+    "gpx": null
    }
   ]
  },
@@ -863,7 +863,7 @@
     "ab": 110,
     "stunden": 5.32,
     "komoot": "https://www.komoot.com/tour/1854178246",
-    "gpx": "/downloads/touren/gr20-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-10",
@@ -874,7 +874,7 @@
     "ab": 890,
     "stunden": 7.68,
     "komoot": "https://www.komoot.com/tour/1854178856",
-    "gpx": "/downloads/touren/gr20-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-11",
@@ -885,7 +885,7 @@
     "ab": 600,
     "stunden": 5.47,
     "komoot": "https://www.komoot.com/tour/1854179268",
-    "gpx": "/downloads/touren/gr20-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-12",
@@ -896,7 +896,7 @@
     "ab": 60,
     "stunden": 3.45,
     "komoot": null,
-    "gpx": "/downloads/touren/gr20-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-13",
@@ -907,7 +907,7 @@
     "ab": 350,
     "stunden": 6.15,
     "komoot": null,
-    "gpx": "/downloads/touren/gr20-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-14",
@@ -918,7 +918,7 @@
     "ab": 1090,
     "stunden": 9.3,
     "komoot": null,
-    "gpx": "/downloads/touren/gr20-tag6.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-15",
@@ -929,7 +929,7 @@
     "ab": 500,
     "stunden": 6.48,
     "komoot": null,
-    "gpx": "/downloads/touren/gr20-tag7.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-16",
@@ -940,7 +940,7 @@
     "ab": 740,
     "stunden": 4.93,
     "komoot": null,
-    "gpx": "/downloads/touren/gr20-tag8.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-09-17",
@@ -951,7 +951,7 @@
     "ab": null,
     "stunden": 6.73,
     "komoot": null,
-    "gpx": "/downloads/touren/gr20-tag9.gpx"
+    "gpx": null
    }
   ]
  },
@@ -971,7 +971,7 @@
     "ab": 457,
     "stunden": 3.5,
     "komoot": "https://www.komoot.com/tour/1777323295",
-    "gpx": "/downloads/touren/allgaeu-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-08-11",
@@ -982,7 +982,7 @@
     "ab": 626,
     "stunden": 6.6,
     "komoot": "https://www.komoot.com/tour/1780175828",
-    "gpx": "/downloads/touren/allgaeu-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-08-12",
@@ -993,7 +993,7 @@
     "ab": 760,
     "stunden": 5.1,
     "komoot": "https://www.komoot.com/tour/1783028117",
-    "gpx": "/downloads/touren/allgaeu-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-08-13",
@@ -1004,7 +1004,7 @@
     "ab": 923,
     "stunden": 5.9,
     "komoot": "https://www.komoot.com/tour/1785314618",
-    "gpx": "/downloads/touren/allgaeu-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-08-14",
@@ -1015,7 +1015,7 @@
     "ab": 1120,
     "stunden": 3.1,
     "komoot": "https://www.komoot.com/tour/1787423753",
-    "gpx": "/downloads/touren/allgaeu-tag5.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1034,7 +1034,7 @@
     "ab": 18,
     "stunden": 2.3,
     "komoot": "https://www.komoot.com/tour/1895734293",
-    "gpx": "/downloads/touren/zugspitz-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2024-10-04",
@@ -1045,7 +1045,7 @@
     "ab": 0,
     "stunden": 3.1,
     "komoot": "https://www.komoot.com/tour/1895346201",
-    "gpx": "/downloads/touren/zugspitz-tag2.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1065,7 +1065,7 @@
     "ab": 14,
     "stunden": 3,
     "komoot": "https://www.komoot.com/tour/2039940969",
-    "gpx": "/downloads/touren/schl25-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-01-31",
@@ -1076,7 +1076,7 @@
     "ab": 356,
     "stunden": 3.7,
     "komoot": "https://www.komoot.com/tour/2039941883",
-    "gpx": "/downloads/touren/schl25-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-02-01",
@@ -1087,7 +1087,7 @@
     "ab": 787,
     "stunden": 8.5,
     "komoot": "https://www.komoot.com/tour/2039943593",
-    "gpx": "/downloads/touren/schl25-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-02-02",
@@ -1098,7 +1098,7 @@
     "ab": 366,
     "stunden": 4.4,
     "komoot": "https://www.komoot.com/tour/2039944778",
-    "gpx": "/downloads/touren/schl25-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-02-02",
@@ -1109,7 +1109,7 @@
     "ab": 299,
     "stunden": 0.8,
     "komoot": "https://www.komoot.com/tour/2039945134",
-    "gpx": "/downloads/touren/schl25-tag5.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1151,7 +1151,7 @@
     "ab": 1957,
     "stunden": 8.3,
     "komoot": "https://www.komoot.com/tour/2287099540",
-    "gpx": "/downloads/touren/rhoen-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-06-01",
@@ -1162,7 +1162,7 @@
     "ab": 258,
     "stunden": 2.7,
     "komoot": "https://www.komoot.com/tour/2289621792",
-    "gpx": "/downloads/touren/rhoen-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-06-01",
@@ -1173,7 +1173,7 @@
     "ab": 35,
     "stunden": 0.5,
     "komoot": "https://www.komoot.com/tour/2289897524",
-    "gpx": "/downloads/touren/rhoen-tag5.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1194,7 +1194,7 @@
     "ab": 2,
     "stunden": 2.4,
     "komoot": "https://www.komoot.com/tour/2361481183",
-    "gpx": "/downloads/touren/karwendel-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-06-28",
@@ -1205,7 +1205,7 @@
     "ab": 1757,
     "stunden": 8.1,
     "komoot": "https://www.komoot.com/tour/2363183008",
-    "gpx": "/downloads/touren/karwendel-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-06-29",
@@ -1216,7 +1216,7 @@
     "ab": 635,
     "stunden": 6.9,
     "komoot": "https://www.komoot.com/tour/2372745001",
-    "gpx": "/downloads/touren/karwendel-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-06-30",
@@ -1227,7 +1227,7 @@
     "ab": 1493,
     "stunden": 9.8,
     "komoot": "https://www.komoot.com/tour/2372746452",
-    "gpx": "/downloads/touren/karwendel-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-01",
@@ -1238,7 +1238,7 @@
     "ab": 591,
     "stunden": 5,
     "komoot": "https://www.komoot.com/tour/2372747184",
-    "gpx": "/downloads/touren/karwendel-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-07-02",
@@ -1249,7 +1249,7 @@
     "ab": 449,
     "stunden": 4,
     "komoot": "https://www.komoot.com/tour/2372748130",
-    "gpx": "/downloads/touren/karwendel-tag6.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1280,7 +1280,7 @@
     "ab": 919,
     "stunden": 5.4,
     "komoot": "https://www.komoot.com/tour/2559533563",
-    "gpx": "/downloads/touren/hersfeld-tag2.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1300,7 +1300,7 @@
     "ab": 522,
     "stunden": 6.4,
     "komoot": "https://www.komoot.com/tour/2602718413",
-    "gpx": "/downloads/touren/vogesen-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-09-28",
@@ -1311,7 +1311,7 @@
     "ab": 1198,
     "stunden": 8.3,
     "komoot": "https://www.komoot.com/tour/2605598748",
-    "gpx": "/downloads/touren/vogesen-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-09-29",
@@ -1322,7 +1322,7 @@
     "ab": 1708,
     "stunden": 6.7,
     "komoot": "https://www.komoot.com/tour/2607067093",
-    "gpx": "/downloads/touren/vogesen-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-09-30",
@@ -1333,7 +1333,7 @@
     "ab": 1029,
     "stunden": 6.5,
     "komoot": "https://www.komoot.com/tour/2608763831",
-    "gpx": "/downloads/touren/vogesen-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-10-01",
@@ -1344,7 +1344,7 @@
     "ab": 1312,
     "stunden": 8,
     "komoot": "https://www.komoot.com/tour/2610537869",
-    "gpx": "/downloads/touren/vogesen-tag5.gpx"
+    "gpx": null
    },
    {
     "datum": "2025-10-02",
@@ -1355,7 +1355,7 @@
     "ab": 140,
     "stunden": 1.6,
     "komoot": "https://www.komoot.com/tour/2611698637",
-    "gpx": "/downloads/touren/vogesen-tag6.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1374,7 +1374,7 @@
     "ab": 683,
     "stunden": 7.9,
     "komoot": "https://www.komoot.com/tour/2770576323",
-    "gpx": "/downloads/touren/schl26-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-02-01",
@@ -1385,7 +1385,7 @@
     "ab": 1216,
     "stunden": 6.5,
     "komoot": "https://www.komoot.com/tour/2770577769",
-    "gpx": "/downloads/touren/schl26-tag2.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1405,7 +1405,7 @@
     "ab": 107,
     "stunden": 3.7,
     "komoot": "https://www.komoot.com/tour/2775646153",
-    "gpx": "/downloads/touren/innsbruck-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-02-07",
@@ -1416,7 +1416,7 @@
     "ab": 186,
     "stunden": 4.4,
     "komoot": "https://www.komoot.com/tour/2776890252",
-    "gpx": "/downloads/touren/innsbruck-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-02-08",
@@ -1427,7 +1427,7 @@
     "ab": 24,
     "stunden": 5.4,
     "komoot": "https://www.komoot.com/tour/2779846942",
-    "gpx": "/downloads/touren/innsbruck-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-02-09",
@@ -1438,7 +1438,7 @@
     "ab": 1783,
     "stunden": 8.3,
     "komoot": "https://www.komoot.com/tour/2779847412",
-    "gpx": "/downloads/touren/innsbruck-tag4.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1457,7 +1457,7 @@
     "ab": 413,
     "stunden": 7,
     "komoot": "https://www.komoot.com/tour/2976755133",
-    "gpx": "/downloads/touren/odenwald-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-05-24",
@@ -1468,7 +1468,7 @@
     "ab": 399,
     "stunden": 7.8,
     "komoot": "https://www.komoot.com/tour/2982368472",
-    "gpx": "/downloads/touren/odenwald-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-05-25",
@@ -1479,7 +1479,7 @@
     "ab": 219,
     "stunden": 5.2,
     "komoot": "https://www.komoot.com/tour/2984682163",
-    "gpx": "/downloads/touren/odenwald-tag3.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1498,7 +1498,7 @@
     "ab": 778,
     "stunden": 3.8,
     "komoot": "https://www.komoot.com/tour/3012538981",
-    "gpx": "/downloads/touren/spessart-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-06-05",
@@ -1509,7 +1509,7 @@
     "ab": 1339,
     "stunden": 9.4,
     "komoot": "https://www.komoot.com/tour/3015131089",
-    "gpx": "/downloads/touren/spessart-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-06-06",
@@ -1520,7 +1520,7 @@
     "ab": 810,
     "stunden": 8.1,
     "komoot": "https://www.komoot.com/tour/3017976310",
-    "gpx": "/downloads/touren/spessart-tag3.gpx"
+    "gpx": null
    }
   ]
  },
@@ -1540,7 +1540,7 @@
     "ab": 28,
     "stunden": 2.5,
     "komoot": "https://www.komoot.com/tour/3113126953",
-    "gpx": "/downloads/touren/wildspitze-tag1.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-07-16",
@@ -1551,7 +1551,7 @@
     "ab": 1459,
     "stunden": 11,
     "komoot": "https://www.komoot.com/tour/3115412512",
-    "gpx": "/downloads/touren/wildspitze-tag2.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-07-17",
@@ -1562,7 +1562,7 @@
     "ab": 704,
     "stunden": 6.2,
     "komoot": "https://www.komoot.com/tour/3118131526",
-    "gpx": "/downloads/touren/wildspitze-tag3.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-07-18",
@@ -1573,7 +1573,7 @@
     "ab": 665,
     "stunden": 5.4,
     "komoot": "https://www.komoot.com/tour/3119771612",
-    "gpx": "/downloads/touren/wildspitze-tag4.gpx"
+    "gpx": null
    },
    {
     "datum": "2026-07-19",
@@ -1584,7 +1584,7 @@
     "ab": 736,
     "stunden": 2,
     "komoot": "https://www.komoot.com/tour/3123341898",
-    "gpx": "/downloads/touren/wildspitze-tag5.gpx"
+    "gpx": null
    }
   ]
  }
